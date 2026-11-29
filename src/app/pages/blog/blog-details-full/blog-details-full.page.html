@@ -1,0 +1,168 @@
+<main id="main">
+<div class="reading-progress" aria-hidden="true"></div>
+<section class="page-hero pb-5">
+	<span class="blob blob--1" aria-hidden="true"></span>
+	<span class="blob blob--2" aria-hidden="true"></span>
+	<div class="container container-narrow">
+				<header class="post-header text-center">
+					<nav aria-label="Breadcrumb" class="mb-4 reveal">
+						<ol class="breadcrumb">
+							<li class="breadcrumb-item"><a routerLink="/">Home</a></li>
+							<li class="breadcrumb-item"><a routerLink="/blog-grid">Blog</a></li>
+							<li class="breadcrumb-item active" aria-current="page">Development</li>
+						</ol>
+					</nav>
+					<h1 class="reveal delay-1">How we make websites load in under one second</h1>
+					<div class="post-meta reveal delay-2"><span><img src="/assets/img/team/team-3.webp" width="28" height="28" alt="">By <a routerLink="/team-details">Lucas Harper</a></span><span><i class="bi bi-calendar3"></i>Oct 21, 2026</span><span><i class="bi bi-clock"></i>7 min read</span><span><i class="bi bi-chat"></i>3 comments</span></div>
+				</header>
+
+	</div>
+</section>
+
+<section class="section pt-5">
+	<div class="container">
+		<div class="post-cover reveal reveal--zoom"><img src="/assets/img/blog/blog-2.webp" width="1200" height="800" alt="Laptop and coffee on a wooden desk" loading="lazy"></div>
+	</div>
+	<div class="container container-narrow">
+		<article>
+					<div class="entry-content">
+						<p class="lead dropcap">Speed is a design feature. A site that opens instantly feels trustworthy, ranks better and simply sells more. Here is the checklist we use on every project.</p>
+						<p>Most slow websites aren't slow because of one big problem. They're slow because of lots of small ones: a heavy image here, an extra script there, a font that blocks the page. The good news is that each fix is simple on its own.</p>
+						<h2>1. Start with a performance budget</h2>
+						<p>Before we design anything, we agree on limits: how big the page can be, how many requests it can make and how fast the main content must appear. A budget turns "make it fast" into clear numbers the whole team can check.</p>
+						<ul>
+							<li>Page weight under 1 MB on mobile</li>
+							<li>Largest content visible in under 2.5 seconds</li>
+							<li>No layout jumping while the page loads</li>
+						</ul>
+						<h2>2. Treat images with care</h2>
+						<p>Images are usually the heaviest part of a page. We export them in modern formats like WebP, size them for the space they fill and only load them when they're about to scroll into view.</p>
+						<figure>
+							<img src="/assets/img/blog/blog-7.webp" width="1200" height="800" alt="Laptop showing a clock on a desk by a window" loading="lazy">
+							<figcaption>Every image is resized and compressed before it reaches the page.</figcaption>
+						</figure>
+						<blockquote>
+							A fast website is a kind website. It respects people's time, their data plans and their patience.
+							<cite>Lucas Harper, Head of Development</cite>
+						</blockquote>
+						<h2>3. Load less JavaScript</h2>
+						<p>Scripts are expensive: the browser has to download, read and run them. We use plain JavaScript where we can, load libraries only on the pages that need them and always add the <code>defer</code> attribute.</p>
+<pre><code>&lt;script src="/assets/js/main.js" defer&gt;&lt;/script&gt;</code></pre>
+						<h3>Fonts without the wait</h3>
+						<p>We host fonts ourselves, use variable fonts to cut file count and set <code>font-display: swap</code> so text shows straight away.</p>
+						<h2>4. Measure, then measure again</h2>
+						<p>We test on a mid-range phone with a slow connection, not just on our fast office laptops. Free tools like Lighthouse show exactly what to fix next. Small, regular checks keep a site fast long after launch.</p>
+					</div>
+
+					<div class="post-footer">
+						<div class="tag-cloud"><a routerLink="/blog-grid">Performance</a><a routerLink="/blog-grid">Web Design</a><a routerLink="/blog-grid">Development</a></div>
+						<div class="share"><span>Share:</span><a href="#" aria-label="Share on Facebook"><i class="bi bi-facebook"></i></a><a href="#" aria-label="Share on X"><i class="bi bi-twitter-x"></i></a><a href="#" aria-label="Share on LinkedIn"><i class="bi bi-linkedin"></i></a><a href="#" aria-label="Copy link"><i class="bi bi-link-45deg"></i></a></div>
+					</div>
+
+					<div class="author-box reveal">
+						<img src="/assets/img/team/team-3.webp" width="96" height="96" alt="Lucas Harper" loading="lazy">
+						<div>
+							<small class="text-muted text-uppercase fw-semibold">Written by</small>
+							<h3>Lucas Harper</h3>
+							<p>Lucas leads development at Simply. He loves fast websites, clean code and long rides along the Yarra.</p>
+							<div class="share"><a href="#" aria-label="Lucas on LinkedIn"><i class="bi bi-linkedin"></i></a><a href="#" aria-label="Lucas on GitHub"><i class="bi bi-github"></i></a><a href="#" aria-label="Lucas on X"><i class="bi bi-twitter-x"></i></a></div>
+						</div>
+					</div>
+
+					<nav class="post-nav" aria-label="More posts">
+						<a routerLink="/blog-details"><img src="/assets/img/blog/blog-1.webp" width="64" height="64" alt="" loading="lazy"><span><small>Previous post</small><strong>10 design trends that will shape brands in 2027</strong></span></a>
+						<a class="is-next" routerLink="/blog-details"><img src="/assets/img/blog/blog-3.webp" width="64" height="64" alt="" loading="lazy"><span><small>Next post</small><strong>Planning a website project: a simple checklist</strong></span></a>
+					</nav>
+
+					<section class="comments" aria-labelledby="comments-title">
+						<h2 class="comments-title" id="comments-title">3 Comments</h2>
+						<ol class="comment-list">
+							<li>
+								<div class="comment">
+									<img src="/assets/img/team/team-10.webp" width="64" height="64" alt="" loading="lazy">
+									<div>
+										<div class="comment-head"><div><strong>Amelia Brooks</strong><small>Oct 22, 2026</small></div><a class="reply-link" href="#reply"><i class="bi bi-reply"></i>Reply</a></div>
+										<p>Super useful checklist. We cut our home page weight in half just by fixing images. Thanks for sharing!</p>
+									</div>
+								</div>
+								<ol class="children">
+									<li>
+										<div class="comment">
+											<img src="/assets/img/team/team-3.webp" width="64" height="64" alt="" loading="lazy">
+											<div>
+												<div class="comment-head"><div><strong>Lucas Harper</strong><small>Oct 22, 2026</small></div><a class="reply-link" href="#reply"><i class="bi bi-reply"></i>Reply</a></div>
+												<p>That's a great result, Amelia. Images are nearly always the quickest win.</p>
+											</div>
+										</div>
+									</li>
+								</ol>
+							</li>
+							<li>
+								<div class="comment">
+									<img src="/assets/img/team/team-8.webp" width="64" height="64" alt="" loading="lazy">
+									<div>
+										<div class="comment-head"><div><strong>Henry Walsh</strong><small>Oct 23, 2026</small></div><a class="reply-link" href="#reply"><i class="bi bi-reply"></i>Reply</a></div>
+										<p>The performance budget idea changed how our team talks about new features. Highly recommend it.</p>
+									</div>
+								</div>
+							</li>
+						</ol>
+
+						<div class="comment-form" id="reply">
+							<h3 class="h4 mb-2">Leave a comment</h3>
+							<p class="form-note mb-4">Your email address will not be published. Required fields are marked *</p>
+							<form data-demo-form>
+								<div class="row g-3">
+									<div class="col-md-6"><label class="form-label" for="cm-name">Name *</label><input class="form-control" id="cm-name" type="text" required><div class="invalid-feedback">Please enter your name.</div></div>
+									<div class="col-md-6"><label class="form-label" for="cm-email">Email *</label><input class="form-control" id="cm-email" type="email" required><div class="invalid-feedback">Please enter a valid email.</div></div>
+									<div class="col-12"><label class="form-label" for="cm-text">Comment *</label><textarea class="form-control" id="cm-text" rows="5" required></textarea><div class="invalid-feedback">Please write a comment.</div></div>
+									<div class="col-12"><button class="btn btn-primary btn-lg" type="submit">Post Comment <i class="bi bi-send"></i></button></div>
+								</div>
+								<div class="form-alert"><i class="bi bi-check2-circle"></i>Thanks! Your comment is waiting for approval.</div>
+							</form>
+						</div>
+					</section>
+
+		</article>
+	</div>
+</section>
+
+<section class="section section--surface">
+	<div class="container">
+		<h2 class="related-title reveal">You might also like</h2>
+		<div class="row g-4">
+				<div class="col-md-6 col-lg-4 reveal delay-0">
+					<article class="post-card post-card--boxed">
+						<a class="post-card__img" routerLink="/blog-details"><img src="/assets/img/blog/blog-4.webp" width="1200" height="800" alt="" loading="lazy" decoding="async"><span class="post-card__cat">Branding</span></a>
+						<div class="post-meta"><span><i class="bi bi-calendar3"></i>Oct 7, 2026</span><span><i class="bi bi-clock"></i>4 min read</span></div>
+						<h3><a routerLink="/blog-details">Building a brand voice your customers remember</a></h3>
+						
+						<a class="link-arrow" routerLink="/blog-details">Read more<span class="visually-hidden">: Building a brand voice your customers remember</span> <i class="bi bi-arrow-up-right"></i></a>
+					</article>
+				</div>
+
+				<div class="col-md-6 col-lg-4 reveal delay-1">
+					<article class="post-card post-card--boxed">
+						<a class="post-card__img" routerLink="/blog-details"><img src="/assets/img/blog/blog-5.webp" width="1200" height="800" alt="" loading="lazy" decoding="async"><span class="post-card__cat">Studio</span></a>
+						<div class="post-meta"><span><i class="bi bi-calendar3"></i>Sep 30, 2026</span><span><i class="bi bi-clock"></i>3 min read</span></div>
+						<h3><a routerLink="/blog-details">Inside our Melbourne studio: how we work</a></h3>
+						
+						<a class="link-arrow" routerLink="/blog-details">Read more<span class="visually-hidden">: Inside our Melbourne studio: how we work</span> <i class="bi bi-arrow-up-right"></i></a>
+					</article>
+				</div>
+
+				<div class="col-md-6 col-lg-4 reveal delay-2">
+					<article class="post-card post-card--boxed">
+						<a class="post-card__img" routerLink="/blog-details"><img src="/assets/img/blog/blog-6.webp" width="1200" height="800" alt="" loading="lazy" decoding="async"><span class="post-card__cat">Culture</span></a>
+						<div class="post-meta"><span><i class="bi bi-calendar3"></i>Sep 23, 2026</span><span><i class="bi bi-clock"></i>4 min read</span></div>
+						<h3><a routerLink="/blog-details">Why every project starts with a coffee</a></h3>
+						
+						<a class="link-arrow" routerLink="/blog-details">Read more<span class="visually-hidden">: Why every project starts with a coffee</span> <i class="bi bi-arrow-up-right"></i></a>
+					</article>
+				</div>
+
+		</div>
+	</div>
+</section>
+
+</main>

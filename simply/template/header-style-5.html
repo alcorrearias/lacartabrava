@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en-AU" data-bs-theme="light" data-color="indigo">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Header Style 5 - Full-screen Menu Header | Simply</title>
+	<meta name="description" content="Header style 5 of the Simply template, shown on its own.">
+	<meta name="robots" content="noindex, follow">
+	<!-- Social sharing. Change og:image to a full URL (https://your-domain/...) and add og:url + canonical when the site is live. -->
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Simply">
+	<meta property="og:title" content="Header Style 5 - Full-screen Menu Header | Simply">
+	<meta property="og:description" content="Header style 5 of the Simply template, shown on its own.">
+	<meta property="og:image" content="assets/img/og-image.jpg">
+	<meta property="og:locale" content="en_AU">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="theme-color" content="#5b4bff">
+	<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+	<script>
+		/* Preload the main fonts. Skipped when a page is opened straight from disk (file://), where browsers block font preloads. */
+		if (location.protocol !== 'file:') ['assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2', 'assets/fonts/inter-latin-wght-normal.woff2', 'assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff2?e34853135f9e39acf64315236852cd5a'].forEach(function (f) { var l = document.createElement('link'); l.rel = 'preload'; l.as = 'font'; l.type = 'font/woff2'; l.crossOrigin = 'anonymous'; l.href = f; document.head.appendChild(l); });
+	</script>
+	
+	<link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+	<link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+	
+	<link rel="stylesheet" href="assets/css/style.css">
+	
+
+	<script>
+		/* Style options (colour, dark mode, boxed layout, heading font, animation style) saved by the visitor, applied before paint. */
+		(function () { var d = document.documentElement; try { ['theme:data-bs-theme', 'color:data-color', 'layout:data-layout', 'font:data-font', 'animation:data-animation'].forEach(function (p) { var k = p.split(':'), v = localStorage.getItem('simply-' + k[0]); if (v) d.setAttribute(k[1], v); }); } catch (e) {} d.classList.add('js'); setTimeout(function () { if (!window.simplyReady) d.classList.add('no-anim'); }, 4000); })();
+	</script>
+</head>
+<body class="">
+
+<!-- Header style 5: hamburger on every screen size, opens a full-screen menu -->
+<header class="site-header site-header--dark site-header--burger">
+	<nav class="navbar" aria-label="Main navigation">
+		<div class="container">
+			<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+
+			<div class="header-actions">
+				<button type="button" class="icon-btn theme-toggle" aria-label="Toggle dark mode"><i class="bi bi-moon-stars"></i><i class="bi bi-sun"></i></button>
+				<button type="button" class="icon-btn d-none d-sm-inline-grid" data-search-open aria-label="Search"><i class="bi bi-search"></i></button>
+				<a class="btn btn-accent d-none d-md-inline-flex" href="contact.html">Let's Talk <i class="bi bi-arrow-right"></i></a>
+				<button type="button" class="burger-btn" data-fullmenu-open aria-controls="fullMenu" aria-expanded="false"><span class="burger-btn__label">Menu</span><span class="burger-btn__icon" aria-hidden="true"><span></span><span></span></span></button>
+			</div>
+		</div>
+	</nav>
+</header>
+
+<div class="fullmenu" id="fullMenu" role="dialog" aria-modal="true" aria-label="Site menu" inert>
+	<div class="fullmenu__bar container">
+		<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+
+		<button type="button" class="burger-btn is-open" data-fullmenu-close><span class="burger-btn__label">Close</span><span class="burger-btn__icon" aria-hidden="true"><span></span><span></span></span></button>
+	</div>
+	<div class="fullmenu__body container">
+		<div class="row g-5 align-items-center h-100">
+			<div class="col-lg-7">
+				<nav aria-label="Full-screen menu">
+					<ul class="fullmenu__nav" id="fullMenuNav">
+						<li class="stagger-1">
+							<button type="button" class="fullmenu__link" data-nav="home" data-bs-toggle="collapse" data-bs-target="#fmHome" aria-expanded="false" aria-controls="fmHome"><span class="fullmenu__num">01</span>Home<i class="bi bi-plus-lg"></i></button>
+							<div class="collapse" id="fmHome" data-bs-parent="#fullMenuNav"><div class="fullmenu__sub">
+								<a href="index.html">Creative Agency</a><a href="home-2.html">Business Consulting</a><a href="home-3.html">Creative Studio</a><a href="home-4.html">Video Hero</a>
+							</div></div>
+						</li>
+						<li class="stagger-2">
+							<button type="button" class="fullmenu__link" data-nav="pages" data-bs-toggle="collapse" data-bs-target="#fmPages" aria-expanded="false" aria-controls="fmPages"><span class="fullmenu__num">02</span>Pages<i class="bi bi-plus-lg"></i></button>
+							<div class="collapse" id="fmPages" data-bs-parent="#fullMenuNav"><div class="fullmenu__sub">
+								<a href="about.html">About</a><a href="about-2.html">About 2</a><a href="about-3.html">About 3</a><a href="services.html">Services</a><a href="services-2.html">Services 2</a><a href="services-3.html">Services 3</a><a href="team.html">Team</a><a href="team-2.html">Team 2</a><a href="pricing.html">Pricing</a><a href="pricing-2.html">Pricing 2</a><a href="faq.html">FAQ</a><a href="faq-2.html">FAQ 2</a><a href="careers.html">Careers</a><a href="gallery.html">Gallery</a><a href="testimonials.html">Testimonials</a><a href="clients.html">Clients</a><a href="contact-2.html">Contact 2</a><a href="contact-3.html">Contact 3</a><a href="login.html">Log In</a><a href="coming-soon.html">Coming Soon</a><a href="404.html">404</a><a href="elements.html">Elements</a><a href="headers.html">Headers</a><a href="footers.html">Footers</a>
+							</div></div>
+						</li>
+						<li class="stagger-3">
+							<button type="button" class="fullmenu__link" data-nav="portfolio" data-bs-toggle="collapse" data-bs-target="#fmWork" aria-expanded="false" aria-controls="fmWork"><span class="fullmenu__num">03</span>Portfolio<i class="bi bi-plus-lg"></i></button>
+							<div class="collapse" id="fmWork" data-bs-parent="#fullMenuNav"><div class="fullmenu__sub">
+								<a href="portfolio-grid-2.html">Grid 2 Columns</a><a href="portfolio-grid-3.html">Grid 3 Columns</a><a href="portfolio-grid-4.html">Grid 4 Columns</a><a href="portfolio-masonry.html">Masonry</a><a href="portfolio-wide.html">Wide</a><a href="portfolio-list.html">List</a><a href="portfolio-details.html">Details Classic</a><a href="portfolio-details-2.html">Details Gallery</a><a href="portfolio-details-3.html">Details Sticky</a>
+							</div></div>
+						</li>
+						<li class="stagger-4">
+							<button type="button" class="fullmenu__link" data-nav="blog" data-bs-toggle="collapse" data-bs-target="#fmBlog" aria-expanded="false" aria-controls="fmBlog"><span class="fullmenu__num">04</span>Blog<i class="bi bi-plus-lg"></i></button>
+							<div class="collapse" id="fmBlog" data-bs-parent="#fullMenuNav"><div class="fullmenu__sub">
+								<a href="blog-grid.html">Grid</a><a href="blog-grid-sidebar.html">Right Sidebar</a><a href="blog-grid-left.html">Left Sidebar</a><a href="blog-list.html">List</a><a href="blog-masonry.html">Masonry</a><a href="blog-classic.html">Classic</a><a href="blog-details.html">Post Details</a><a href="blog-details-full.html">Post Full Width</a>
+							</div></div>
+						</li>
+						<li class="stagger-5">
+							<button type="button" class="fullmenu__link" data-nav="shop" data-bs-toggle="collapse" data-bs-target="#fmShop" aria-expanded="false" aria-controls="fmShop"><span class="fullmenu__num">05</span>Shop<i class="bi bi-plus-lg"></i></button>
+							<div class="collapse" id="fmShop" data-bs-parent="#fullMenuNav"><div class="fullmenu__sub">
+								<a href="shop-home.html">Store Home</a><a href="shop.html">Shop</a><a href="shop-full.html">Shop Full Width</a><a href="shop-list.html">List View</a><a href="product.html">Product</a><a href="product-variable.html">Product Variable</a><a href="cart.html">Cart</a><a href="cart-empty.html">Empty Cart</a><a href="checkout.html">Checkout</a><a href="my-account.html">My Account</a><a href="wishlist.html">Wishlist</a>
+							</div></div>
+						</li>
+						<li class="stagger-6"><a class="fullmenu__link" data-nav="contact" href="contact.html"><span class="fullmenu__num">06</span>Contact<i class="bi bi-arrow-up-right"></i></a></li>
+					</ul>
+				</nav>
+			</div>
+			<div class="col-lg-4 offset-lg-1 fullmenu__side">
+				<div class="fullmenu__card">
+					<span class="eyebrow">Get in touch</span>
+					<a class="fullmenu__mail" href="mailto:hello@simply.example">hello@simply.example</a>
+					<p class="mb-1"><a href="tel:+61390000000">+61&nbsp;3&nbsp;9000&nbsp;0000</a></p>
+					<p>120 Collins Street, Melbourne VIC 3000</p>
+					<div class="social mt-4">
+						<a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+						<a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+						<a href="#" aria-label="Dribbble"><i class="bi bi-dribbble"></i></a>
+						<a href="#" aria-label="Behance"><i class="bi bi-behance"></i></a>
+					</div>
+				</div>
+				<a class="btn btn-accent btn-lg w-100 mt-4" href="contact.html">Start a Project <i class="bi bi-arrow-right"></i></a>
+			</div>
+		</div>
+	</div>
+</div>
+
+<main id="main">
+<section class="page-hero page-hero--dark on-dark">
+	<span class="blob blob--1" aria-hidden="true"></span>
+	<span class="blob blob--2" aria-hidden="true"></span>
+	<span class="deco-ring" aria-hidden="true"></span>
+	<div class="container">
+		<span class="eyebrow reveal">Header style 5</span>
+		<h1 class="reveal delay-1">Full-screen Menu Header</h1>
+		<p class="reveal delay-2">A hamburger button on every screen size that opens a bold, full-screen menu.</p>
+		<nav aria-label="Breadcrumb" class="reveal delay-3">
+			<ol class="breadcrumb">
+				<li class="breadcrumb-item"><a href="index.html">Home</a></li>
+				<li class="breadcrumb-item"><a href="headers.html">Headers</a></li>
+				<li class="breadcrumb-item active" aria-current="page">Header Style 5</li>
+			</ol>
+		</nav>
+	</div>
+</section>
+
+<section class="section-sm pb-0">
+	<div class="container">
+		<div class="style-links reveal">
+			<span class="style-links__title">All header styles</span>
+			<a class="style-link" data-nav="header-style-1" href="header-style-1.html"><span>01</span>Transparent</a>
+			<a class="style-link" data-nav="header-style-2" href="header-style-2.html"><span>02</span>Top Bar</a>
+			<a class="style-link" data-nav="header-style-3" href="header-style-3.html"><span>03</span>Floating</a>
+			<a class="style-link" data-nav="header-style-4" href="header-style-4.html"><span>04</span>Dark</a>
+			<a class="style-link active" data-nav="header-style-5" aria-current="page" href="header-style-5.html"><span>05</span>Full-screen Menu</a>
+		</div>
+
+	</div>
+</section>
+
+<section class="section">
+	<div class="container">
+		<div class="row g-5 align-items-center">
+			<div class="col-lg-5">
+				<span class="eyebrow reveal">Header style 5</span>
+				<h2 class="section-title reveal delay-1">What you get with this header</h2>
+				<p class="section-lead reveal delay-2">A hamburger button on every screen size that opens a bold, full-screen menu. Scroll down to see how it behaves.</p>
+			</div>
+			<div class="col-lg-7">
+				<div class="row g-4">
+					<div class="col-sm-6 reveal"><div class="card-s"><span class="icon-box icon-box--sm mb-3"><i class="bi bi-list"></i></span><h3 class="h5">Hamburger on desktop</h3><p class="mb-0 text-muted">A clean bar with just a Menu button.</p></div></div>
+					<div class="col-sm-6 reveal delay-1"><div class="card-s"><span class="icon-box icon-box--sm icon-box--accent mb-3"><i class="bi bi-fullscreen"></i></span><h3 class="h5">Full-screen menu</h3><p class="mb-0 text-muted">Big links with a circular reveal animation.</p></div></div>
+					<div class="col-sm-6 reveal delay-2"><div class="card-s"><span class="icon-box icon-box--sm icon-box--accent mb-3"><i class="bi bi-chevron-bar-expand"></i></span><h3 class="h5">One open at a time</h3><p class="mb-0 text-muted">Sub-menus open like an accordion.</p></div></div>
+					<div class="col-sm-6 reveal delay-3"><div class="card-s"><span class="icon-box icon-box--sm mb-3"><i class="bi bi-person-lines"></i></span><h3 class="h5">Contact card</h3><p class="mb-0 text-muted">Email, phone and socials inside the menu.</p></div></div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="section section--surface">
+	<div class="container">
+		<div class="row align-items-end g-4 section-head mw-100">
+			<div class="col-lg-7">
+				<span class="eyebrow reveal">Sample content</span>
+				<h2 class="section-title reveal mb-0 delay-1">Scroll to see the header change</h2>
+			</div>
+			<div class="col-lg-5 reveal delay-2"><p class="section-lead">This page uses Header 5. The same header works on every page of the template.</p></div>
+		</div>
+		<div class="bento">
+			<article class="bento-card bento-card--feature reveal">
+				<span class="bento-card__num">01</span>
+				<span class="icon-box"><svg class="duo-icon" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><path class="duo-icon__fill" d="M16 11.5a3.5 3.5 0 1 1 0 7a3.5 3.5 0 0 1 0-7z"/><path d="M16 4l9 9.5L16 28 7 13.5z"/><path d="M16 18.5V28"/></svg></span>
+				<h3>Brand Identity &amp; Strategy</h3>
+				<p>Logos, visual systems and brand voice built on real research, so your brand looks and feels right everywhere.</p>
+				<ul class="tag-list"><li>Logo</li><li>Guidelines</li><li>Naming</li><li>Packaging</li></ul>
+				<a class="link-arrow" href="service-details.html">Explore service<span class="visually-hidden"> about Brand Identity &amp; Strategy</span> <i class="bi bi-arrow-up-right"></i></a>
+			</article>
+			<article class="bento-card reveal delay-1">
+				<span class="bento-card__num">02</span>
+				<span class="icon-box"><svg class="duo-icon" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><path class="duo-icon__fill" d="M9 16.5h7a1.5 1.5 0 0 1 1.5 1.5v4a1.5 1.5 0 0 1-1.5 1.5H9A1.5 1.5 0 0 1 7.5 22v-4A1.5 1.5 0 0 1 9 16.5z"/><rect x="4" y="6" width="24" height="20" rx="3"/><path d="M4 12h24M21 17h3M21 21h3"/></svg></span>
+				<h3>UI / UX Design</h3>
+				<p>Clear, beautiful interfaces that turn visitors into customers.</p>
+				<a class="link-arrow" href="service-details.html">Learn more<span class="visually-hidden"> about UI / UX Design</span> <i class="bi bi-arrow-up-right"></i></a>
+			</article>
+			<article class="bento-card reveal delay-2">
+				<span class="bento-card__num">03</span>
+				<span class="icon-box icon-box--accent"><svg class="duo-icon" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><path class="duo-icon__fill" d="M16 12.5l3.5 3.5-3.5 3.5-3.5-3.5z"/><path d="M11 9l-7 7 7 7M21 9l7 7-7 7"/></svg></span>
+				<h3>Web Development</h3>
+				<p>Fast, secure websites and custom builds that scale with you.</p>
+				<a class="link-arrow" href="service-details.html">Learn more<span class="visually-hidden"> about Web Development</span> <i class="bi bi-arrow-up-right"></i></a>
+			</article>
+			<article class="bento-card reveal delay-1">
+				<span class="bento-card__num">04</span>
+				<span class="icon-box icon-box--accent"><svg class="duo-icon" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><path class="duo-icon__fill" d="M5 12.5h5v7H5z"/><path d="M10 12.5l11-6v19l-11-6zM5 12.5h5v7H5zM8 19.5l2 6h3l-1.5-6M25 12.5a4.5 4.5 0 0 1 0 7"/></svg></span>
+				<h3>Digital Marketing</h3>
+				<p>SEO, social and paid campaigns that bring the right people in.</p>
+				<a class="link-arrow" href="service-details.html">Learn more<span class="visually-hidden"> about Digital Marketing</span> <i class="bi bi-arrow-up-right"></i></a>
+			</article>
+			<article class="bento-card reveal delay-2">
+				<span class="bento-card__num">05</span>
+				<span class="icon-box"><svg class="duo-icon" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><path class="duo-icon__fill" d="M13 8h6a1.5 1.5 0 0 1 1.5 1.5v8a1.5 1.5 0 0 1-1.5 1.5h-6a1.5 1.5 0 0 1-1.5-1.5v-8A1.5 1.5 0 0 1 13 8z"/><rect x="8.5" y="3.5" width="15" height="25" rx="3.5"/><path d="M14 24h4"/></svg></span>
+				<h3>Mobile Apps</h3>
+				<p>iOS and Android apps with smooth, native-feeling experiences.</p>
+				<a class="link-arrow" href="service-details.html">Learn more<span class="visually-hidden"> about Mobile Apps</span> <i class="bi bi-arrow-up-right"></i></a>
+			</article>
+			<article class="bento-card bento-card--wide reveal">
+				<span class="icon-box"><svg class="duo-icon" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><path class="duo-icon__fill" d="M16 15a3 3 0 1 1 0 6a3 3 0 0 1 0-6z"/><rect x="4" y="10" width="24" height="16" rx="3"/><path d="M11 10l2-3.5h6L21 10"/><circle cx="16" cy="18" r="5.5"/><path d="M23.5 14h.01"/></svg></span>
+				<div>
+					<h3>Content &amp; Photography</h3>
+					<p>Photos, video and copy that tell your story the way it deserves to be told.</p>
+				</div>
+				<a class="btn btn-outline ms-md-auto flex-shrink-0" href="services.html">All Services <i class="bi bi-arrow-right"></i></a>
+			</article>
+			<article class="bento-card reveal delay-1">
+				<span class="bento-card__num">07</span>
+				<span class="icon-box icon-box--accent"><svg class="duo-icon" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><path class="duo-icon__fill" d="M5 21h4v6H5zM12.5 17h4v10h-4zM20 13h4v14h-4z"/><path d="M5 15l7-6 5 4 10-8M21 5h6v6"/></svg></span>
+				<h3>Growth Consulting</h3>
+				<p>Data-driven plans to grow revenue month after month.</p>
+				<a class="link-arrow" href="service-details.html">Learn more<span class="visually-hidden"> about Growth Consulting</span> <i class="bi bi-arrow-up-right"></i></a>
+			</article>
+		</div>
+
+	</div>
+</section>
+
+<section class="py-5">
+	<div class="container">
+		<div class="cta-box reveal reveal--zoom">
+			<span class="blob blob--1" aria-hidden="true"></span>
+			<span class="blob blob--2" aria-hidden="true"></span>
+			<span class="eyebrow">Let's work together</span>
+			<h2 class="cta-title">Have a project in mind? <em>Let's talk.</em></h2>
+			<p class="mx-auto mb-4 mw-520">Tell us about your idea and we'll get back to you within 24 hours with a free plan and quote.</p>
+			<div class="d-flex flex-wrap justify-content-center gap-3">
+				<a class="btn btn-accent btn-lg" href="contact.html">Start a Project <i class="bi bi-arrow-right"></i></a>
+				<a class="btn btn-light-ghost btn-lg" href="contact.html"><i class="bi bi-telephone"></i> Book a Call</a>
+			</div>
+		</div>
+	</div>
+</section>
+
+</main>
+
+<!-- Footer style 1: dark, four columns, large outline word -->
+<footer class="site-footer footer-dark">
+	<div class="container">
+		<div class="row g-5">
+			<div class="col-lg-4">
+				<a class="brand mb-4" href="index.html"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+				<p class="mb-4 mw-340">A creative digital studio in Melbourne crafting brands, websites and products that people remember.</p>
+<div class="social">
+	<a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+	<a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+	<a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+	<a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+	<a href="#" aria-label="Dribbble"><i class="bi bi-dribbble"></i></a>
+</div>
+
+			</div>
+			<div class="col-6 col-lg-2">
+				<h2 class="footer-title">Company</h2>
+				<ul class="footer-links"><li><a href="about.html">About Us</a></li><li><a href="team.html">Our Team</a></li><li><a href="portfolio-grid-3.html">Portfolio</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="blog-grid.html">Blog</a></li></ul>
+			</div>
+			<div class="col-6 col-lg-2">
+				<h2 class="footer-title">Services</h2>
+				<ul class="footer-links"><li><a href="service-details.html">Branding</a></li><li><a href="service-details.html">Web Design</a></li><li><a href="service-details.html">Development</a></li><li><a href="service-details.html">Marketing</a></li><li><a href="service-details.html">Mobile Apps</a></li></ul>
+			</div>
+			<div class="col-lg-4">
+				<h2 class="footer-title">Get in touch</h2>
+				<ul class="footer-links footer-contact">
+					<li><i class="bi bi-geo-alt"></i>120 Collins Street, Melbourne VIC 3000, Australia</li>
+					<li><i class="bi bi-envelope"></i><a href="mailto:hello@simply.example">hello@simply.example</a></li>
+					<li><i class="bi bi-telephone"></i><a href="tel:+61390000000">+61&nbsp;3&nbsp;9000&nbsp;0000</a></li>
+				</ul>
+				<form class="newsletter" data-demo-form>
+					<label class="visually-hidden" for="nl-f1">Email address</label>
+					<input id="nl-f1" type="email" placeholder="Your email for our newsletter" required>
+					<button type="submit" aria-label="Subscribe"><i class="bi bi-send"></i></button>
+					<div class="form-alert"><i class="bi bi-check2-circle"></i>Thanks for subscribing!</div>
+				</form>
+			</div>
+		</div>
+		<div class="footer-word" aria-hidden="true">simply</div>
+	</div>
+	<div class="footer-bottom">
+		<div class="container">
+			<span>&copy; <span data-year>2026</span> Simply. All rights reserved.</span>
+			<span class="footer-bottom-links"><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="privacy-policy.html#p-3">Cookies</a></span>
+		</div>
+	</div>
+
+</footer>
+
+<div class="search-overlay" role="dialog" aria-label="Search" inert>
+	<button type="button" class="icon-btn search-close" aria-label="Close search"><i class="bi bi-x-lg"></i></button>
+	<form class="position-relative" action="blog-grid.html" role="search">
+		<label class="visually-hidden" for="site-search">Search</label>
+		<input id="site-search" type="search" name="s" placeholder="Type to search..." autocomplete="off">
+		<button class="search-submit" type="submit" aria-label="Submit search"><i class="bi bi-arrow-right"></i></button>
+		<div class="search-tags">Popular: <a href="services.html">Branding</a><a href="portfolio-grid-3.html">Web Design</a><a href="blog-grid.html">UI / UX</a><a href="pricing.html">Pricing</a></div>
+	</form>
+</div>
+
+<button type="button" class="to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+<script src="assets/vendor/jquery.min.js" defer></script>
+<script src="assets/vendor/bootstrap.bundle.min.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+
+</body>
+</html>

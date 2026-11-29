@@ -1,0 +1,89 @@
+<main id="main">
+<section class="page-hero ">
+	<span class="blob blob--1" aria-hidden="true"></span>
+	<span class="blob blob--2" aria-hidden="true"></span>
+	<span class="deco-ring" aria-hidden="true"></span>
+	<div class="container">
+		<span class="eyebrow reveal">Elements</span>
+		<h1 class="reveal delay-1">Buttons</h1>
+		<p class="reveal delay-2">Rounded pill buttons with a soft shine on hover.</p>
+		<nav aria-label="Breadcrumb" class="reveal delay-3">
+			<ol class="breadcrumb">
+				<li class="breadcrumb-item"><a routerLink="/">Home</a></li>
+				<li class="breadcrumb-item"><a routerLink="/elements">Elements</a></li>
+				<li class="breadcrumb-item active" aria-current="page">Buttons</li>
+			</ol>
+		</nav>
+	</div>
+</section>
+
+<section class="section">
+	<div class="container">
+		<nav class="el-nav reveal" aria-label="Elements">
+			<a class="el-nav__link active" data-nav="elements" aria-current="page" routerLink="/elements"><i class="bi bi-grid"></i>All</a>
+			<a class="el-nav__link" data-nav="elements-typography" routerLink="/elements-typography">Typography</a>
+			<a class="el-nav__link active" data-nav="elements-buttons" aria-current="page" routerLink="/elements-buttons">Buttons</a>
+			<a class="el-nav__link" data-nav="elements-forms" routerLink="/elements-forms">Forms</a>
+			<a class="el-nav__link" data-nav="elements-icon-boxes" routerLink="/elements-icon-boxes">Icon Boxes</a>
+			<a class="el-nav__link" data-nav="elements-tabs" routerLink="/elements-tabs">Tabs &amp; Accordions</a>
+			<a class="el-nav__link" data-nav="elements-counters" routerLink="/elements-counters">Counters</a>
+			<a class="el-nav__link" data-nav="elements-pricing" routerLink="/elements-pricing">Pricing</a>
+			<a class="el-nav__link" data-nav="elements-testimonials" routerLink="/elements-testimonials">Testimonials</a>
+			<a class="el-nav__link" data-nav="elements-team" routerLink="/elements-team">Team</a>
+			<a class="el-nav__link" data-nav="elements-alerts" routerLink="/elements-alerts">Alerts &amp; Modals</a>
+			<a class="el-nav__link" data-nav="elements-cta" routerLink="/elements-cta">Call to Action</a>
+		</nav>
+
+		<div class="el-head reveal"><h2>Styles</h2><p>.btn-primary, .btn-accent, .btn-outline, .btn-dark-solid, .btn-white, .btn-light-ghost</p></div>
+
+		<div class="el-box d-flex flex-wrap gap-3">
+			<a class="btn btn-primary" href="#">Primary</a>
+			<a class="btn btn-accent" href="#">Accent</a>
+			<a class="btn btn-outline" href="#">Outline</a>
+			<a class="btn btn-dark-solid" href="#">Dark</a>
+			<button class="btn btn-primary" type="button" disabled>Disabled</button>
+		</div>
+		<div class="el-box el-box--dark d-flex flex-wrap gap-3 mt-3">
+			<a class="btn btn-white" href="#">White</a>
+			<a class="btn btn-light-ghost" href="#">Ghost on dark</a>
+			<a class="btn btn-accent" href="#">Accent on dark</a>
+		</div>
+		<div class="el-head reveal"><h2>Sizes</h2><p>.btn-sm, default, .btn-lg</p></div>
+
+		<div class="el-box d-flex flex-wrap align-items-center gap-3">
+			<a class="btn btn-primary btn-sm" href="#">Small</a>
+			<a class="btn btn-primary" href="#">Default</a>
+			<a class="btn btn-primary btn-lg" href="#">Large</a>
+			<a class="btn btn-primary btn-lg w-100" href="#">Full width</a>
+		</div>
+		<div class="el-head reveal"><h2>With icons</h2><p>Add any Bootstrap Icon. Arrows slide on hover.</p></div>
+
+		<div class="el-box d-flex flex-wrap gap-3">
+			<a class="btn btn-primary" href="#">Get Started <i class="bi bi-arrow-right"></i></a>
+			<a class="btn btn-outline" href="#"><i class="bi bi-download"></i> Download</a>
+			<a class="btn btn-accent" href="#"><i class="bi bi-bag-plus"></i> Add to Cart</a>
+			<a class="btn btn-outline" href="#"><i class="bi bi-play-circle"></i> Watch Video</a>
+		</div>
+		<div class="el-head reveal"><h2>Icon buttons and links</h2><p>.icon-btn, .menu-toggle, .play-btn, .link-arrow</p></div>
+
+		<div class="el-box d-flex flex-wrap align-items-center gap-4">
+			<button type="button" class="icon-btn" aria-label="Search"><i class="bi bi-search"></i></button>
+			<button type="button" class="icon-btn icon-btn--lg" aria-label="Favourite"><i class="bi bi-heart"></i></button>
+			<button type="button" class="menu-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+			<button type="button" class="slider-btn" aria-label="Next"><i class="bi bi-chevron-right"></i></button>
+			<span class="play-btn shadow-soft" aria-hidden="true"><i class="bi bi-play-fill"></i></span>
+			<a class="link-arrow" href="#">Learn more <i class="bi bi-arrow-up-right"></i></a>
+		</div>
+		<div class="el-head reveal"><h2>Round call to action</h2><p>.footer-round-btn and the rotating .ring-btn</p></div>
+
+		<div class="el-box el-box--dark d-flex flex-wrap align-items-center gap-5">
+			<a class="footer-round-btn" href="#"><span><i class="bi bi-arrow-up-right"></i>Start a<br>Project</span></a>
+			<a class="ring-btn" href="#" aria-label="Start a project">
+				<svg class="ring-btn__ring" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="elRing" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs><text><textPath href="#elRing">START A PROJECT &#8226; START A PROJECT &#8226; START A PROJECT &#8226; </textPath></text></svg>
+				<span class="ring-btn__core"><i class="bi bi-arrow-up-right"></i></span>
+			</a>
+		</div>
+	</div>
+</section>
+
+</main>

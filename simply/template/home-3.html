@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en-AU" data-bs-theme="light" data-color="indigo">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Creative Studio | Simply</title>
+	<meta name="description" content="An independent creative studio for brands, spaces and film. See our work, services and process, then start a project with our Melbourne team.">
+	
+	<!-- Social sharing. Change og:image to a full URL (https://your-domain/...) and add og:url + canonical when the site is live. -->
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Simply">
+	<meta property="og:title" content="Creative Studio | Simply">
+	<meta property="og:description" content="An independent creative studio for brands, spaces and film. See our work, services and process, then start a project with our Melbourne team.">
+	<meta property="og:image" content="assets/img/og-image.jpg">
+	<meta property="og:locale" content="en_AU">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="theme-color" content="#5b4bff">
+	<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+	<script>
+		/* Preload the main fonts. Skipped when a page is opened straight from disk (file://), where browsers block font preloads. */
+		if (location.protocol !== 'file:') ['assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2', 'assets/fonts/inter-latin-wght-normal.woff2', 'assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff2?e34853135f9e39acf64315236852cd5a'].forEach(function (f) { var l = document.createElement('link'); l.rel = 'preload'; l.as = 'font'; l.type = 'font/woff2'; l.crossOrigin = 'anonymous'; l.href = f; document.head.appendChild(l); });
+	</script>
+	<link rel="preload" href="assets/img/slider/slide-1.webp" as="image" fetchpriority="high">
+	<link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+	<link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+	<link rel="stylesheet" href="assets/vendor/swiper-bundle.min.css">
+	<link rel="stylesheet" href="assets/css/style.css">
+	
+
+	<script>
+		/* Style options (colour, dark mode, boxed layout, heading font, animation style) saved by the visitor, applied before paint. */
+		(function () { var d = document.documentElement; try { ['theme:data-bs-theme', 'color:data-color', 'layout:data-layout', 'font:data-font', 'animation:data-animation'].forEach(function (p) { var k = p.split(':'), v = localStorage.getItem('simply-' + k[0]); if (v) d.setAttribute(k[1], v); }); } catch (e) {} d.classList.add('js'); setTimeout(function () { if (!window.simplyReady) d.classList.add('no-anim'); }, 4000); })();
+	</script>
+</head>
+<body class="">
+
+<!-- Header style 4: light text for dark heroes -->
+<header class="site-header site-header--dark">
+	<nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+		<div class="container">
+			<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+
+			<div class="offcanvas offcanvas-end" tabindex="-1" id="siteMenu" aria-labelledby="siteMenuLabel">
+				<div class="offcanvas-header">
+					<a class="brand" id="siteMenuLabel" href="index.html"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+					<button type="button" class="icon-btn" data-bs-dismiss="offcanvas" aria-label="Close menu"><i class="bi bi-x-lg"></i></button>
+				</div>
+				<div class="offcanvas-body">
+					<ul class="navbar-nav main-nav">
+						<li class="nav-item dropdown">
+							<a class="nav-link dropdown-toggle active" data-nav="home" aria-current="page" href="index.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Home</a>
+							<ul class="dropdown-menu">
+								<li><a class="dropdown-item" data-nav="home-1" href="index.html">Creative Agency</a></li>
+								<li><a class="dropdown-item" data-nav="home-2" href="home-2.html">Business Consulting</a></li>
+								<li><a class="dropdown-item active" data-nav="home-3" aria-current="page" href="home-3.html">Creative Studio <span class="menu-badge">Dark</span></a></li>
+								<li><a class="dropdown-item" data-nav="home-4" href="home-4.html">Video Hero <span class="menu-badge">New</span></a></li>
+							</ul>
+						</li>
+						<li class="nav-item dropdown dropdown-mega dropdown-mega--wide">
+							<a class="nav-link dropdown-toggle" data-nav="pages" href="about.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Pages</a>
+							<div class="dropdown-menu">
+								<div class="row g-2">
+									<div class="col-lg-3">
+										<p class="mega-title"><i class="bi bi-buildings"></i>Company</p>
+										<a class="dropdown-item" data-nav="about" href="about.html">About Us <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="about-2" href="about-2.html">About Us 2</a>
+										<a class="dropdown-item" data-nav="about-3" href="about-3.html">About Us 3 <span class="menu-badge">Dark</span></a>
+										<a class="dropdown-item" data-nav="team" href="team.html">Our Team</a>
+										<a class="dropdown-item" data-nav="team-2" href="team-2.html">Our Team 2</a>
+										<a class="dropdown-item" data-nav="team-details" href="team-details.html">Team Member</a>
+										<a class="dropdown-item" data-nav="careers" href="careers.html">Careers</a>
+										<a class="dropdown-item" data-nav="career-details" href="career-details.html">Career Details</a>
+										<a class="dropdown-item" data-nav="clients" href="clients.html">Clients</a>
+										<a class="dropdown-item" data-nav="testimonials" href="testimonials.html">Testimonials</a>
+									</div>
+									<div class="col-lg-3">
+										<p class="mega-title"><i class="bi bi-stars"></i>Services</p>
+										<a class="dropdown-item" data-nav="services" href="services.html">Services</a>
+										<a class="dropdown-item" data-nav="services-2" href="services-2.html">Services 2</a>
+										<a class="dropdown-item" data-nav="services-3" href="services-3.html">Services 3</a>
+										<a class="dropdown-item" data-nav="service-details" href="service-details.html">Service Details</a>
+										<a class="dropdown-item" data-nav="pricing" href="pricing.html">Pricing <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="pricing-2" href="pricing-2.html">Pricing 2</a>
+										<a class="dropdown-item" data-nav="faq" href="faq.html">FAQ</a>
+										<a class="dropdown-item" data-nav="faq-2" href="faq-2.html">FAQ 2</a>
+										<a class="dropdown-item" data-nav="gallery" href="gallery.html">Gallery Grid</a>
+										<a class="dropdown-item" data-nav="gallery-masonry" href="gallery-masonry.html">Gallery Masonry</a>
+										<a class="dropdown-item" data-nav="gallery-carousel" href="gallery-carousel.html">Gallery Carousel</a>
+									</div>
+									<div class="col-lg-3">
+										<p class="mega-title"><i class="bi bi-tools"></i>Utility</p>
+										<a class="dropdown-item" data-nav="contact" href="contact.html">Contact <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="contact-2" href="contact-2.html">Contact 2</a>
+										<a class="dropdown-item" data-nav="contact-3" href="contact-3.html">Contact 3</a>
+										<a class="dropdown-item" data-nav="login" href="login.html">Log In</a>
+										<a class="dropdown-item" data-nav="register" href="register.html">Register</a>
+										<a class="dropdown-item" data-nav="forgot-password" href="forgot-password.html">Forgot Password</a>
+										<a class="dropdown-item" data-nav="coming-soon" href="coming-soon.html">Coming Soon</a>
+										<a class="dropdown-item" data-nav="maintenance" href="maintenance.html">Maintenance</a>
+										<a class="dropdown-item" data-nav="404" href="404.html">404 Page</a>
+										<a class="dropdown-item" data-nav="404-2" href="404-2.html">404 Page 2</a>
+										<a class="dropdown-item" data-nav="search-results" href="search-results.html">Search Results</a>
+										<a class="dropdown-item" data-nav="thank-you" href="thank-you.html">Thank You</a>
+										<a class="dropdown-item" data-nav="terms" href="terms.html">Terms</a>
+										<a class="dropdown-item" data-nav="privacy-policy" href="privacy-policy.html">Privacy Policy</a>
+									</div>
+									<div class="col-lg-3">
+										<p class="mega-title"><i class="bi bi-grid-1x2"></i>Elements</p>
+										<a class="dropdown-item" data-nav="elements" href="elements.html">All Elements <span class="menu-badge">12</span></a>
+										<a class="dropdown-item" data-nav="elements-typography" href="elements-typography.html">Typography</a>
+										<a class="dropdown-item" data-nav="elements-buttons" href="elements-buttons.html">Buttons</a>
+										<a class="dropdown-item" data-nav="elements-forms" href="elements-forms.html">Forms</a>
+										<a class="dropdown-item" data-nav="elements-icon-boxes" href="elements-icon-boxes.html">Icon Boxes</a>
+										<a class="dropdown-item" data-nav="elements-tabs" href="elements-tabs.html">Tabs &amp; Accordions</a>
+										<a class="dropdown-item" data-nav="elements-counters" href="elements-counters.html">Counters</a>
+										<a class="dropdown-item" data-nav="elements-pricing" href="elements-pricing.html">Pricing Tables</a>
+										<a class="dropdown-item" data-nav="elements-testimonials" href="elements-testimonials.html">Testimonials</a>
+										<a class="dropdown-item" data-nav="elements-alerts" href="elements-alerts.html">Alerts &amp; Modals</a>
+										<a class="dropdown-item" data-nav="headers" href="headers.html">Header Styles <span class="menu-badge">5</span></a>
+										<a class="dropdown-item" data-nav="footers" href="footers.html">Footer Styles <span class="menu-badge">4</span></a>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li class="nav-item dropdown dropdown-mega">
+							<a class="nav-link dropdown-toggle" data-nav="portfolio" href="portfolio-grid-3.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Portfolio</a>
+							<div class="dropdown-menu">
+								<div class="row g-2">
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-grid"></i>Portfolio Layouts</p>
+										<a class="dropdown-item" data-nav="portfolio-grid-2" href="portfolio-grid-2.html">Grid 2 Columns</a>
+										<a class="dropdown-item" data-nav="portfolio-grid-3" href="portfolio-grid-3.html">Grid 3 Columns <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="portfolio-grid-4" href="portfolio-grid-4.html">Grid 4 Columns</a>
+										<a class="dropdown-item" data-nav="portfolio-masonry" href="portfolio-masonry.html">Masonry <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="portfolio-wide" href="portfolio-wide.html">Wide, No Gap</a>
+										<a class="dropdown-item" data-nav="portfolio-list" href="portfolio-list.html">List / Showcase</a>
+									</div>
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-file-earmark-richtext"></i>Project Details</p>
+										<a class="dropdown-item" data-nav="portfolio-details" href="portfolio-details.html">Details Classic</a>
+										<a class="dropdown-item" data-nav="portfolio-details-2" href="portfolio-details-2.html">Details Gallery Slider</a>
+										<a class="dropdown-item" data-nav="portfolio-details-3" href="portfolio-details-3.html">Details Sticky Info</a>
+									</div>
+									<div class="col-lg-4">
+										<a class="mega-promo" href="portfolio-masonry.html">
+											<img src="assets/img/portfolio/work-5.webp" width="300" height="400" alt="" loading="lazy">
+											<span>250+ projects for brands we love <i class="bi bi-arrow-up-right"></i></span>
+										</a>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li class="nav-item dropdown dropdown-mega">
+							<a class="nav-link dropdown-toggle" data-nav="blog" href="blog-grid.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Blog</a>
+							<div class="dropdown-menu">
+								<div class="row g-2">
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-journal-text"></i>Blog Layouts</p>
+										<a class="dropdown-item" data-nav="blog-grid" href="blog-grid.html">Grid, No Sidebar <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="blog-grid-sidebar" href="blog-grid-sidebar.html">Grid, Right Sidebar</a>
+										<a class="dropdown-item" data-nav="blog-grid-left" href="blog-grid-left.html">Grid, Left Sidebar</a>
+										<a class="dropdown-item" data-nav="blog-list" href="blog-list.html">List</a>
+										<a class="dropdown-item" data-nav="blog-masonry" href="blog-masonry.html">Masonry</a>
+										<a class="dropdown-item" data-nav="blog-classic" href="blog-classic.html">Classic</a>
+									</div>
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-file-text"></i>Post Details</p>
+										<a class="dropdown-item" data-nav="blog-details" href="blog-details.html">Right Sidebar</a>
+										<a class="dropdown-item" data-nav="blog-details-left" href="blog-details-left.html">Left Sidebar</a>
+										<a class="dropdown-item" data-nav="blog-details-full" href="blog-details-full.html">Full Width</a>
+									</div>
+									<div class="col-lg-4">
+										<a class="mega-promo" href="blog-details.html">
+											<img src="assets/img/blog/blog-2.webp" width="300" height="400" alt="" loading="lazy">
+											<span>How we make websites load in under one second <i class="bi bi-arrow-up-right"></i></span>
+										</a>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li class="nav-item dropdown dropdown-mega">
+							<a class="nav-link dropdown-toggle" data-nav="shop" href="shop-home.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Shop</a>
+							<div class="dropdown-menu">
+								<div class="row g-2">
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-bag"></i>Shop Layouts</p>
+										<a class="dropdown-item" href="shop-home.html">Store Home <span class="menu-badge">New</span></a>
+										<a class="dropdown-item" href="shop.html">Shop, Sidebar</a>
+										<a class="dropdown-item" href="shop-full.html">Shop, Full Width</a>
+										<a class="dropdown-item" href="shop-list.html">Shop, List View</a>
+										<a class="dropdown-item" href="product.html">Product Simple</a>
+										<a class="dropdown-item" href="product-variable.html">Product Variable</a>
+									</div>
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-cart3"></i>Shop Pages</p>
+										<a class="dropdown-item" href="cart.html">Cart</a>
+										<a class="dropdown-item" href="cart-empty.html">Empty Cart</a>
+										<a class="dropdown-item" href="checkout.html">Checkout</a>
+										<a class="dropdown-item" href="order-received.html">Order Received</a>
+										<a class="dropdown-item" href="my-account.html">My Account</a>
+										<a class="dropdown-item" href="account-login.html">Login &amp; Register</a>
+										<a class="dropdown-item" href="wishlist.html">Wishlist</a>
+										<a class="dropdown-item" href="track-order.html">Track Order</a>
+									</div>
+									<div class="col-lg-4">
+										<a class="mega-promo" href="shop-home.html">
+											<img src="assets/img/shop/product-6.webp" width="300" height="300" alt="" loading="lazy">
+											<span>Simply Store: spring sale up to 30% off <i class="bi bi-arrow-up-right"></i></span>
+										</a>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li class="nav-item"><a class="nav-link" data-nav="contact" href="contact.html">Contact</a></li>
+					</ul>
+
+					<div class="mobile-extra">
+						<a class="btn btn-primary w-100 mb-4" href="contact.html">Start a Project <i class="bi bi-arrow-right"></i></a>
+						<a class="contact-line" href="mailto:hello@simply.example"><i class="bi bi-envelope"></i>hello@simply.example</a>
+						<a class="contact-line" href="tel:+61390000000"><i class="bi bi-telephone"></i>+61&nbsp;3&nbsp;9000&nbsp;0000</a>
+						<div class="social mt-3">
+							<a class="icon-btn" href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+							<a class="icon-btn" href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+							<a class="icon-btn" href="#" aria-label="Dribbble"><i class="bi bi-dribbble"></i></a>
+							<a class="icon-btn" href="#" aria-label="Behance"><i class="bi bi-behance"></i></a>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="header-actions">
+				<button type="button" class="icon-btn theme-toggle" aria-label="Toggle dark mode"><i class="bi bi-moon-stars"></i><i class="bi bi-sun"></i></button>
+				<button type="button" class="icon-btn" data-search-open aria-label="Search"><i class="bi bi-search"></i></button>
+				<a class="btn btn-accent d-none d-sm-inline-flex" href="contact.html">Let's Talk <i class="bi bi-arrow-right"></i></a>
+				<button class="menu-toggle d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#siteMenu" aria-controls="siteMenu" aria-label="Open menu"><span></span><span></span><span></span></button>
+			</div>
+
+		</div>
+	</nav>
+</header>
+
+<main id="main">
+<!-- Full-screen slider -->
+<section class="hero-slider" data-slider>
+	<div class="swiper" data-swiper="hero">
+		<div class="swiper-wrapper">
+			<div class="swiper-slide">
+				<div class="hero-slide">
+					<div class="hero-slide__bg"><img src="assets/img/slider/slide-1.webp" width="1920" height="1080" alt="" fetchpriority="high"></div>
+					<div class="container on-dark">
+						<span class="eyebrow slide-anim">Independent Creative Studio</span>
+						<h1 class="slide-anim">Design that <em>moves</em> people</h1>
+						<p class="slide-anim">We are a small studio making brands, websites and films for people who care about the details.</p>
+						<div class="d-flex flex-wrap gap-3 slide-anim"><a class="btn btn-accent btn-lg" href="portfolio-wide.html">Explore Our Work <i class="bi bi-arrow-right"></i></a><a class="btn btn-light-ghost btn-lg" href="about.html">About the Studio</a></div>
+					</div>
+				</div>
+			</div>
+			<div class="swiper-slide">
+				<div class="hero-slide">
+					<div class="hero-slide__bg"><img src="assets/img/slider/slide-2.webp" width="1920" height="1080" alt="" loading="lazy"></div>
+					<div class="container on-dark">
+						<span class="eyebrow slide-anim">Architecture &amp; Spaces</span>
+						<h2 class="slide-anim">Build <em>bold</em> ideas</h2>
+						<p class="slide-anim">From first sketch to final build, we shape spaces and identities that stand the test of time.</p>
+						<div class="d-flex flex-wrap gap-3 slide-anim"><a class="btn btn-accent btn-lg" href="portfolio-list.html">See Projects <i class="bi bi-arrow-right"></i></a></div>
+					</div>
+				</div>
+			</div>
+			<div class="swiper-slide">
+				<div class="hero-slide">
+					<div class="hero-slide__bg"><img src="assets/img/slider/slide-3.webp" width="1920" height="1080" alt="" loading="lazy"></div>
+					<div class="container on-dark">
+						<span class="eyebrow slide-anim">Brand &amp; Motion</span>
+						<h2 class="slide-anim">Stories in <em>colour</em></h2>
+						<p class="slide-anim">Identity systems and motion design that make your brand impossible to ignore.</p>
+						<div class="d-flex flex-wrap gap-3 slide-anim"><a class="btn btn-accent btn-lg" href="services.html">Our Services <i class="bi bi-arrow-right"></i></a></div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	<div class="hero-slider__ui">
+		<div class="container">
+			<div class="hero-fraction"><span class="slider-fraction"></span><span class="hero-progress"><span></span></span></div>
+			<span class="scroll-hint"><span class="mouse"></span>Scroll</span>
+			<div class="slider-nav">
+				<button type="button" class="slider-btn slider-prev" aria-label="Previous slide"><i class="bi bi-arrow-left"></i></button>
+				<button type="button" class="slider-btn slider-next" aria-label="Next slide"><i class="bi bi-arrow-right"></i></button>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- Intro -->
+<section class="section section--dark">
+	<div class="container">
+		<div class="row g-5 align-items-end">
+			<div class="col-lg-8">
+				<span class="eyebrow reveal">The studio</span>
+				<h2 class="reveal delay-1    " data-text-fill>We're a team of designers, makers and storytellers in Melbourne. For 12 years we've helped brands find their voice and <span class="text-accent">share it with the world.</span></h2>
+			</div>
+			<div class="col-lg-4 reveal delay-2">
+				<a class="footer-round-btn ms-lg-auto" href="about.html"><span><i class="bi bi-arrow-up-right"></i>About<br>Us</span></a>
+			</div>
+		</div>
+		<div class="stats stats--plain mt-5 pt-4 stats--on-dark">
+			<div class="stat"><div class="stat__num"><span data-count="250">250</span><sup>+</sup></div><div class="stat__label">Projects</div></div>
+			<div class="stat"><div class="stat__num"><span data-count="40">40</span><sup>+</sup></div><div class="stat__label">Awards</div></div>
+			<div class="stat"><div class="stat__num"><span data-count="18">18</span></div><div class="stat__label">Team members</div></div>
+			<div class="stat"><div class="stat__num"><span data-count="12">12</span></div><div class="stat__label">Years</div></div>
+		</div>
+	</div>
+</section>
+
+<!-- Works, wide grid -->
+<section class="section-sm section--dark pt-0">
+	<div class="container">
+		<div class="section-head section-head--wide">
+			<div>
+				<span class="section-num reveal"><b>01</b>Featured work</span>
+				<h2 class="section-title reveal mb-0 delay-1">Recent projects</h2>
+			</div>
+			<a class="btn btn-light-ghost reveal delay-2" href="portfolio-wide.html">All Projects <i class="bi bi-arrow-right"></i></a>
+		</div>
+	</div>
+	<div class="works-wide works-wide--3">
+				<div class=" reveal delay-0" data-cat="branding">
+					<a class="work " href="portfolio-details.html">
+						<div class="work__img"><img src="assets/img/portfolio/work-1.webp" width="1200" height="1498" alt="Nexora Brand Identity project" loading="lazy" decoding="async"></div>
+						<div class="work__info"><div><span class="work__cat">Branding</span><h3 class="work__title">Nexora Brand Identity</h3></div><span class="work__arrow"><i class="bi bi-arrow-up-right"></i></span></div>
+					</a>
+				</div>
+
+				<div class=" reveal delay-1" data-cat="web">
+					<a class="work " href="portfolio-details-2.html">
+						<div class="work__img"><img src="assets/img/portfolio/work-2.webp" width="1200" height="800" alt="Lumio Gallery Website project" loading="lazy" decoding="async"></div>
+						<div class="work__info"><div><span class="work__cat">Web Design</span><h3 class="work__title">Lumio Gallery Website</h3></div><span class="work__arrow"><i class="bi bi-arrow-up-right"></i></span></div>
+					</a>
+				</div>
+
+				<div class=" reveal delay-2" data-cat="app">
+					<a class="work " href="portfolio-details-3.html">
+						<div class="work__img"><img src="assets/img/portfolio/work-10.webp" width="1200" height="1819" alt="Orbita Mobile Banking project" loading="lazy" decoding="async"></div>
+						<div class="work__info"><div><span class="work__cat">Mobile App</span><h3 class="work__title">Orbita Mobile Banking</h3></div><span class="work__arrow"><i class="bi bi-arrow-up-right"></i></span></div>
+					</a>
+				</div>
+
+				<div class=" reveal delay-0" data-cat="web">
+					<a class="work " href="portfolio-details.html">
+						<div class="work__img"><img src="assets/img/portfolio/work-4.webp" width="1200" height="800" alt="Quantix Analytics project" loading="lazy" decoding="async"></div>
+						<div class="work__info"><div><span class="work__cat">Web App</span><h3 class="work__title">Quantix Analytics</h3></div><span class="work__arrow"><i class="bi bi-arrow-up-right"></i></span></div>
+					</a>
+				</div>
+
+				<div class=" reveal delay-1" data-cat="print">
+					<a class="work " href="portfolio-details-2.html">
+						<div class="work__img"><img src="assets/img/portfolio/work-5.webp" width="1200" height="1651" alt="Atlas Architecture Book project" loading="lazy" decoding="async"></div>
+						<div class="work__info"><div><span class="work__cat">Print</span><h3 class="work__title">Atlas Architecture Book</h3></div><span class="work__arrow"><i class="bi bi-arrow-up-right"></i></span></div>
+					</a>
+				</div>
+
+				<div class=" reveal delay-2" data-cat="branding">
+					<a class="work " href="portfolio-details-3.html">
+						<div class="work__img"><img src="assets/img/portfolio/work-3.webp" width="1200" height="900" alt="Bloom Studio Rebrand project" loading="lazy" decoding="async"></div>
+						<div class="work__info"><div><span class="work__cat">Branding</span><h3 class="work__title">Bloom Studio Rebrand</h3></div><span class="work__arrow"><i class="bi bi-arrow-up-right"></i></span></div>
+					</a>
+				</div>
+
+	</div>
+</section>
+
+<!-- Services rows -->
+<section class="section section--dark">
+	<div class="container">
+		<div class="section-head section-head--wide">
+			<div>
+				<span class="eyebrow reveal">What we do</span>
+				<h2 class="section-title reveal mb-0 delay-1">Services</h2>
+			</div>
+			<p class="section-lead reveal delay-2 mw-420">Four things, done really well. Pick one or let us handle the whole journey.</p>
+		</div>
+		<div class="service-rows">
+			<a class="service-row reveal" href="service-details.html"><span class="service-row__num">01</span><h3>Brand Identity</h3><p>Naming, logos, visual systems and guidelines that grow with you.</p><span class="service-row__arrow"><i class="bi bi-arrow-up-right"></i></span></a>
+			<a class="service-row reveal" href="service-details.html"><span class="service-row__num">02</span><h3>Digital Design</h3><p>Websites and apps that look beautiful and work for everyone.</p><span class="service-row__arrow"><i class="bi bi-arrow-up-right"></i></span></a>
+			<a class="service-row reveal" href="service-details.html"><span class="service-row__num">03</span><h3>Motion &amp; Film</h3><p>Animation and short films that bring your story to life.</p><span class="service-row__arrow"><i class="bi bi-arrow-up-right"></i></span></a>
+			<a class="service-row reveal" href="service-details.html"><span class="service-row__num">04</span><h3>Spaces &amp; Print</h3><p>Signage, packaging and printed pieces people love to hold.</p><span class="service-row__arrow"><i class="bi bi-arrow-up-right"></i></span></a>
+		</div>
+	</div>
+</section>
+
+<div class="marquee marquee--flat marquee--primary" aria-hidden="true">
+	<div class="marquee__track">
+		<div class="marquee__group">
+			<span class="marquee__item">Branding</span><span class="marquee__star">&#10022;</span>
+			<span class="marquee__item marquee__item--outline">Web Design</span><span class="marquee__star">&#10022;</span>
+			<span class="marquee__item">Development</span><span class="marquee__star">&#10022;</span>
+			<span class="marquee__item marquee__item--outline">Marketing</span><span class="marquee__star">&#10022;</span>
+			<span class="marquee__item">Strategy</span><span class="marquee__star">&#10022;</span>
+			<span class="marquee__item marquee__item--outline">UI / UX</span><span class="marquee__star">&#10022;</span>
+		</div>
+		<div class="marquee__group">
+			<span class="marquee__item">Branding</span><span class="marquee__star">&#10022;</span>
+			<span class="marquee__item marquee__item--outline">Web Design</span><span class="marquee__star">&#10022;</span>
+			<span class="marquee__item">Development</span><span class="marquee__star">&#10022;</span>
+			<span class="marquee__item marquee__item--outline">Marketing</span><span class="marquee__star">&#10022;</span>
+			<span class="marquee__item">Strategy</span><span class="marquee__star">&#10022;</span>
+			<span class="marquee__item marquee__item--outline">UI / UX</span><span class="marquee__star">&#10022;</span>
+		</div>
+	</div>
+</div>
+
+<!-- Testimonial -->
+<section class="section section--dark" data-slider>
+	<div class="container">
+		<div class="swiper" data-swiper="testimonials">
+			<div class="swiper-wrapper">
+				<div class="swiper-slide">
+					<figure class="testi-big m-0">
+						<div class="stars mb-4 fs-5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+						<blockquote>&ldquo;Working with Simply felt like working with friends who happen to be brilliant. Our new identity has changed how people see us.&rdquo;</blockquote>
+						<figcaption class="testi-person"><img src="assets/img/team/team-10.webp" width="60" height="60" alt="" loading="lazy"><div><strong>Amelia Brooks</strong><span>Marketing Director, Lumio</span></div></figcaption>
+					</figure>
+				</div>
+				<div class="swiper-slide">
+					<figure class="testi-big m-0">
+						<div class="stars mb-4 fs-5">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+						<blockquote>&ldquo;They took a rough idea and turned it into a film our whole industry is talking about. Calm, clever and always on time.&rdquo;</blockquote>
+						<figcaption class="testi-person"><img src="assets/img/team/team-9.webp" width="60" height="60" alt="" loading="lazy"><div><strong>Robert Ellis</strong><span>CEO, Veloce</span></div></figcaption>
+					</figure>
+				</div>
+			</div>
+		</div>
+		<div class="dots slider-dots dots--center"></div>
+	</div>
+</section>
+
+<!-- Team -->
+<section class="section">
+	<div class="container">
+		<div class="section-head section-head--wide">
+			<div>
+				<span class="eyebrow reveal">The people</span>
+				<h2 class="section-title reveal mb-0 delay-1">Small team, big talent</h2>
+			</div>
+			<a class="btn btn-outline reveal delay-2" href="team.html">Meet Everyone <i class="bi bi-arrow-right"></i></a>
+		</div>
+		<div class="row g-4">
+			<div class="col-sm-6 col-lg-3 reveal delay-0">
+				<div class="team-card">
+					<div class="team-card__img"><img src="assets/img/team/team-5.webp" width="600" height="750" alt="Grace Mitchell" loading="lazy" decoding="async">
+						<div class="team-social"><a href="#" aria-label="Grace Mitchell on LinkedIn"><i class="bi bi-linkedin"></i></a><a href="#" aria-label="Grace Mitchell on X"><i class="bi bi-twitter-x"></i></a><a href="#" aria-label="Grace Mitchell on Dribbble"><i class="bi bi-dribbble"></i></a></div>
+					</div>
+					<h3>Grace Mitchell</h3><p>Marketing Lead</p>
+				</div>
+			</div>
+
+			<div class="col-sm-6 col-lg-3 reveal delay-1">
+				<div class="team-card">
+					<div class="team-card__img"><img src="assets/img/team/team-6.webp" width="600" height="750" alt="Oliver Hayes" loading="lazy" decoding="async">
+						<div class="team-social"><a href="#" aria-label="Oliver Hayes on LinkedIn"><i class="bi bi-linkedin"></i></a><a href="#" aria-label="Oliver Hayes on X"><i class="bi bi-twitter-x"></i></a><a href="#" aria-label="Oliver Hayes on Dribbble"><i class="bi bi-dribbble"></i></a></div>
+					</div>
+					<h3>Oliver Hayes</h3><p>Motion Designer</p>
+				</div>
+			</div>
+
+			<div class="col-sm-6 col-lg-3 reveal delay-2">
+				<div class="team-card">
+					<div class="team-card__img"><img src="assets/img/team/team-7.webp" width="600" height="750" alt="Chloe Turner" loading="lazy" decoding="async">
+						<div class="team-social"><a href="#" aria-label="Chloe Turner on LinkedIn"><i class="bi bi-linkedin"></i></a><a href="#" aria-label="Chloe Turner on X"><i class="bi bi-twitter-x"></i></a><a href="#" aria-label="Chloe Turner on Dribbble"><i class="bi bi-dribbble"></i></a></div>
+					</div>
+					<h3>Chloe Turner</h3><p>Project Manager</p>
+				</div>
+			</div>
+
+			<div class="col-sm-6 col-lg-3 reveal delay-3">
+				<div class="team-card">
+					<div class="team-card__img"><img src="assets/img/team/team-8.webp" width="600" height="750" alt="Henry Walsh" loading="lazy" decoding="async">
+						<div class="team-social"><a href="#" aria-label="Henry Walsh on LinkedIn"><i class="bi bi-linkedin"></i></a><a href="#" aria-label="Henry Walsh on X"><i class="bi bi-twitter-x"></i></a><a href="#" aria-label="Henry Walsh on Dribbble"><i class="bi bi-dribbble"></i></a></div>
+					</div>
+					<h3>Henry Walsh</h3><p>Front-end Developer</p>
+				</div>
+			</div>
+
+		</div>
+	</div>
+</section>
+
+<!-- Clients -->
+<section class="section-sm pt-0">
+	<div class="container">
+		<div class="logo-grid reveal">
+			<span class="client-logo" role="img" aria-label="Nexora"><svg viewBox="0 0 136 32" width="136" height="32" fill="currentColor" aria-hidden="true"><path d="M14 3 25 9.5v13L14 29 3 22.5v-13z" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="14" cy="16" r="4"/><text x="34" y="23" font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif" font-size="22" font-weight="800" font-style="normal" letter-spacing="0" textLength="96" lengthAdjust="spacingAndGlyphs">nexora</text></svg></span>
+
+			<span class="client-logo" role="img" aria-label="Lumio"><svg viewBox="0 0 120 32" width="120" height="32" fill="currentColor" aria-hidden="true"><circle cx="14" cy="16" r="11"/><path d="M14 5a11 11 0 0 1 11 11H14z" fill="var(--s-bg, #fff)" opacity=".55"/><text x="33" y="23" font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif" font-size="22" font-weight="700" font-style="normal" letter-spacing="0" textLength="80" lengthAdjust="spacingAndGlyphs">Lumio</text></svg></span>
+
+			<span class="client-logo" role="img" aria-label="Quantix"><svg viewBox="0 0 154 32" width="154" height="32" fill="currentColor" aria-hidden="true"><rect x="5" y="7" width="13" height="13" rx="2" transform="rotate(45 11.5 13.5)"/><rect x="11" y="12" width="13" height="13" rx="2" transform="rotate(45 17.5 18.5)" fill="none" stroke="currentColor" stroke-width="2.5"/><text x="36" y="23" font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif" font-size="19" font-weight="700" font-style="normal" letter-spacing="2" textLength="110" lengthAdjust="spacingAndGlyphs">QUANTIX</text></svg></span>
+
+			<span class="client-logo" role="img" aria-label="Veloce"><svg viewBox="0 0 128 32" width="128" height="32" fill="currentColor" aria-hidden="true"><path d="M6 26 13 6h4L10 26zm8 0 7-20h4l-7 20zm8 0 4-12h4l-4 12z"/><text x="36" y="23" font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif" font-size="22" font-weight="800" font-style="italic" letter-spacing="0" textLength="84" lengthAdjust="spacingAndGlyphs">veloce</text></svg></span>
+
+			<span class="client-logo" role="img" aria-label="Orbita"><svg viewBox="0 0 124 32" width="124" height="32" fill="currentColor" aria-hidden="true"><circle cx="14" cy="16" r="9" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="24" cy="7" r="3.5"/><text x="33" y="23" font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif" font-size="22" font-weight="600" font-style="normal" letter-spacing="0" textLength="84" lengthAdjust="spacingAndGlyphs">Orbita</text></svg></span>
+
+			<span class="client-logo" role="img" aria-label="Kinetic"><svg viewBox="0 0 144 32" width="144" height="32" fill="currentColor" aria-hidden="true"><path d="M3 22 9 10l6 12 6-12 6 12" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><text x="36" y="23" font-family="Plus Jakarta Sans, Inter, system-ui, sans-serif" font-size="20" font-weight="800" font-style="normal" letter-spacing="0" textLength="100" lengthAdjust="spacingAndGlyphs">KINETIC</text></svg></span>
+
+		</div>
+	</div>
+</section>
+
+<!-- Journal -->
+<section class="section section--surface">
+	<div class="container">
+		<div class="section-head section-head--wide">
+			<div>
+				<span class="section-num reveal"><b>04</b>Journal</span>
+				<h2 class="section-title reveal mb-0 delay-1">Notes from the studio</h2>
+			</div>
+			<a class="btn btn-outline reveal delay-2" href="blog-masonry.html">Read the Journal <i class="bi bi-arrow-right"></i></a>
+		</div>
+		<div class="row g-4 g-xl-5">
+				<div class="col-md-6 col-lg-4 reveal delay-0">
+					<article class="post-card ">
+						<a class="post-card__img" href="blog-details.html"><img src="assets/img/blog/blog-7.webp" width="1200" height="800" alt="" loading="lazy" decoding="async"><span class="post-card__cat">Productivity</span></a>
+						<div class="post-meta"><span><i class="bi bi-calendar3"></i>Sep 16, 2026</span><span><i class="bi bi-clock"></i>5 min read</span></div>
+						<h3><a href="blog-details.html">Time-blocking tips for busy creative teams</a></h3>
+						
+						<a class="link-arrow" href="blog-details.html">Read more<span class="visually-hidden">: Time-blocking tips for busy creative teams</span> <i class="bi bi-arrow-up-right"></i></a>
+					</article>
+				</div>
+
+				<div class="col-md-6 col-lg-4 reveal delay-1">
+					<article class="post-card ">
+						<a class="post-card__img" href="blog-details.html"><img src="assets/img/blog/blog-8.webp" width="1200" height="800" alt="" loading="lazy" decoding="async"><span class="post-card__cat">Writing</span></a>
+						<div class="post-meta"><span><i class="bi bi-calendar3"></i>Sep 9, 2026</span><span><i class="bi bi-clock"></i>6 min read</span></div>
+						<h3><a href="blog-details.html">Writing website copy that actually converts</a></h3>
+						
+						<a class="link-arrow" href="blog-details.html">Read more<span class="visually-hidden">: Writing website copy that actually converts</span> <i class="bi bi-arrow-up-right"></i></a>
+					</article>
+				</div>
+
+				<div class="col-md-6 col-lg-4 reveal delay-2">
+					<article class="post-card ">
+						<a class="post-card__img" href="blog-details.html"><img src="assets/img/blog/blog-9.webp" width="1200" height="800" alt="" loading="lazy" decoding="async"><span class="post-card__cat">Photography</span></a>
+						<div class="post-meta"><span><i class="bi bi-calendar3"></i>Sep 2, 2026</span><span><i class="bi bi-clock"></i>5 min read</span></div>
+						<h3><a href="blog-details.html">Product photography on a small budget</a></h3>
+						
+						<a class="link-arrow" href="blog-details.html">Read more<span class="visually-hidden">: Product photography on a small budget</span> <i class="bi bi-arrow-up-right"></i></a>
+					</article>
+				</div>
+
+		</div>
+	</div>
+</section>
+
+</main>
+
+<!-- Footer style 4: big call to action -->
+<footer class="site-footer footer-dark footer-big">
+	<span class="footer-glow footer-glow--1" aria-hidden="true"></span>
+	<span class="footer-glow footer-glow--2" aria-hidden="true"></span>
+	<div class="container">
+		<div class="footer-cta">
+			<div class="row align-items-center g-5">
+				<div class="col-lg-8">
+					<span class="eyebrow">Have a project in mind?</span>
+					<h2>Let's create<br><em>something</em> great.</h2>
+					<div class="footer-cta__links">
+						<a class="footer-mail" href="mailto:hello@simply.example">hello@simply.example <i class="bi bi-arrow-up-right"></i></a>
+						<a class="footer-phone" href="tel:+61390000000"><i class="bi bi-telephone"></i>+61&nbsp;3&nbsp;9000&nbsp;0000</a>
+					</div>
+				</div>
+				<div class="col-lg-4 d-flex justify-content-lg-end">
+					<a class="ring-btn" href="contact.html" aria-label="Start a project">
+						<svg class="ring-btn__ring" viewBox="0 0 200 200" aria-hidden="true">
+							<defs><path id="footerRing" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+							<text><textPath href="#footerRing">START A PROJECT &#8226; START A PROJECT &#8226; START A PROJECT &#8226; </textPath></text>
+						</svg>
+						<span class="ring-btn__core"><i class="bi bi-arrow-up-right"></i></span>
+					</a>
+				</div>
+			</div>
+		</div>
+
+		<div class="row g-5">
+			<div class="col-lg-4">
+				<a class="brand mb-3" href="index.html"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+				<p class="mb-4 mw-340">Independent creative studio making brands, websites and films for people who care about the details.</p>
+				<form class="newsletter" data-demo-form>
+					<label class="visually-hidden" for="nl-f4">Email address</label>
+					<input id="nl-f4" type="email" placeholder="Join our newsletter" required>
+					<button type="submit" aria-label="Subscribe"><i class="bi bi-send"></i></button>
+					<div class="form-alert"><i class="bi bi-check2-circle"></i>Thanks for subscribing!</div>
+				</form>
+			</div>
+			<div class="col-sm-6 col-lg-3 offset-lg-1">
+				<h2 class="footer-title">Studios</h2>
+				<div class="footer-studio"><strong>Melbourne</strong><span>120 Collins Street, VIC 3000</span></div>
+				<div class="footer-studio"><strong>Sydney</strong><span>45 George Street, NSW 2000</span></div>
+			</div>
+			<div class="col-6 col-sm-3 col-lg-2">
+				<h2 class="footer-title">Explore</h2>
+				<ul class="footer-links"><li><a href="about.html">About</a></li><li><a href="services.html">Services</a></li><li><a href="portfolio-wide.html">Work</a></li><li><a href="blog-masonry.html">Journal</a></li><li><a href="contact.html">Contact</a></li></ul>
+			</div>
+			<div class="col-6 col-sm-3 col-lg-2">
+				<h2 class="footer-title">Follow</h2>
+				<ul class="footer-links footer-links--social">
+					<li><a href="#"><i class="bi bi-instagram"></i>Instagram</a></li>
+					<li><a href="#"><i class="bi bi-dribbble"></i>Dribbble</a></li>
+					<li><a href="#"><i class="bi bi-behance"></i>Behance</a></li>
+					<li><a href="#"><i class="bi bi-linkedin"></i>LinkedIn</a></li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="footer-bottom">
+		<div class="container">
+			<span>&copy; <span data-year>2026</span> Simply. All rights reserved.</span>
+			<span class="footer-bottom-links"><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="privacy-policy.html#p-3">Cookies</a></span>
+		</div>
+	</div>
+
+</footer>
+
+<div class="search-overlay" role="dialog" aria-label="Search" inert>
+	<button type="button" class="icon-btn search-close" aria-label="Close search"><i class="bi bi-x-lg"></i></button>
+	<form class="position-relative" action="blog-grid.html" role="search">
+		<label class="visually-hidden" for="site-search">Search</label>
+		<input id="site-search" type="search" name="s" placeholder="Type to search..." autocomplete="off">
+		<button class="search-submit" type="submit" aria-label="Submit search"><i class="bi bi-arrow-right"></i></button>
+		<div class="search-tags">Popular: <a href="services.html">Branding</a><a href="portfolio-grid-3.html">Web Design</a><a href="blog-grid.html">UI / UX</a><a href="pricing.html">Pricing</a></div>
+	</form>
+</div>
+
+<button type="button" class="to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+<script src="assets/vendor/jquery.min.js" defer></script>
+<script src="assets/vendor/bootstrap.bundle.min.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+
+</body>
+</html>

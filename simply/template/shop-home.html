@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="en-AU" data-bs-theme="light" data-color="indigo">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Store Home | Simply</title>
+	<meta name="description" content="Simply Store: everyday goods picked by our studio team. Watches, bags, audio, cameras and home pieces built to last.">
+	
+	<!-- Social sharing. Change og:image to a full URL (https://your-domain/...) and add og:url + canonical when the site is live. -->
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Simply">
+	<meta property="og:title" content="Store Home | Simply">
+	<meta property="og:description" content="Simply Store: everyday goods picked by our studio team. Watches, bags, audio, cameras and home pieces built to last.">
+	<meta property="og:image" content="assets/img/og-image.jpg">
+	<meta property="og:locale" content="en_AU">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="theme-color" content="#5b4bff">
+	<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+	<script>
+		/* Preload the main fonts. Skipped when a page is opened straight from disk (file://), where browsers block font preloads. */
+		if (location.protocol !== 'file:') ['assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2', 'assets/fonts/inter-latin-wght-normal.woff2', 'assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff2?e34853135f9e39acf64315236852cd5a'].forEach(function (f) { var l = document.createElement('link'); l.rel = 'preload'; l.as = 'font'; l.type = 'font/woff2'; l.crossOrigin = 'anonymous'; l.href = f; document.head.appendChild(l); });
+	</script>
+	<link rel="preload" href="assets/img/shop/product-1.webp" as="image" fetchpriority="high">
+	<link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+	<link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+	
+	<link rel="stylesheet" href="assets/css/style.css">
+	
+
+	<script>
+		/* Style options (colour, dark mode, boxed layout, heading font, animation style) saved by the visitor, applied before paint. */
+		(function () { var d = document.documentElement; try { ['theme:data-bs-theme', 'color:data-color', 'layout:data-layout', 'font:data-font', 'animation:data-animation'].forEach(function (p) { var k = p.split(':'), v = localStorage.getItem('simply-' + k[0]); if (v) d.setAttribute(k[1], v); }); } catch (e) {} d.classList.add('js'); setTimeout(function () { if (!window.simplyReady) d.classList.add('no-anim'); }, 4000); })();
+	</script>
+</head>
+<body class="">
+
+<!-- Shop header: offer bar, search, account / wishlist / cart, category row -->
+<header class="site-header site-header--shop">
+	<div class="shop-topbar">
+		<div class="container">
+			<span><i class="bi bi-truck"></i> Free shipping on orders over $99 &middot; 30-day free returns</span>
+			<span class="shop-topbar__links"><a href="track-order.html">Track Order</a><a href="faq.html">Help</a><a href="index.html">Back to Simply</a></span>
+		</div>
+	</div>
+	<div class="shop-mainbar">
+		<div class="container">
+			<button class="menu-toggle d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#shopMenu" aria-controls="shopMenu" aria-label="Open menu"><span></span><span></span><span></span></button>
+			<a class="brand" href="shop-home.html" aria-label="Simply Store home"><span class="brand-mark" aria-hidden="true">S</span>Simply<small class="brand-tag">Store</small></a>
+			<form class="shop-search d-none d-lg-flex" action="shop.html" role="search">
+				<label class="visually-hidden" for="shopSearchCat">Category</label>
+				<select class="shop-search__cat" id="shopSearchCat"><option>All categories</option><option>Watches</option><option>Audio</option><option>Bags</option><option>Cameras</option><option>Home</option><option>Accessories</option></select>
+				<label class="visually-hidden" for="shopSearch">Search products</label>
+				<input id="shopSearch" type="search" placeholder="Search for products...">
+				<button type="submit" aria-label="Search"><i class="bi bi-search"></i></button>
+			</form>
+			<div class="shop-icons">
+				<button type="button" class="shop-icon d-lg-none" data-search-open aria-label="Search"><i class="bi bi-search"></i></button>
+				<button type="button" class="shop-icon theme-toggle d-none d-sm-inline-flex" aria-label="Toggle dark mode"><i class="bi bi-moon-stars"></i><i class="bi bi-sun"></i></button>
+				<a class="shop-icon d-none d-sm-inline-flex" href="my-account.html" aria-label="My account"><i class="bi bi-person"></i></a>
+				<a class="shop-icon" href="wishlist.html" aria-label="Wishlist, 3 items"><i class="bi bi-heart"></i><span class="shop-icon__count" data-wishlist-count>3</span></a>
+				<button type="button" class="shop-icon shop-icon--cart" data-bs-toggle="offcanvas" data-bs-target="#miniCart" aria-controls="miniCart" aria-label="Cart, 2 items"><i class="bi bi-bag"></i><span class="shop-icon__count" data-cart-count>2</span><span class="shop-icon__total d-none d-xl-inline">$298.00</span></button>
+			</div>
+		</div>
+	</div>
+	<nav class="shop-catbar d-none d-lg-block" aria-label="Shop categories">
+		<div class="container">
+			<ul class="shop-cats">
+				<li><a class="shop-cat active" data-nav="shop-home" aria-current="page" href="shop-home.html"><i class="bi bi-house"></i>Store Home</a></li>
+				<li><a class="shop-cat" data-nav="shop" href="shop.html">Shop All</a></li>
+				<li><a class="shop-cat" href="shop.html">Watches</a></li>
+				<li><a class="shop-cat" href="shop.html">Audio</a></li>
+				<li><a class="shop-cat" href="shop.html">Bags</a></li>
+				<li><a class="shop-cat" href="shop.html">Cameras</a></li>
+				<li><a class="shop-cat" href="shop-full.html">Home &amp; Living</a></li>
+				<li><a class="shop-cat" href="shop-list.html">Accessories</a></li>
+				<li><a class="shop-cat shop-cat--sale" href="shop-full.html"><i class="bi bi-lightning-charge"></i>Sale</a></li>
+			</ul>
+			<span class="shop-catbar__help"><i class="bi bi-headset"></i> Need help? <a href="tel:+61390000000">+61&nbsp;3&nbsp;9000&nbsp;0000</a></span>
+		</div>
+	</nav>
+</header>
+
+<!-- Mobile shop menu -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="shopMenu" aria-labelledby="shopMenuLabel">
+	<div class="offcanvas-header">
+		<a class="brand" id="shopMenuLabel" href="shop-home.html"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+		<button type="button" class="icon-btn" data-bs-dismiss="offcanvas" aria-label="Close menu"><i class="bi bi-x-lg"></i></button>
+	</div>
+	<div class="offcanvas-body">
+		<form class="widget-search mb-4" action="shop.html" role="search">
+			<label class="visually-hidden" for="mShopSearch">Search products</label>
+			<input id="mShopSearch" type="search" placeholder="Search products...">
+			<button type="submit" aria-label="Search"><i class="bi bi-search"></i></button>
+		</form>
+		<ul class="mobile-cats">
+			<li><a href="shop-home.html">Store Home</a></li>
+			<li><a href="shop.html">Shop All</a></li>
+			<li><a href="shop.html">Watches</a></li>
+			<li><a href="shop.html">Audio</a></li>
+			<li><a href="shop.html">Bags</a></li>
+			<li><a href="shop.html">Cameras</a></li>
+			<li><a href="shop-full.html">Home &amp; Living</a></li>
+			<li><a href="shop-list.html">Accessories</a></li>
+			<li><a href="shop-full.html" class="text-primary">Sale</a></li>
+		</ul>
+		<div class="mobile-cats mobile-cats--small">
+			<a href="my-account.html"><i class="bi bi-person"></i>My Account</a>
+			<a href="wishlist.html"><i class="bi bi-heart"></i>Wishlist</a>
+			<a href="cart.html"><i class="bi bi-bag"></i>Cart</a>
+			<a href="track-order.html"><i class="bi bi-truck"></i>Track Order</a>
+			<a href="index.html"><i class="bi bi-arrow-left"></i>Back to Simply</a>
+		</div>
+	</div>
+</div>
+
+<!-- Mini cart drawer -->
+<div class="offcanvas offcanvas-end mini-cart" tabindex="-1" id="miniCart" aria-labelledby="miniCartLabel">
+	<div class="offcanvas-header">
+		<h2 class="h4 mb-0" id="miniCartLabel">Your Cart <span class="text-muted fs-6">(2)</span></h2>
+		<button type="button" class="icon-btn" data-bs-dismiss="offcanvas" aria-label="Close cart"><i class="bi bi-x-lg"></i></button>
+	</div>
+	<div class="offcanvas-body">
+		<div class="free-ship">
+			<p class="mb-2">You're <strong>$0.00</strong> away from free shipping. <i class="bi bi-stars text-primary"></i></p>
+			<div class="progress" role="progressbar" aria-label="Free shipping progress" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar w-100"></div></div>
+		</div>
+		<div class="mini-cart__empty" hidden><i class="bi bi-bag"></i><p class="h-font fw-semibold mb-1">Your cart is empty</p><p class="text-muted small">Add something you love.</p><a class="btn btn-primary btn-sm" href="shop.html">Start Shopping</a></div>
+		<ul class="mini-cart__list">
+			<li class="mini-item">
+				<img src="assets/img/shop/product-3.webp" width="80" height="80" alt="" loading="lazy">
+				<div>
+					<a class="mini-item__name" href="product.html">Studio Monitor Headphones</a>
+					<small class="text-muted">Black</small>
+					<div class="mini-item__row"><span>1 &times; <strong>$149.00</strong></span><button type="button" class="link-remove" aria-label="Remove Studio Monitor Headphones"><i class="bi bi-trash3"></i></button></div>
+				</div>
+			</li>
+			<li class="mini-item">
+				<img src="assets/img/shop/product-5.webp" width="80" height="80" alt="" loading="lazy">
+				<div>
+					<a class="mini-item__name" href="product-variable.html">Trail Canvas Backpack</a>
+					<small class="text-muted">Mustard / 24 L</small>
+					<div class="mini-item__row"><span>1 &times; <strong>$149.00</strong></span><button type="button" class="link-remove" aria-label="Remove Trail Canvas Backpack"><i class="bi bi-trash3"></i></button></div>
+				</div>
+			</li>
+		</ul>
+	</div>
+	<div class="mini-cart__foot">
+		<div class="d-flex justify-content-between mb-3"><span class="h-font fw-semibold">Subtotal</span><strong class="h-font fs-5">$298.00</strong></div>
+		<div class="d-grid gap-2">
+			<a class="btn btn-outline" href="cart.html">View Cart</a>
+			<a class="btn btn-primary" href="checkout.html">Checkout <i class="bi bi-arrow-right"></i></a>
+		</div>
+	</div>
+</div>
+
+<!-- Add-to-cart toast -->
+<div class="toast-container position-fixed bottom-0 start-0 p-3">
+	<div class="toast shop-toast" id="cartToast" role="status" aria-live="polite" aria-atomic="true">
+		<div class="toast-body"><i class="bi bi-check2-circle"></i><span data-toast-text>Added to your cart</span><a href="cart.html">View cart</a></div>
+	</div>
+</div>
+
+<!-- Quick view (filled from the product card by main.js) -->
+<div class="modal fade quick-view" id="quickView" tabindex="-1" aria-labelledby="quickViewTitle">
+	<div class="modal-dialog modal-dialog-centered modal-lg">
+		<div class="modal-content">
+			<button type="button" class="btn-close quick-view__close" data-bs-dismiss="modal" aria-label="Close"></button>
+			<div class="row g-0">
+				<div class="col-md-6"><div class="quick-view__media"><img src="assets/img/shop/product-1.webp" width="900" height="900" alt="" data-qv-img></div></div>
+				<div class="col-md-6">
+					<div class="quick-view__body">
+						<span class="product-card__cat" data-qv-cat>Watches</span>
+						<h2 class="h3 mt-1 mb-2" id="quickViewTitle" data-qv-name>Product</h2>
+						<div class="product-rating mb-3"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span data-qv-rating></span><span class="stock-in"><i class="bi bi-check2-circle"></i> In stock</span></div>
+						<p class="product-price mb-3" data-qv-price>$0.00</p>
+						<p class="text-muted" data-qv-desc></p>
+						<form class="product-buy mt-4" data-cart-form>
+							<div class="qty" data-qty>
+								<button type="button" data-qty-minus aria-label="Decrease quantity"><i class="bi bi-dash"></i></button>
+								<label class="visually-hidden" for="qvQty">Quantity</label>
+								<input id="qvQty" type="number" value="1" min="1" max="10">
+								<button type="button" data-qty-plus aria-label="Increase quantity"><i class="bi bi-plus"></i></button>
+							</div>
+							<button class="btn btn-primary btn-lg flex-grow-1" type="submit" data-add-to-cart="Product" data-qv-add><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</form>
+						<a class="link-arrow mt-4" href="product.html" data-qv-link>View full details <i class="bi bi-arrow-up-right"></i></a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<main id="main">
+<!-- Store hero -->
+<section class="store-hero">
+	<span class="blob blob--1" aria-hidden="true"></span>
+	<span class="blob blob--2" aria-hidden="true"></span>
+	<div class="container">
+		<div class="row align-items-center g-5">
+			<div class="col-lg-6">
+				<span class="eyebrow reveal">New season &middot; Spring 2026</span>
+				<h1 class="hero-title reveal delay-1">Everyday goods, <span class="hl">beautifully<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 C 50 4, 120 4, 197 10"/></svg></span> made</h1>
+				<p class="hero-text reveal delay-2">Watches, bags, audio and home pieces picked by our studio team. Built to last, designed to love.</p>
+				<div class="d-flex flex-wrap gap-3 reveal delay-3">
+					<a class="btn btn-primary btn-lg" href="shop.html">Shop the Collection <i class="bi bi-arrow-right"></i></a>
+					<a class="btn btn-outline btn-lg" href="shop-full.html">View Sale</a>
+				</div>
+				<div class="store-hero__trust reveal delay-4">
+					<span><i class="bi bi-truck"></i>Free shipping over $99</span>
+					<span><i class="bi bi-star-fill"></i>4.9 from 2,400 reviews</span>
+				</div>
+			</div>
+			<div class="col-lg-6">
+				<div class="store-collage">
+					<a class="store-collage__main" href="product.html"><img src="assets/img/shop/product-1.webp" width="900" height="900" alt="Heritage Leather Watch" fetchpriority="high"><span class="store-collage__tag">Heritage Watch <strong>$189</strong></span></a>
+					<a class="store-collage__a" href="product.html"><img src="assets/img/shop/product-3.webp" width="900" height="900" alt="Studio Monitor Headphones" loading="lazy"></a>
+					<a class="store-collage__b" href="product-variable.html"><img src="assets/img/shop/product-6.webp" width="900" height="900" alt="Sunny Day Backpack" loading="lazy"></a>
+					<span class="store-collage__badge"><strong>-30%</strong>Spring<br>sale</span>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="shop-features">
+	<div class="container">
+		<div class="row g-4">
+			<div class="col-6 col-lg-3"><div class="shop-feature"><i class="bi bi-truck"></i><div><strong>Free shipping</strong><span>On orders over $99</span></div></div></div>
+			<div class="col-6 col-lg-3"><div class="shop-feature"><i class="bi bi-arrow-repeat"></i><div><strong>30-day returns</strong><span>No questions asked</span></div></div></div>
+			<div class="col-6 col-lg-3"><div class="shop-feature"><i class="bi bi-shield-lock"></i><div><strong>Secure payment</strong><span>Cards, PayPal &amp; more</span></div></div></div>
+			<div class="col-6 col-lg-3"><div class="shop-feature"><i class="bi bi-headset"></i><div><strong>Friendly support</strong><span>Mon - Fri, 9 am - 5 pm</span></div></div></div>
+		</div>
+	</div>
+</section>
+
+<!-- Categories -->
+<section class="section">
+	<div class="container">
+		<div class="section-head section-head--wide">
+			<div>
+				<span class="eyebrow reveal">Shop by category</span>
+				<h2 class="section-title reveal mb-0 delay-1">Find your favourite</h2>
+			</div>
+			<a class="btn btn-outline reveal delay-2" href="shop.html">All Categories <i class="bi bi-arrow-right"></i></a>
+		</div>
+		<div class="cat-tiles">
+			<a class="cat-tile reveal" href="shop.html"><img src="assets/img/shop/product-1.webp" width="900" height="900" alt="" loading="lazy"><span>Watches<small>8 products</small></span></a>
+			<a class="cat-tile reveal delay-1" href="shop.html"><img src="assets/img/shop/product-3.webp" width="900" height="900" alt="" loading="lazy"><span>Audio<small>12 products</small></span></a>
+			<a class="cat-tile reveal delay-2" href="shop.html"><img src="assets/img/shop/product-5.webp" width="900" height="900" alt="" loading="lazy"><span>Bags<small>9 products</small></span></a>
+			<a class="cat-tile reveal delay-3" href="shop.html"><img src="assets/img/shop/product-7.webp" width="900" height="900" alt="" loading="lazy"><span>Cameras<small>6 products</small></span></a>
+			<a class="cat-tile reveal delay-4" href="shop-full.html"><img src="assets/img/shop/product-15.webp" width="900" height="900" alt="" loading="lazy"><span>Home<small>21 products</small></span></a>
+			<a class="cat-tile reveal delay-5" href="shop-list.html"><img src="assets/img/shop/product-12.webp" width="900" height="900" alt="" loading="lazy"><span>Accessories<small>14 products</small></span></a>
+		</div>
+	</div>
+</section>
+
+<!-- Product tabs -->
+<section class="section section--surface">
+	<div class="container">
+		<div class="section-head text-center">
+			<span class="eyebrow reveal">Our products</span>
+			<h2 class="section-title reveal delay-1">Picked for you</h2>
+		</div>
+		<ul class="nav feature-tabs reveal" role="tablist">
+			<li class="nav-item" role="none"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#pt-new" type="button" role="tab" aria-controls="pt-new" aria-selected="true"><i class="bi bi-stars"></i>New Arrivals</button></li>
+			<li class="nav-item" role="none"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#pt-best" type="button" role="tab" aria-controls="pt-best" aria-selected="false"><i class="bi bi-fire"></i>Best Sellers</button></li>
+			<li class="nav-item" role="none"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#pt-sale" type="button" role="tab" aria-controls="pt-sale" aria-selected="false"><i class="bi bi-tag"></i>On Sale</button></li>
+		</ul>
+		<div class="tab-content">
+			<div class="tab-pane fade show active" id="pt-new" role="tabpanel" tabindex="0"><div class="row g-4">
+				<div class="col-6 col-lg-3 reveal delay-0">
+					<article class="product-card " data-desc="Classic black dial on soft tan leather. Water resistant to 50 m.">
+						<div class="product-card__media">
+							<a href="product.html"><img src="assets/img/shop/product-1.webp" width="900" height="900" alt="Heritage Leather Watch" loading="lazy" decoding="async"></a>
+							
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Heritage Leather Watch to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Heritage Leather Watch"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Heritage Leather Watch"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Watches</span>
+								<span class="product-card__swatches" role="img" aria-label="Available colours"><i class="sw-charcoal"></i><i class="sw-tan"></i><i class="sw-olive"></i></span>
+							</div>
+							<h3 class="product-card__name"><a href="product.html">Heritage Leather Watch</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><ins>$189.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.9 out of 5 from 126 reviews"><i class="bi bi-star-fill"></i>4.9 <small>(126)</small></span>
+							</div>
+							<p class="product-card__desc">Classic black dial on soft tan leather. Water resistant to 50 m.</p>
+						</div>
+					</article>
+				</div>
+
+				<div class="col-6 col-lg-3 reveal delay-1">
+					<article class="product-card " data-desc="Brushed gold case with a minimal white face and mesh strap.">
+						<div class="product-card__media">
+							<a href="product.html"><img src="assets/img/shop/product-2.webp" width="900" height="900" alt="Golden Hour Watch" loading="lazy" decoding="async"></a>
+							<span class="product-badge product-badge--sale">-17%</span>
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Golden Hour Watch to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Golden Hour Watch"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Golden Hour Watch"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Watches</span>
+								<span class="product-card__swatches" role="img" aria-label="Available colours"><i class="sw-mustard"></i><i class="sw-silver"></i><i class="sw-charcoal"></i></span>
+							</div>
+							<h3 class="product-card__name"><a href="product.html">Golden Hour Watch</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><del>$299.00</del> <ins>$249.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.7 out of 5 from 84 reviews"><i class="bi bi-star-fill"></i>4.7 <small>(84)</small></span>
+							</div>
+							<p class="product-card__desc">Brushed gold case with a minimal white face and mesh strap.</p>
+						</div>
+					</article>
+				</div>
+
+				<div class="col-6 col-lg-3 reveal delay-2">
+					<article class="product-card " data-desc="Open-back sound with plush ear pads for long sessions.">
+						<div class="product-card__media">
+							<a href="product.html"><img src="assets/img/shop/product-3.webp" width="900" height="900" alt="Studio Monitor Headphones" loading="lazy" decoding="async"></a>
+							<span class="product-badge product-badge--hot">Best Seller</span>
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Studio Monitor Headphones to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Studio Monitor Headphones"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Studio Monitor Headphones"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Audio</span>
+								<span class="product-card__swatches" role="img" aria-label="Available colours"><i class="sw-charcoal"></i><i class="sw-grey"></i><i class="sw-walnut"></i></span>
+							</div>
+							<h3 class="product-card__name"><a href="product.html">Studio Monitor Headphones</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><ins>$149.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.8 out of 5 from 212 reviews"><i class="bi bi-star-fill"></i>4.8 <small>(212)</small></span>
+							</div>
+							<p class="product-card__desc">Open-back sound with plush ear pads for long sessions.</p>
+						</div>
+					</article>
+				</div>
+
+				<div class="col-6 col-lg-3 reveal delay-3">
+					<article class="product-card " data-desc="40-hour battery, noise cancelling and fast charging.">
+						<div class="product-card__media">
+							<a href="product.html"><img src="assets/img/shop/product-4.webp" width="900" height="900" alt="Halo Wireless Headphones" loading="lazy" decoding="async"></a>
+							<span class="product-badge product-badge--new">New</span>
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Halo Wireless Headphones to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Halo Wireless Headphones"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Halo Wireless Headphones"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Audio</span>
+								<span class="product-card__swatches" role="img" aria-label="Available colours"><i class="sw-white"></i><i class="sw-charcoal"></i><i class="sw-indigo"></i></span>
+							</div>
+							<h3 class="product-card__name"><a href="product.html">Halo Wireless Headphones</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><ins>$219.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.6 out of 5 from 58 reviews"><i class="bi bi-star-fill"></i>4.6 <small>(58)</small></span>
+							</div>
+							<p class="product-card__desc">40-hour battery, noise cancelling and fast charging.</p>
+						</div>
+					</article>
+				</div>
+
+				<div class="col-6 col-lg-3 reveal delay-0">
+					<article class="product-card " data-desc="Waxed canvas, leather straps and a padded laptop sleeve.">
+						<div class="product-card__media">
+							<a href="product-variable.html"><img src="assets/img/shop/product-5.webp" width="900" height="900" alt="Trail Canvas Backpack" loading="lazy" decoding="async"></a>
+							
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Trail Canvas Backpack to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Trail Canvas Backpack"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Trail Canvas Backpack"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Bags</span>
+								<span class="product-card__swatches" role="img" aria-label="Available colours"><i class="sw-mustard"></i><i class="sw-olive"></i><i class="sw-graphite"></i></span>
+							</div>
+							<h3 class="product-card__name"><a href="product-variable.html">Trail Canvas Backpack</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><ins>$129.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.9 out of 5 from 173 reviews"><i class="bi bi-star-fill"></i>4.9 <small>(173)</small></span>
+							</div>
+							<p class="product-card__desc">Waxed canvas, leather straps and a padded laptop sleeve.</p>
+						</div>
+					</article>
+				</div>
+
+				<div class="col-6 col-lg-3 reveal delay-1">
+					<article class="product-card " data-desc="Light, water-resistant daypack in sunshine yellow.">
+						<div class="product-card__media">
+							<a href="product-variable.html"><img src="assets/img/shop/product-6.webp" width="900" height="900" alt="Sunny Day Backpack" loading="lazy" decoding="async"></a>
+							<span class="product-badge product-badge--sale">-20%</span>
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Sunny Day Backpack to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Sunny Day Backpack"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Sunny Day Backpack"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Bags</span>
+								<span class="product-card__swatches" role="img" aria-label="Available colours"><i class="sw-amber"></i><i class="sw-red"></i><i class="sw-graphite"></i></span>
+							</div>
+							<h3 class="product-card__name"><a href="product-variable.html">Sunny Day Backpack</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><del>$99.00</del> <ins>$79.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.5 out of 5 from 96 reviews"><i class="bi bi-star-fill"></i>4.5 <small>(96)</small></span>
+							</div>
+							<p class="product-card__desc">Light, water-resistant daypack in sunshine yellow.</p>
+						</div>
+					</article>
+				</div>
+
+				<div class="col-6 col-lg-3 reveal delay-2">
+					<article class="product-card " data-desc="A restored classic for square, dreamy film photos.">
+						<div class="product-card__media">
+							<a href="product.html"><img src="assets/img/shop/product-7.webp" width="900" height="900" alt="Twin Lens Film Camera" loading="lazy" decoding="async"></a>
+							
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Twin Lens Film Camera to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Twin Lens Film Camera"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Twin Lens Film Camera"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Cameras</span>
+								
+							</div>
+							<h3 class="product-card__name"><a href="product.html">Twin Lens Film Camera</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><ins>$320.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.8 out of 5 from 41 reviews"><i class="bi bi-star-fill"></i>4.8 <small>(41)</small></span>
+							</div>
+							<p class="product-card__desc">A restored classic for square, dreamy film photos.</p>
+						</div>
+					</article>
+				</div>
+
+				<div class="col-6 col-lg-3 reveal delay-3">
+					<article class="product-card " data-desc="Hand-restored folding camera with a leather bellows.">
+						<div class="product-card__media">
+							<a href="product.html"><img src="assets/img/shop/product-8.webp" width="900" height="900" alt="Folding Field Camera" loading="lazy" decoding="async"></a>
+							<span class="product-badge product-badge--hot">Limited</span>
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Folding Field Camera to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Folding Field Camera"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Folding Field Camera"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Cameras</span>
+								
+							</div>
+							<h3 class="product-card__name"><a href="product.html">Folding Field Camera</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><ins>$410.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.7 out of 5 from 27 reviews"><i class="bi bi-star-fill"></i>4.7 <small>(27)</small></span>
+							</div>
+							<p class="product-card__desc">Hand-restored folding camera with a leather bellows.</p>
+						</div>
+					</article>
+				</div>
+
+			</div></div>
+			<div class="tab-pane fade" id="pt-best" role="tabpanel" tabindex="0"><div class="row g-4">
+				<div class="col-6 col-lg-3 reveal delay-0">
+					<article class="product-card " data-desc="Tough enamel mug for coffee at home or by the fire.">
+						<div class="product-card__media">
+							<a href="product.html"><img src="assets/img/shop/product-9.webp" width="900" height="900" alt="Enamel Camp Mug" loading="lazy" decoding="async"></a>
+							
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Enamel Camp Mug to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Enamel Camp Mug"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Enamel Camp Mug"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Home &amp; Living</span>
+								<span class="product-card__swatches" role="img" aria-label="Available colours"><i class="sw-white"></i><i class="sw-charcoal"></i><i class="sw-olive"></i></span>
+							</div>
+							<h3 class="product-card__name"><a href="product.html">Enamel Camp Mug</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><ins>$18.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.6 out of 5 from 148 reviews"><i class="bi bi-star-fill"></i>4.6 <small>(148)</small></span>
+							</div>
+							<p class="product-card__desc">Tough enamel mug for coffee at home or by the fire.</p>
+						</div>
+					</article>
+				</div>
+
+				<div class="col-6 col-lg-3 reveal delay-1">
+					<article class="product-card " data-desc="Speckled stoneware mug with a little motivation.">
+						<div class="product-card__media">
+							<a href="product.html"><img src="assets/img/shop/product-10.webp" width="900" height="900" alt="Never Settle Mug" loading="lazy" decoding="async"></a>
+							<span class="product-badge product-badge--new">New</span>
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Never Settle Mug to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Never Settle Mug"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Never Settle Mug"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Home &amp; Living</span>
+								<span class="product-card__swatches" role="img" aria-label="Available colours"><i class="sw-charcoal"></i><i class="sw-white"></i><i class="sw-red"></i></span>
+							</div>
+							<h3 class="product-card__name"><a href="product.html">Never Settle Mug</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><ins>$22.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.8 out of 5 from 203 reviews"><i class="bi bi-star-fill"></i>4.8 <small>(203)</small></span>
+							</div>
+							<p class="product-card__desc">Speckled stoneware mug with a little motivation.</p>
+						</div>
+					</article>
+				</div>
+
+				<div class="col-6 col-lg-3 reveal delay-2">
+					<article class="product-card " data-desc="A5 dotted notebook with 160 pages of thick paper.">
+						<div class="product-card__media">
+							<a href="product.html"><img src="assets/img/shop/product-11.webp" width="900" height="900" alt="Everyday Notebook" loading="lazy" decoding="async"></a>
+							
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Everyday Notebook to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Everyday Notebook"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Everyday Notebook"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Stationery</span>
+								<span class="product-card__swatches" role="img" aria-label="Available colours"><i class="sw-charcoal"></i><i class="sw-tan"></i><i class="sw-olive"></i></span>
+							</div>
+							<h3 class="product-card__name"><a href="product.html">Everyday Notebook</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><ins>$24.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.9 out of 5 from 318 reviews"><i class="bi bi-star-fill"></i>4.9 <small>(318)</small></span>
+							</div>
+							<p class="product-card__desc">A5 dotted notebook with 160 pages of thick paper.</p>
+						</div>
+					</article>
+				</div>
+
+				<div class="col-6 col-lg-3 reveal delay-3">
+					<article class="product-card " data-desc="Slim full-grain leather wallet for six cards.">
+						<div class="product-card__media">
+							<a href="product.html"><img src="assets/img/shop/product-12.webp" width="900" height="900" alt="Leather Card Wallet" loading="lazy" decoding="async"></a>
+							
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Leather Card Wallet to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Leather Card Wallet"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Leather Card Wallet"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Accessories</span>
+								<span class="product-card__swatches" role="img" aria-label="Available colours"><i class="sw-tan"></i><i class="sw-charcoal"></i><i class="sw-walnut"></i></span>
+							</div>
+							<h3 class="product-card__name"><a href="product.html">Leather Card Wallet</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><ins>$59.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.7 out of 5 from 134 reviews"><i class="bi bi-star-fill"></i>4.7 <small>(134)</small></span>
+							</div>
+							<p class="product-card__desc">Slim full-grain leather wallet for six cards.</p>
+						</div>
+					</article>
+				</div>
+
+				<div class="col-6 col-lg-3 reveal delay-0">
+					<article class="product-card " data-desc="Classic black dial on soft tan leather. Water resistant to 50 m.">
+						<div class="product-card__media">
+							<a href="product.html"><img src="assets/img/shop/product-1.webp" width="900" height="900" alt="Heritage Leather Watch" loading="lazy" decoding="async"></a>
+							
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Heritage Leather Watch to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Heritage Leather Watch"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Heritage Leather Watch"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Watches</span>
+								<span class="product-card__swatches" role="img" aria-label="Available colours"><i class="sw-charcoal"></i><i class="sw-tan"></i><i class="sw-olive"></i></span>
+							</div>
+							<h3 class="product-card__name"><a href="product.html">Heritage Leather Watch</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><ins>$189.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.9 out of 5 from 126 reviews"><i class="bi bi-star-fill"></i>4.9 <small>(126)</small></span>
+							</div>
+							<p class="product-card__desc">Classic black dial on soft tan leather. Water resistant to 50 m.</p>
+						</div>
+					</article>
+				</div>
+
+				<div class="col-6 col-lg-3 reveal delay-1">
+					<article class="product-card " data-desc="Brushed gold case with a minimal white face and mesh strap.">
+						<div class="product-card__media">
+							<a href="product.html"><img src="assets/img/shop/product-2.webp" width="900" height="900" alt="Golden Hour Watch" loading="lazy" decoding="async"></a>
+							<span class="product-badge product-badge--sale">-17%</span>
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Golden Hour Watch to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Golden Hour Watch"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Golden Hour Watch"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Watches</span>
+								<span class="product-card__swatches" role="img" aria-label="Available colours"><i class="sw-mustard"></i><i class="sw-silver"></i><i class="sw-charcoal"></i></span>
+							</div>
+							<h3 class="product-card__name"><a href="product.html">Golden Hour Watch</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><del>$299.00</del> <ins>$249.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.7 out of 5 from 84 reviews"><i class="bi bi-star-fill"></i>4.7 <small>(84)</small></span>
+							</div>
+							<p class="product-card__desc">Brushed gold case with a minimal white face and mesh strap.</p>
+						</div>
+					</article>
+				</div>
+
+				<div class="col-6 col-lg-3 reveal delay-2">
+					<article class="product-card " data-desc="Open-back sound with plush ear pads for long sessions.">
+						<div class="product-card__media">
+							<a href="product.html"><img src="assets/img/shop/product-3.webp" width="900" height="900" alt="Studio Monitor Headphones" loading="lazy" decoding="async"></a>
+							<span class="product-badge product-badge--hot">Best Seller</span>
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Studio Monitor Headphones to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Studio Monitor Headphones"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Studio Monitor Headphones"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Audio</span>
+								<span class="product-card__swatches" role="img" aria-label="Available colours"><i class="sw-charcoal"></i><i class="sw-grey"></i><i class="sw-walnut"></i></span>
+							</div>
+							<h3 class="product-card__name"><a href="product.html">Studio Monitor Headphones</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><ins>$149.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.8 out of 5 from 212 reviews"><i class="bi bi-star-fill"></i>4.8 <small>(212)</small></span>
+							</div>
+							<p class="product-card__desc">Open-back sound with plush ear pads for long sessions.</p>
+						</div>
+					</article>
+				</div>
+
+				<div class="col-6 col-lg-3 reveal delay-3">
+					<article class="product-card " data-desc="40-hour battery, noise cancelling and fast charging.">
+						<div class="product-card__media">
+							<a href="product.html"><img src="assets/img/shop/product-4.webp" width="900" height="900" alt="Halo Wireless Headphones" loading="lazy" decoding="async"></a>
+							<span class="product-badge product-badge--new">New</span>
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Halo Wireless Headphones to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Halo Wireless Headphones"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Halo Wireless Headphones"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Audio</span>
+								<span class="product-card__swatches" role="img" aria-label="Available colours"><i class="sw-white"></i><i class="sw-charcoal"></i><i class="sw-indigo"></i></span>
+							</div>
+							<h3 class="product-card__name"><a href="product.html">Halo Wireless Headphones</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><ins>$219.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.6 out of 5 from 58 reviews"><i class="bi bi-star-fill"></i>4.6 <small>(58)</small></span>
+							</div>
+							<p class="product-card__desc">40-hour battery, noise cancelling and fast charging.</p>
+						</div>
+					</article>
+				</div>
+
+			</div></div>
+			<div class="tab-pane fade" id="pt-sale" role="tabpanel" tabindex="0"><div class="row g-4">
+				<div class="col-6 col-lg-3 reveal delay-0">
+					<article class="product-card " data-desc="Easy-care succulent in a clear glass pot.">
+						<div class="product-card__media">
+							<a href="product.html"><img src="assets/img/shop/product-13.webp" width="900" height="900" alt="Desk Succulent" loading="lazy" decoding="async"></a>
+							
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Desk Succulent to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Desk Succulent"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Desk Succulent"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Home &amp; Living</span>
+								
+							</div>
+							<h3 class="product-card__name"><a href="product.html">Desk Succulent</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><ins>$16.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.5 out of 5 from 89 reviews"><i class="bi bi-star-fill"></i>4.5 <small>(89)</small></span>
+							</div>
+							<p class="product-card__desc">Easy-care succulent in a clear glass pot.</p>
+						</div>
+					</article>
+				</div>
+
+				<div class="col-6 col-lg-3 reveal delay-1">
+					<article class="product-card " data-desc="Bamboo frames with polarised, UV400 lenses.">
+						<div class="product-card__media">
+							<a href="product.html"><img src="assets/img/shop/product-14.webp" width="900" height="900" alt="Timber Sunglasses" loading="lazy" decoding="async"></a>
+							<span class="product-badge product-badge--sale">-22%</span>
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Timber Sunglasses to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Timber Sunglasses"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Timber Sunglasses"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Accessories</span>
+								<span class="product-card__swatches" role="img" aria-label="Available colours"><i class="sw-sand"></i><i class="sw-charcoal"></i><i class="sw-walnut"></i></span>
+							</div>
+							<h3 class="product-card__name"><a href="product.html">Timber Sunglasses</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><del>$89.00</del> <ins>$69.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.6 out of 5 from 77 reviews"><i class="bi bi-star-fill"></i>4.6 <small>(77)</small></span>
+							</div>
+							<p class="product-card__desc">Bamboo frames with polarised, UV400 lenses.</p>
+						</div>
+					</article>
+				</div>
+
+				<div class="col-6 col-lg-3 reveal delay-2">
+					<article class="product-card " data-desc="Adjustable steel lamp with a warm, dimmable bulb.">
+						<div class="product-card__media">
+							<a href="product.html"><img src="assets/img/shop/product-15.webp" width="900" height="900" alt="Reading Desk Lamp" loading="lazy" decoding="async"></a>
+							
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Reading Desk Lamp to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Reading Desk Lamp"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Reading Desk Lamp"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Home &amp; Living</span>
+								<span class="product-card__swatches" role="img" aria-label="Available colours"><i class="sw-white"></i><i class="sw-charcoal"></i><i class="sw-silver"></i></span>
+							</div>
+							<h3 class="product-card__name"><a href="product.html">Reading Desk Lamp</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><ins>$139.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.8 out of 5 from 66 reviews"><i class="bi bi-star-fill"></i>4.8 <small>(66)</small></span>
+							</div>
+							<p class="product-card__desc">Adjustable steel lamp with a warm, dimmable bulb.</p>
+						</div>
+					</article>
+				</div>
+
+				<div class="col-6 col-lg-3 reveal delay-3">
+					<article class="product-card " data-desc="Moulded shell chair with oak legs. Back in stock soon.">
+						<div class="product-card__media">
+							<a href="product.html"><img src="assets/img/shop/product-16.webp" width="900" height="900" alt="Studio Shell Chair" loading="lazy" decoding="async"></a>
+							<span class="product-badge product-badge--out">Sold Out</span>
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Studio Shell Chair to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Studio Shell Chair"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Studio Shell Chair"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Home &amp; Living</span>
+								<span class="product-card__swatches" role="img" aria-label="Available colours"><i class="sw-charcoal"></i><i class="sw-white"></i><i class="sw-mustard"></i></span>
+							</div>
+							<h3 class="product-card__name"><a href="product.html">Studio Shell Chair</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><ins>$279.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.9 out of 5 from 52 reviews"><i class="bi bi-star-fill"></i>4.9 <small>(52)</small></span>
+							</div>
+							<p class="product-card__desc">Moulded shell chair with oak legs. Back in stock soon.</p>
+						</div>
+					</article>
+				</div>
+
+				<div class="col-6 col-lg-3 reveal delay-0">
+					<article class="product-card " data-desc="Waxed canvas, leather straps and a padded laptop sleeve.">
+						<div class="product-card__media">
+							<a href="product-variable.html"><img src="assets/img/shop/product-5.webp" width="900" height="900" alt="Trail Canvas Backpack" loading="lazy" decoding="async"></a>
+							
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Trail Canvas Backpack to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Trail Canvas Backpack"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Trail Canvas Backpack"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Bags</span>
+								<span class="product-card__swatches" role="img" aria-label="Available colours"><i class="sw-mustard"></i><i class="sw-olive"></i><i class="sw-graphite"></i></span>
+							</div>
+							<h3 class="product-card__name"><a href="product-variable.html">Trail Canvas Backpack</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><ins>$129.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.9 out of 5 from 173 reviews"><i class="bi bi-star-fill"></i>4.9 <small>(173)</small></span>
+							</div>
+							<p class="product-card__desc">Waxed canvas, leather straps and a padded laptop sleeve.</p>
+						</div>
+					</article>
+				</div>
+
+				<div class="col-6 col-lg-3 reveal delay-1">
+					<article class="product-card " data-desc="Light, water-resistant daypack in sunshine yellow.">
+						<div class="product-card__media">
+							<a href="product-variable.html"><img src="assets/img/shop/product-6.webp" width="900" height="900" alt="Sunny Day Backpack" loading="lazy" decoding="async"></a>
+							<span class="product-badge product-badge--sale">-20%</span>
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Sunny Day Backpack to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Sunny Day Backpack"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Sunny Day Backpack"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Bags</span>
+								<span class="product-card__swatches" role="img" aria-label="Available colours"><i class="sw-amber"></i><i class="sw-red"></i><i class="sw-graphite"></i></span>
+							</div>
+							<h3 class="product-card__name"><a href="product-variable.html">Sunny Day Backpack</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><del>$99.00</del> <ins>$79.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.5 out of 5 from 96 reviews"><i class="bi bi-star-fill"></i>4.5 <small>(96)</small></span>
+							</div>
+							<p class="product-card__desc">Light, water-resistant daypack in sunshine yellow.</p>
+						</div>
+					</article>
+				</div>
+
+				<div class="col-6 col-lg-3 reveal delay-2">
+					<article class="product-card " data-desc="A restored classic for square, dreamy film photos.">
+						<div class="product-card__media">
+							<a href="product.html"><img src="assets/img/shop/product-7.webp" width="900" height="900" alt="Twin Lens Film Camera" loading="lazy" decoding="async"></a>
+							
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Twin Lens Film Camera to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Twin Lens Film Camera"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Twin Lens Film Camera"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Cameras</span>
+								
+							</div>
+							<h3 class="product-card__name"><a href="product.html">Twin Lens Film Camera</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><ins>$320.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.8 out of 5 from 41 reviews"><i class="bi bi-star-fill"></i>4.8 <small>(41)</small></span>
+							</div>
+							<p class="product-card__desc">A restored classic for square, dreamy film photos.</p>
+						</div>
+					</article>
+				</div>
+
+				<div class="col-6 col-lg-3 reveal delay-3">
+					<article class="product-card " data-desc="Hand-restored folding camera with a leather bellows.">
+						<div class="product-card__media">
+							<a href="product.html"><img src="assets/img/shop/product-8.webp" width="900" height="900" alt="Folding Field Camera" loading="lazy" decoding="async"></a>
+							<span class="product-badge product-badge--hot">Limited</span>
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Folding Field Camera to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Folding Field Camera"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Folding Field Camera"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Cameras</span>
+								
+							</div>
+							<h3 class="product-card__name"><a href="product.html">Folding Field Camera</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><ins>$410.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.7 out of 5 from 27 reviews"><i class="bi bi-star-fill"></i>4.7 <small>(27)</small></span>
+							</div>
+							<p class="product-card__desc">Hand-restored folding camera with a leather bellows.</p>
+						</div>
+					</article>
+				</div>
+
+			</div></div>
+		</div>
+	</div>
+</section>
+
+<!-- Deal of the week -->
+<section class="section">
+	<div class="container">
+		<div class="deal-box reveal">
+			<div class="row g-5 align-items-center">
+				<div class="col-lg-6">
+					<span class="eyebrow">Deal of the week</span>
+					<h2 class="section-title">Golden Hour Watch</h2>
+					<p class="mb-4">Brushed gold case, minimal white face and a soft mesh strap. Only while stocks last.</p>
+					<p class="product-price mb-4"><del>$299.00</del> <ins>$249.00</ins></p>
+					<div class="countdown" data-countdown="+3d" role="timer" aria-label="Deal ends in">
+						<div><strong data-days>12</strong><span>Days</span></div>
+						<div><strong data-hours>08</strong><span>Hours</span></div>
+						<div><strong data-mins>45</strong><span>Mins</span></div>
+						<div><strong data-secs>20</strong><span>Secs</span></div>
+					</div>
+					<div class="deal-stock"><div class="d-flex justify-content-between small mb-2"><span>Sold: <strong>38</strong></span><span>Available: <strong>12</strong></span></div><div class="progress" role="progressbar" aria-label="Stock sold" aria-valuenow="76" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar pw-76"></div></div></div>
+					<button type="button" class="btn btn-primary btn-lg mt-4" data-add-to-cart="Golden Hour Watch"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+				</div>
+				<div class="col-lg-6"><div class="deal-img"><img src="assets/img/shop/product-2.webp" width="900" height="900" alt="Golden Hour Watch" loading="lazy"></div></div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- Promo banners -->
+<section class="section-sm pt-0">
+	<div class="container">
+		<div class="row g-4">
+			<div class="col-md-6 reveal"><a class="promo-banner" href="shop.html"><img src="assets/img/shop/shop-banner-1.webp" width="1200" height="800" alt="" loading="lazy"><span><small>Travel essentials</small><strong>Pack light,<br>go further</strong><em>Shop now <i class="bi bi-arrow-right"></i></em></span></a></div>
+			<div class="col-md-6 reveal delay-1"><a class="promo-banner" href="shop.html"><img src="assets/img/shop/shop-banner-2.webp" width="1200" height="800" alt="" loading="lazy"><span><small>Audio week</small><strong>Up to 25% off<br>headphones</strong><em>Shop now <i class="bi bi-arrow-right"></i></em></span></a></div>
+		</div>
+	</div>
+</section>
+
+<!-- Reviews -->
+<section class="section section--surface overflow-hidden">
+	<div class="container">
+		<div class="section-head text-center">
+			<span class="eyebrow reveal">Happy customers</span>
+			<h2 class="section-title reveal delay-1">4.9 out of 5 from 2,400+ reviews</h2>
+		</div>
+		<div class="row g-4">
+			<div class="col-md-4 reveal"><figure class="testi-card testi-card--sm"><span class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote>&ldquo;The backpack is even nicer in person. Shipping to Perth took just three days.&rdquo;</blockquote><figcaption class="testi-person"><img src="assets/img/team/team-10.webp" width="60" height="60" alt="" loading="lazy"><div><strong>Amelia Brooks</strong><span>Verified buyer</span></div></figcaption></figure></div>
+			<div class="col-md-4 reveal delay-1"><figure class="testi-card testi-card--sm"><span class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote>&ldquo;Beautiful packaging and a handwritten note. It felt like a gift to myself.&rdquo;</blockquote><figcaption class="testi-person"><img src="assets/img/team/team-7.webp" width="60" height="60" alt="" loading="lazy"><div><strong>Mia Collins</strong><span>Verified buyer</span></div></figcaption></figure></div>
+			<div class="col-md-4 reveal delay-2"><figure class="testi-card testi-card--sm"><span class="stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote>&ldquo;Great sound, comfy for hours. Easy return when I needed a different size bag.&rdquo;</blockquote><figcaption class="testi-person"><img src="assets/img/team/team-9.webp" width="60" height="60" alt="" loading="lazy"><div><strong>Robert Ellis</strong><span>Verified buyer</span></div></figcaption></figure></div>
+		</div>
+	</div>
+</section>
+
+<!-- Instagram -->
+<section class="section">
+	<div class="container">
+		<div class="section-head text-center">
+			<span class="eyebrow reveal">@simplystore</span>
+			<h2 class="section-title reveal delay-1">Share your style</h2>
+		</div>
+	</div>
+	<div class="insta-grid">
+		<a href="#" class="reveal" aria-label="Instagram post 1"><img src="assets/img/shop/product-5-b.webp" width="900" height="900" alt="" loading="lazy"><i class="bi bi-instagram"></i></a>
+		<a href="#" class="reveal delay-1" aria-label="Instagram post 2"><img src="assets/img/shop/product-9.webp" width="900" height="900" alt="" loading="lazy"><i class="bi bi-instagram"></i></a>
+		<a href="#" class="reveal delay-2" aria-label="Instagram post 3"><img src="assets/img/shop/product-3-b.webp" width="900" height="900" alt="" loading="lazy"><i class="bi bi-instagram"></i></a>
+		<a href="#" class="reveal delay-3" aria-label="Instagram post 4"><img src="assets/img/shop/product-13.webp" width="900" height="900" alt="" loading="lazy"><i class="bi bi-instagram"></i></a>
+		<a href="#" class="reveal delay-4" aria-label="Instagram post 5"><img src="assets/img/shop/product-8.webp" width="900" height="900" alt="" loading="lazy"><i class="bi bi-instagram"></i></a>
+		<a href="#" class="reveal delay-5" aria-label="Instagram post 6"><img src="assets/img/shop/product-6.webp" width="900" height="900" alt="" loading="lazy"><i class="bi bi-instagram"></i></a>
+	</div>
+</section>
+
+</main>
+
+<!-- Footer style 2: light, newsletter card on top -->
+<footer class="site-footer footer-light">
+	<div class="container">
+		<div class="footer-newsletter-card">
+			<div class="row align-items-center g-4">
+				<div class="col-lg-6">
+					<h2>Get business tips in your inbox</h2>
+					<p class="mb-0">One short email a month. No spam, unsubscribe any time.</p>
+				</div>
+				<div class="col-lg-6 d-flex justify-content-lg-end">
+					<form class="newsletter-inline" data-demo-form>
+						<label class="visually-hidden" for="nl-f2">Email address</label>
+						<input id="nl-f2" type="email" placeholder="Enter your email" required>
+						<button class="btn btn-primary" type="submit">Subscribe</button>
+						<div class="form-alert"><i class="bi bi-check2-circle"></i>Thanks for subscribing!</div>
+					</form>
+				</div>
+			</div>
+		</div>
+		<div class="row g-5">
+			<div class="col-lg-4">
+				<a class="brand mb-4" href="index.html"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+				<p class="mb-4 mw-340">Strategy, design and technology for growing businesses across Australia and beyond.</p>
+<div class="social">
+	<a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+	<a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+	<a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+	<a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+	<a href="#" aria-label="Dribbble"><i class="bi bi-dribbble"></i></a>
+</div>
+
+			</div>
+			<div class="col-6 col-md-4 col-lg-2">
+				<h2 class="footer-title">Company</h2>
+				<ul class="footer-links"><li><a href="about.html">About Us</a></li><li><a href="team.html">Our Team</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul>
+			</div>
+			<div class="col-6 col-md-4 col-lg-2">
+				<h2 class="footer-title">Services</h2>
+				<ul class="footer-links"><li><a href="service-details.html">Consulting</a></li><li><a href="service-details.html">Strategy</a></li><li><a href="service-details.html">Web Design</a></li><li><a href="service-details.html">Marketing</a></li><li><a href="service-details.html">Analytics</a></li></ul>
+			</div>
+			<div class="col-md-4 col-lg-4">
+				<h2 class="footer-title">Office</h2>
+				<ul class="footer-links footer-contact">
+					<li><i class="bi bi-geo-alt"></i>120 Collins Street, Melbourne VIC 3000</li>
+					<li><i class="bi bi-clock"></i>Mon - Fri: 9:00 am - 5:30 pm</li>
+					<li><i class="bi bi-telephone"></i><a href="tel:+61390000000">+61&nbsp;3&nbsp;9000&nbsp;0000</a></li>
+					<li><i class="bi bi-envelope"></i><a href="mailto:hello@simply.example">hello@simply.example</a></li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="footer-bottom">
+		<div class="container">
+			<span>&copy; <span data-year>2026</span> Simply. All rights reserved.</span>
+			<span class="footer-bottom-links"><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="privacy-policy.html#p-3">Cookies</a></span>
+		</div>
+	</div>
+
+</footer>
+
+<div class="search-overlay" role="dialog" aria-label="Search" inert>
+	<button type="button" class="icon-btn search-close" aria-label="Close search"><i class="bi bi-x-lg"></i></button>
+	<form class="position-relative" action="blog-grid.html" role="search">
+		<label class="visually-hidden" for="site-search">Search</label>
+		<input id="site-search" type="search" name="s" placeholder="Type to search..." autocomplete="off">
+		<button class="search-submit" type="submit" aria-label="Submit search"><i class="bi bi-arrow-right"></i></button>
+		<div class="search-tags">Popular: <a href="services.html">Branding</a><a href="portfolio-grid-3.html">Web Design</a><a href="blog-grid.html">UI / UX</a><a href="pricing.html">Pricing</a></div>
+	</form>
+</div>
+
+<button type="button" class="to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+<script src="assets/vendor/jquery.min.js" defer></script>
+<script src="assets/vendor/bootstrap.bundle.min.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+
+</body>
+</html>

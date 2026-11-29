@@ -1,0 +1,57 @@
+Simply - HTML Template
+Changelog
+=========
+
+Version 1.0.2 - 18 November 2026
+- Fix: on phones and tablets the menu panel was only as tall as the header bar
+  after the page was scrolled (and always in header style 3), so most menu
+  links were cut off. The header blur now sits on a layer behind the bar, so
+  the menu always fills the screen. The header looks the same.
+
+Version 1.0.1 - 16 November 2026
+- Fix: in header styles 4 and 5 the active link in the mobile menu was white
+  on the light panel.
+- Fix: every Bootstrap colour now follows the theme: outline, success, danger,
+  warning and info buttons, table colour rows, list group active item,
+  accordion arrow, and the light / dark shades used by alerts and badges.
+  Nothing shows Bootstrap's default blue, green, red, yellow or cyan any more,
+  in light and dark mode.
+- Improved: Bootstrap components now use the design's radii, shadows, line
+  height and spacing too (cards, modals, popovers, toasts, dropdowns, list
+  groups, accordions, alerts, tables, input groups, floating labels, navbar,
+  pagination, badges, tooltips, close button, btn-light / btn-dark, .lead),
+  and Bootstrap's greys and colour channels follow the theme in dark mode.
+  rounded-4 / rounded-5 and shadow utilities use the theme values.
+- Fix: the open list of select fields opens below the field (it opened upwards
+  when there was more room above) and long lists scroll.
+- Fix: moving the mouse just below the header no longer opens the Shop mega
+  menu. The invisible hover area under the menu links stretched across the
+  whole header.
+- Fix: mega menus open right below their link (the gap was 46px, so a menu
+  could close before the mouse reached it). The hover area now belongs to the
+  open menu and covers the gap, in every header style and while the header is
+  scrolled.
+- Fix: on touch screens at desktop width (tablets in landscape) the menus open
+  and close with a tap; hover-to-open only applies to a mouse, so a menu no
+  longer stays stuck open. A menu opened with a click closes when the mouse
+  moves to another menu.
+- Improved: in the mobile menu, an opened sub menu scrolls up to the top of
+  the panel so its links are in view.
+
+Version 1.0.0 - 5 November 2026
+- First release.
+- 83 pages: 4 home pages, about, team, services, pricing, FAQ, careers,
+  clients, testimonials, portfolio, gallery, blog, 3 contact pages, a
+  14-page shop with its own header, account and utility pages, and 11
+  elements pages.
+- 11 small demo pages that show each header and footer style on its own.
+- 5 header styles, a shop header and 4 footer styles.
+- Style options: 7 colour presets, light and dark mode, wide or boxed layout,
+  3 heading fonts.
+- Two animation styles: Simple (CSS) and GSAP.
+- SEO ready: unique meta descriptions, Open Graph tags, JSON-LD structured
+  data, robots.txt and sitemap.xml.
+- Speed: on-demand sliders, responsive hero images and an .htaccess with
+  compression and caching for Apache hosts.
+- Bootstrap 5.3.8, jQuery 4.0.0, Swiper 14.4.0, Bootstrap Icons 1.13.2,
+  GSAP 3.15.1.

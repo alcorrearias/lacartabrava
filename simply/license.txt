@@ -1,0 +1,16 @@
+Simply - HTML Template
+Licence and support
+===================
+
+This item is sold on Wrapmarket. Your rights to use it depend on the licence
+you purchased there:
+
+  Wrapmarket license terms:  https://wrapmarket.com/help/licenses
+  Support policy:            https://wrapmarket.com/help/support-policy
+  Refund policy:             https://wrapmarket.com/help/refund-policy
+
+For support, contact us from the item's page on Wrapmarket.
+
+Third-party libraries, fonts and photos included in this item keep their own
+licences (MIT, SIL Open Font License, GSAP Standard License, CC0). These apply
+only to those materials and are listed in credits.txt.

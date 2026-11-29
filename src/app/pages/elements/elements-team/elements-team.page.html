@@ -1,0 +1,92 @@
+<main id="main">
+<section class="page-hero ">
+	<span class="blob blob--1" aria-hidden="true"></span>
+	<span class="blob blob--2" aria-hidden="true"></span>
+	<span class="deco-ring" aria-hidden="true"></span>
+	<div class="container">
+		<span class="eyebrow reveal">Elements</span>
+		<h1 class="reveal delay-1">Team</h1>
+		<p class="reveal delay-2">Team cards with social icons on hover, and compact profile rows.</p>
+		<nav aria-label="Breadcrumb" class="reveal delay-3">
+			<ol class="breadcrumb">
+				<li class="breadcrumb-item"><a routerLink="/">Home</a></li>
+				<li class="breadcrumb-item"><a routerLink="/elements">Elements</a></li>
+				<li class="breadcrumb-item active" aria-current="page">Team</li>
+			</ol>
+		</nav>
+	</div>
+</section>
+
+<section class="section">
+	<div class="container">
+		<nav class="el-nav reveal" aria-label="Elements">
+			<a class="el-nav__link active" data-nav="elements" aria-current="page" routerLink="/elements"><i class="bi bi-grid"></i>All</a>
+			<a class="el-nav__link" data-nav="elements-typography" routerLink="/elements-typography">Typography</a>
+			<a class="el-nav__link" data-nav="elements-buttons" routerLink="/elements-buttons">Buttons</a>
+			<a class="el-nav__link" data-nav="elements-forms" routerLink="/elements-forms">Forms</a>
+			<a class="el-nav__link" data-nav="elements-icon-boxes" routerLink="/elements-icon-boxes">Icon Boxes</a>
+			<a class="el-nav__link" data-nav="elements-tabs" routerLink="/elements-tabs">Tabs &amp; Accordions</a>
+			<a class="el-nav__link" data-nav="elements-counters" routerLink="/elements-counters">Counters</a>
+			<a class="el-nav__link" data-nav="elements-pricing" routerLink="/elements-pricing">Pricing</a>
+			<a class="el-nav__link" data-nav="elements-testimonials" routerLink="/elements-testimonials">Testimonials</a>
+			<a class="el-nav__link active" data-nav="elements-team" aria-current="page" routerLink="/elements-team">Team</a>
+			<a class="el-nav__link" data-nav="elements-alerts" routerLink="/elements-alerts">Alerts &amp; Modals</a>
+			<a class="el-nav__link" data-nav="elements-cta" routerLink="/elements-cta">Call to Action</a>
+		</nav>
+
+		<div class="el-head reveal"><h2>Team cards</h2><p>.team-card</p></div>
+
+		<div class="row g-4">
+			<div class="col-sm-6 col-lg-3 reveal delay-0">
+				<div class="team-card">
+					<div class="team-card__img"><img src="/assets/img/team/team-1.webp" width="600" height="750" alt="Jack Wilson" loading="lazy" decoding="async">
+						<div class="team-social"><a href="#" aria-label="Jack Wilson on LinkedIn"><i class="bi bi-linkedin"></i></a><a href="#" aria-label="Jack Wilson on X"><i class="bi bi-twitter-x"></i></a><a href="#" aria-label="Jack Wilson on Dribbble"><i class="bi bi-dribbble"></i></a></div>
+					</div>
+					<h3>Jack Wilson</h3><p>Founder &amp; Creative Director</p>
+				</div>
+			</div>
+
+			<div class="col-sm-6 col-lg-3 reveal delay-1">
+				<div class="team-card">
+					<div class="team-card__img"><img src="/assets/img/team/team-2.webp" width="600" height="750" alt="Sophie Bennett" loading="lazy" decoding="async">
+						<div class="team-social"><a href="#" aria-label="Sophie Bennett on LinkedIn"><i class="bi bi-linkedin"></i></a><a href="#" aria-label="Sophie Bennett on X"><i class="bi bi-twitter-x"></i></a><a href="#" aria-label="Sophie Bennett on Dribbble"><i class="bi bi-dribbble"></i></a></div>
+					</div>
+					<h3>Sophie Bennett</h3><p>Lead Brand Designer</p>
+				</div>
+			</div>
+
+			<div class="col-sm-6 col-lg-3 reveal delay-2">
+				<div class="team-card">
+					<div class="team-card__img"><img src="/assets/img/team/team-3.webp" width="600" height="750" alt="Lucas Harper" loading="lazy" decoding="async">
+						<div class="team-social"><a href="#" aria-label="Lucas Harper on LinkedIn"><i class="bi bi-linkedin"></i></a><a href="#" aria-label="Lucas Harper on X"><i class="bi bi-twitter-x"></i></a><a href="#" aria-label="Lucas Harper on Dribbble"><i class="bi bi-dribbble"></i></a></div>
+					</div>
+					<h3>Lucas Harper</h3><p>Head of Development</p>
+				</div>
+			</div>
+
+			<div class="col-sm-6 col-lg-3 reveal delay-3">
+				<div class="team-card">
+					<div class="team-card__img"><img src="/assets/img/team/team-4.webp" width="600" height="750" alt="Imogen Clarke" loading="lazy" decoding="async">
+						<div class="team-social"><a href="#" aria-label="Imogen Clarke on LinkedIn"><i class="bi bi-linkedin"></i></a><a href="#" aria-label="Imogen Clarke on X"><i class="bi bi-twitter-x"></i></a><a href="#" aria-label="Imogen Clarke on Dribbble"><i class="bi bi-dribbble"></i></a></div>
+					</div>
+					<h3>Imogen Clarke</h3><p>UI / UX Designer</p>
+				</div>
+			</div>
+
+		</div>
+		<div class="el-head reveal"><h2>Profile rows</h2><p>.team-row</p></div>
+
+		<div class="row g-4">
+			<div class="col-md-6 reveal"><a class="team-row" routerLink="/team-details"><img src="/assets/img/team/team-5.webp" width="600" height="750" alt="" loading="lazy"><div><h3 class="h5">Grace Mitchell</h3><p>Marketing Lead</p><span class="link-arrow">View profile <i class="bi bi-arrow-up-right"></i></span></div></a></div>
+			<div class="col-md-6 reveal delay-1"><a class="team-row" routerLink="/team-details"><img src="/assets/img/team/team-6.webp" width="600" height="750" alt="" loading="lazy"><div><h3 class="h5">Oliver Hayes</h3><p>Motion Designer</p><span class="link-arrow">View profile <i class="bi bi-arrow-up-right"></i></span></div></a></div>
+		</div>
+		<div class="el-head reveal"><h2>Avatars and founder line</h2><p>.avatars, .founder</p></div>
+
+		<div class="el-box d-flex flex-wrap align-items-center gap-5">
+			<div class="avatars"><img src="/assets/img/team/team-1.webp" width="46" height="46" alt=""><img src="/assets/img/team/team-2.webp" width="46" height="46" alt=""><img src="/assets/img/team/team-4.webp" width="46" height="46" alt=""><span class="more">2k+</span></div>
+			<div class="founder"><img src="/assets/img/team/team-1.webp" width="56" height="56" alt="" loading="lazy"><div><span class="signature">Jack Wilson</span><br><span>Founder &amp; Creative Director</span></div></div>
+		</div>
+	</div>
+</section>
+
+</main>

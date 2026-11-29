@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en-AU" data-bs-theme="light" data-color="indigo">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Coming Soon | Simply</title>
+	<meta name="description" content="Something new is coming from Simply. Leave your email and be the first to know when we launch.">
+	
+	<!-- Social sharing. Change og:image to a full URL (https://your-domain/...) and add og:url + canonical when the site is live. -->
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Simply">
+	<meta property="og:title" content="Coming Soon | Simply">
+	<meta property="og:description" content="Something new is coming from Simply. Leave your email and be the first to know when we launch.">
+	<meta property="og:image" content="assets/img/og-image.jpg">
+	<meta property="og:locale" content="en_AU">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="theme-color" content="#5b4bff">
+	<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+	<script>
+		/* Preload the main fonts. Skipped when a page is opened straight from disk (file://), where browsers block font preloads. */
+		if (location.protocol !== 'file:') ['assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2', 'assets/fonts/inter-latin-wght-normal.woff2', 'assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff2?e34853135f9e39acf64315236852cd5a'].forEach(function (f) { var l = document.createElement('link'); l.rel = 'preload'; l.as = 'font'; l.type = 'font/woff2'; l.crossOrigin = 'anonymous'; l.href = f; document.head.appendChild(l); });
+	</script>
+	
+	<link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+	<link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+	
+	<link rel="stylesheet" href="assets/css/style.css">
+	
+
+	<script>
+		/* Style options (colour, dark mode, boxed layout, heading font, animation style) saved by the visitor, applied before paint. */
+		(function () { var d = document.documentElement; try { ['theme:data-bs-theme', 'color:data-color', 'layout:data-layout', 'font:data-font', 'animation:data-animation'].forEach(function (p) { var k = p.split(':'), v = localStorage.getItem('simply-' + k[0]); if (v) d.setAttribute(k[1], v); }); } catch (e) {} d.classList.add('js'); setTimeout(function () { if (!window.simplyReady) d.classList.add('no-anim'); }, 4000); })();
+	</script>
+</head>
+<body class="">
+
+<main id="main">
+<section class="splash on-dark">
+	<span class="blob blob--1" aria-hidden="true"></span>
+	<span class="blob blob--2" aria-hidden="true"></span>
+	<div class="splash__top container"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">S</span>Simply</a><div class="social"><a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a><a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a><a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a></div></div>
+	<div class="container splash__body">
+		<span class="eyebrow reveal">Something new is on the way</span>
+		<h1 class="splash__title reveal delay-1">We're launching<br><span>very soon.</span></h1>
+		<p class="reveal delay-2">Our new website is almost ready. Leave your email and be the first to know when we go live.</p>
+		<div class="countdown countdown--dark reveal delay-3" data-countdown="+45d" role="timer" aria-label="Launch countdown">
+			<div><strong data-days>00</strong><span>Days</span></div>
+			<div><strong data-hours>00</strong><span>Hours</span></div>
+			<div><strong data-mins>00</strong><span>Mins</span></div>
+			<div><strong data-secs>00</strong><span>Secs</span></div>
+		</div>
+		<form class="newsletter-inline mx-auto reveal delay-4" data-demo-form>
+			<label class="visually-hidden" for="cs-email">Email address</label>
+			<input id="cs-email" type="email" placeholder="Enter your email" required>
+			<button class="btn btn-primary" type="submit">Notify Me</button>
+			<div class="form-alert"><i class="bi bi-check2-circle"></i>Thanks! We'll let you know.</div>
+		</form>
+	</div>
+	<p class="splash__foot container">&copy; <span data-year>2026</span> Simply. All rights reserved.</p>
+</section>
+
+</main>
+
+<div class="search-overlay" role="dialog" aria-label="Search" inert>
+	<button type="button" class="icon-btn search-close" aria-label="Close search"><i class="bi bi-x-lg"></i></button>
+	<form class="position-relative" action="blog-grid.html" role="search">
+		<label class="visually-hidden" for="site-search">Search</label>
+		<input id="site-search" type="search" name="s" placeholder="Type to search..." autocomplete="off">
+		<button class="search-submit" type="submit" aria-label="Submit search"><i class="bi bi-arrow-right"></i></button>
+		<div class="search-tags">Popular: <a href="services.html">Branding</a><a href="portfolio-grid-3.html">Web Design</a><a href="blog-grid.html">UI / UX</a><a href="pricing.html">Pricing</a></div>
+	</form>
+</div>
+
+<button type="button" class="to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+<script src="assets/vendor/jquery.min.js" defer></script>
+<script src="assets/vendor/bootstrap.bundle.min.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+
+</body>
+</html>

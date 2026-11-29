@@ -1,0 +1,6 @@
+# Allow all search engines. Pages that should stay out of results use <meta name="robots" content="noindex">.
+User-agent: *
+Allow: /
+
+# Replace with your own domain when the site is live:
+Sitemap: https://www.example.com/sitemap.xml

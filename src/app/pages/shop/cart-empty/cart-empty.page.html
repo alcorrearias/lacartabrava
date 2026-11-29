@@ -1,0 +1,159 @@
+<main id="main">
+<section class="shop-hero">
+	<div class="container">
+		<nav aria-label="Breadcrumb">
+			<ol class="breadcrumb">
+				<li class="breadcrumb-item"><a routerLink="/shop-home">Store</a></li>
+				
+				<li class="breadcrumb-item active" aria-current="page">Cart</li>
+			</ol>
+		</nav>
+		<h1>Shopping Cart</h1>
+		
+	</div>
+</section>
+
+<section class="section">
+	<div class="container">
+		<div class="empty-state reveal">
+			<span class="empty-state__icon"><i class="bi bi-bag"></i><span>0</span></span>
+			<h2 class="section-title">Your cart is empty</h2>
+			<p class="section-lead mx-auto">Looks like you haven't added anything yet. Have a look around, we think you'll find something you love.</p>
+			<div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+				<a class="btn btn-primary btn-lg" routerLink="/shop">Start Shopping <i class="bi bi-arrow-right"></i></a>
+				<a class="btn btn-outline btn-lg" routerLink="/wishlist"><i class="bi bi-heart"></i> View Wishlist</a>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="section section--surface section--tight">
+	<div class="container">
+		<div class="section-head section-head--wide">
+			<div>
+				<span class="section-num reveal"><b>&#9733;</b>Best sellers</span>
+				<h2 class="section-title reveal mb-0 delay-1">Popular right now</h2>
+			</div>
+			<a class="btn btn-outline reveal delay-2" routerLink="/shop">View All <i class="bi bi-arrow-right"></i></a>
+		</div>
+		<div class="row g-4">
+				<div class="col-6 col-lg-3 reveal delay-0">
+					<article class="product-card " data-desc="Classic black dial on soft tan leather. Water resistant to 50 m.">
+						<div class="product-card__media">
+							<a routerLink="/product"><img src="/assets/img/shop/product-1.webp" width="900" height="900" alt="Heritage Leather Watch" loading="lazy" decoding="async"></a>
+							
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Heritage Leather Watch to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Heritage Leather Watch"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Heritage Leather Watch"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Watches</span>
+								<span class="product-card__swatches" role="img" aria-label="Available colours"><i class="sw-charcoal"></i><i class="sw-tan"></i><i class="sw-olive"></i></span>
+							</div>
+							<h3 class="product-card__name"><a routerLink="/product">Heritage Leather Watch</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><ins>$189.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.9 out of 5 from 126 reviews"><i class="bi bi-star-fill"></i>4.9 <small>(126)</small></span>
+							</div>
+							<p class="product-card__desc">Classic black dial on soft tan leather. Water resistant to 50 m.</p>
+						</div>
+					</article>
+				</div>
+
+				<div class="col-6 col-lg-3 reveal delay-1">
+					<article class="product-card " data-desc="Brushed gold case with a minimal white face and mesh strap.">
+						<div class="product-card__media">
+							<a routerLink="/product"><img src="/assets/img/shop/product-2.webp" width="900" height="900" alt="Golden Hour Watch" loading="lazy" decoding="async"></a>
+							<span class="product-badge product-badge--sale">-17%</span>
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Golden Hour Watch to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Golden Hour Watch"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Golden Hour Watch"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Watches</span>
+								<span class="product-card__swatches" role="img" aria-label="Available colours"><i class="sw-mustard"></i><i class="sw-silver"></i><i class="sw-charcoal"></i></span>
+							</div>
+							<h3 class="product-card__name"><a routerLink="/product">Golden Hour Watch</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><del>$299.00</del> <ins>$249.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.7 out of 5 from 84 reviews"><i class="bi bi-star-fill"></i>4.7 <small>(84)</small></span>
+							</div>
+							<p class="product-card__desc">Brushed gold case with a minimal white face and mesh strap.</p>
+						</div>
+					</article>
+				</div>
+
+				<div class="col-6 col-lg-3 reveal delay-2">
+					<article class="product-card " data-desc="Open-back sound with plush ear pads for long sessions.">
+						<div class="product-card__media">
+							<a routerLink="/product"><img src="/assets/img/shop/product-3.webp" width="900" height="900" alt="Studio Monitor Headphones" loading="lazy" decoding="async"></a>
+							<span class="product-badge product-badge--hot">Best Seller</span>
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Studio Monitor Headphones to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Studio Monitor Headphones"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Studio Monitor Headphones"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Audio</span>
+								<span class="product-card__swatches" role="img" aria-label="Available colours"><i class="sw-charcoal"></i><i class="sw-grey"></i><i class="sw-walnut"></i></span>
+							</div>
+							<h3 class="product-card__name"><a routerLink="/product">Studio Monitor Headphones</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><ins>$149.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.8 out of 5 from 212 reviews"><i class="bi bi-star-fill"></i>4.8 <small>(212)</small></span>
+							</div>
+							<p class="product-card__desc">Open-back sound with plush ear pads for long sessions.</p>
+						</div>
+					</article>
+				</div>
+
+				<div class="col-6 col-lg-3 reveal delay-3">
+					<article class="product-card " data-desc="40-hour battery, noise cancelling and fast charging.">
+						<div class="product-card__media">
+							<a routerLink="/product"><img src="/assets/img/shop/product-4.webp" width="900" height="900" alt="Halo Wireless Headphones" loading="lazy" decoding="async"></a>
+							<span class="product-badge product-badge--new">New</span>
+							<div class="product-card__actions">
+								<button type="button" class="product-action" data-wishlist aria-label="Add Halo Wireless Headphones to wishlist" aria-pressed="false"><i class="bi bi-heart"></i></button>
+								<button type="button" class="product-action" data-quick-view aria-label="Quick view Halo Wireless Headphones"><i class="bi bi-eye"></i></button>
+							</div>
+							<button type="button" class="product-card__add" data-add-to-cart="Halo Wireless Headphones"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</div>
+						<div class="product-card__body">
+							<div class="product-card__top">
+								<span class="product-card__cat">Audio</span>
+								<span class="product-card__swatches" role="img" aria-label="Available colours"><i class="sw-white"></i><i class="sw-charcoal"></i><i class="sw-indigo"></i></span>
+							</div>
+							<h3 class="product-card__name"><a routerLink="/product">Halo Wireless Headphones</a></h3>
+							<div class="product-card__meta">
+								<span class="price"><ins>$219.00</ins></span>
+								<span class="rating" role="img" aria-label="Rated 4.6 out of 5 from 58 reviews"><i class="bi bi-star-fill"></i>4.6 <small>(58)</small></span>
+							</div>
+							<p class="product-card__desc">40-hour battery, noise cancelling and fast charging.</p>
+						</div>
+					</article>
+				</div>
+
+		</div>
+	</div>
+</section>
+
+<section class="shop-features">
+	<div class="container">
+		<div class="row g-4">
+			<div class="col-6 col-lg-3"><div class="shop-feature"><i class="bi bi-truck"></i><div><strong>Free shipping</strong><span>On orders over $99</span></div></div></div>
+			<div class="col-6 col-lg-3"><div class="shop-feature"><i class="bi bi-arrow-repeat"></i><div><strong>30-day returns</strong><span>No questions asked</span></div></div></div>
+			<div class="col-6 col-lg-3"><div class="shop-feature"><i class="bi bi-shield-lock"></i><div><strong>Secure payment</strong><span>Cards, PayPal &amp; more</span></div></div></div>
+			<div class="col-6 col-lg-3"><div class="shop-feature"><i class="bi bi-headset"></i><div><strong>Friendly support</strong><span>Mon - Fri, 9 am - 5 pm</span></div></div></div>
+		</div>
+	</div>
+</section>
+
+</main>
