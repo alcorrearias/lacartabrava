@@ -573,7 +573,7 @@ export const routes: Routes = [
     loadComponent: () => import('./pages/home/home-4/home-4.page').then((m) => m.Home4Page),
   },
   {
-    path: '',
+    path: 'index',
     title: 'Creative Agency | Simply',
     data: {
       header: 'transparent',
@@ -834,6 +834,16 @@ export const routes: Routes = [
     loadComponent: () => import('./pages/shop/shop-full/shop-full.page').then((m) => m.ShopFullPage),
   },
   {
+    path: '',
+    title: 'Store Home | Simply',
+    data: {
+      header: 'shop',
+      footer: 'light',
+      description: 'Simply Store: everyday goods picked by our studio team. Watches, bags, audio, cameras and home pieces built to last.',
+    },
+    loadComponent: () => import('./pages/shop/shop-home/shop-home.page').then((m) => m.ShopHomePage),
+  },
+   {
     path: 'shop-home',
     title: 'Store Home | Simply',
     data: {
