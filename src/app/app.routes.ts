@@ -1,0 +1,192 @@
+import { NotFound2Component } from './pages/404-2.component';
+import { NotFoundComponent } from './pages/404.component';
+import { About2Component } from './pages/about-2.component';
+import { About3Component } from './pages/about-3.component';
+import { AboutComponent } from './pages/about.component';
+import { AccountLoginComponent } from './pages/account-login.component';
+import { BlogClassicComponent } from './pages/blog-classic.component';
+import { BlogDetailsFullComponent } from './pages/blog-details-full.component';
+import { BlogDetailsLeftComponent } from './pages/blog-details-left.component';
+import { BlogDetailsComponent } from './pages/blog-details.component';
+import { BlogGridLeftComponent } from './pages/blog-grid-left.component';
+import { BlogGridSidebarComponent } from './pages/blog-grid-sidebar.component';
+import { BlogGridComponent } from './pages/blog-grid.component';
+import { BlogListComponent } from './pages/blog-list.component';
+import { BlogMasonryComponent } from './pages/blog-masonry.component';
+import { CareerDetailsComponent } from './pages/career-details.component';
+import { CareersComponent } from './pages/careers.component';
+import { CartEmptyComponent } from './pages/cart-empty.component';
+import { CartComponent } from './pages/cart.component';
+import { CheckoutComponent } from './pages/checkout.component';
+import { ClientsComponent } from './pages/clients.component';
+import { ComingSoonComponent } from './pages/coming-soon.component';
+import { Contact2Component } from './pages/contact-2.component';
+import { Contact3Component } from './pages/contact-3.component';
+import { ContactComponent } from './pages/contact.component';
+import { ElementsAlertsComponent } from './pages/elements-alerts.component';
+import { ElementsButtonsComponent } from './pages/elements-buttons.component';
+import { ElementsCountersComponent } from './pages/elements-counters.component';
+import { ElementsCtaComponent } from './pages/elements-cta.component';
+import { ElementsFormsComponent } from './pages/elements-forms.component';
+import { ElementsIconBoxesComponent } from './pages/elements-icon-boxes.component';
+import { ElementsPricingComponent } from './pages/elements-pricing.component';
+import { ElementsTabsComponent } from './pages/elements-tabs.component';
+import { ElementsTeamComponent } from './pages/elements-team.component';
+import { ElementsTestimonialsComponent } from './pages/elements-testimonials.component';
+import { ElementsTypographyComponent } from './pages/elements-typography.component';
+import { ElementsComponent } from './pages/elements.component';
+import { Faq2Component } from './pages/faq-2.component';
+import { FaqComponent } from './pages/faq.component';
+import { FooterStyle1Component } from './pages/footer-style-1.component';
+import { FooterStyle2Component } from './pages/footer-style-2.component';
+import { FooterStyle3Component } from './pages/footer-style-3.component';
+import { FooterStyle4Component } from './pages/footer-style-4.component';
+import { FootersComponent } from './pages/footers.component';
+import { ForgotPasswordComponent } from './pages/forgot-password.component';
+import { GalleryCarouselComponent } from './pages/gallery-carousel.component';
+import { GalleryMasonryComponent } from './pages/gallery-masonry.component';
+import { GalleryComponent } from './pages/gallery.component';
+import { HeaderStyle1Component } from './pages/header-style-1.component';
+import { HeaderStyle2Component } from './pages/header-style-2.component';
+import { HeaderStyle3Component } from './pages/header-style-3.component';
+import { HeaderStyle4Component } from './pages/header-style-4.component';
+import { HeaderStyle5Component } from './pages/header-style-5.component';
+import { HeadersComponent } from './pages/headers.component';
+import { Home2Component } from './pages/home-2.component';
+import { Home3Component } from './pages/home-3.component';
+import { Home4Component } from './pages/home-4.component';
+import { IndexComponent } from './pages/index.component';
+import { LoginComponent } from './pages/login.component';
+import { MaintenanceComponent } from './pages/maintenance.component';
+import { MyAccountComponent } from './pages/my-account.component';
+import { OrderReceivedComponent } from './pages/order-received.component';
+import { PortfolioDetails2Component } from './pages/portfolio-details-2.component';
+import { PortfolioDetails3Component } from './pages/portfolio-details-3.component';
+import { PortfolioDetailsComponent } from './pages/portfolio-details.component';
+import { PortfolioGrid2Component } from './pages/portfolio-grid-2.component';
+import { PortfolioGrid3Component } from './pages/portfolio-grid-3.component';
+import { PortfolioGrid4Component } from './pages/portfolio-grid-4.component';
+import { PortfolioListComponent } from './pages/portfolio-list.component';
+import { PortfolioMasonryComponent } from './pages/portfolio-masonry.component';
+import { PortfolioWideComponent } from './pages/portfolio-wide.component';
+import { Pricing2Component } from './pages/pricing-2.component';
+import { PricingComponent } from './pages/pricing.component';
+import { PrivacyPolicyComponent } from './pages/privacy-policy.component';
+import { ProductVariableComponent } from './pages/product-variable.component';
+import { ProductComponent } from './pages/product.component';
+import { RegisterComponent } from './pages/register.component';
+import { SearchResultsComponent } from './pages/search-results.component';
+import { ServiceDetailsComponent } from './pages/service-details.component';
+import { Services2Component } from './pages/services-2.component';
+import { Services3Component } from './pages/services-3.component';
+import { ServicesComponent } from './pages/services.component';
+import { ShopFullComponent } from './pages/shop-full.component';
+import { ShopHomeComponent } from './pages/shop-home.component';
+import { ShopListComponent } from './pages/shop-list.component';
+import { ShopComponent } from './pages/shop.component';
+import { Team2Component } from './pages/team-2.component';
+import { TeamDetailsComponent } from './pages/team-details.component';
+import { TeamComponent } from './pages/team.component';
+import { TermsComponent } from './pages/terms.component';
+import { TestimonialsComponent } from './pages/testimonials.component';
+import { ThankYouComponent } from './pages/thank-you.component';
+import { TrackOrderComponent } from './pages/track-order.component';
+import { WishlistComponent } from './pages/wishlist.component';
+import { Routes } from '@angular/router';
+export const routes: Routes = [
+  { path: '404-2', component: NotFound2Component },
+  { path: '404', component: NotFoundComponent },
+  { path: 'about-2', component: About2Component },
+  { path: 'about-3', component: About3Component },
+  { path: 'about', component: AboutComponent },
+  { path: 'account-login', component: AccountLoginComponent },
+  { path: 'blog-classic', component: BlogClassicComponent },
+  { path: 'blog-details-full', component: BlogDetailsFullComponent },
+  { path: 'blog-details-left', component: BlogDetailsLeftComponent },
+  { path: 'blog-details', component: BlogDetailsComponent },
+  { path: 'blog-grid-left', component: BlogGridLeftComponent },
+  { path: 'blog-grid-sidebar', component: BlogGridSidebarComponent },
+  { path: 'blog-grid', component: BlogGridComponent },
+  { path: 'blog-list', component: BlogListComponent },
+  { path: 'blog-masonry', component: BlogMasonryComponent },
+  { path: 'career-details', component: CareerDetailsComponent },
+  { path: 'careers', component: CareersComponent },
+  { path: 'cart-empty', component: CartEmptyComponent },
+  { path: 'cart', component: CartComponent },
+  { path: 'checkout', component: CheckoutComponent },
+  { path: 'clients', component: ClientsComponent },
+  { path: 'coming-soon', component: ComingSoonComponent },
+  { path: 'contact-2', component: Contact2Component },
+  { path: 'contact-3', component: Contact3Component },
+  { path: 'contact', component: ContactComponent },
+  { path: 'elements-alerts', component: ElementsAlertsComponent },
+  { path: 'elements-buttons', component: ElementsButtonsComponent },
+  { path: 'elements-counters', component: ElementsCountersComponent },
+  { path: 'elements-cta', component: ElementsCtaComponent },
+  { path: 'elements-forms', component: ElementsFormsComponent },
+  { path: 'elements-icon-boxes', component: ElementsIconBoxesComponent },
+  { path: 'elements-pricing', component: ElementsPricingComponent },
+  { path: 'elements-tabs', component: ElementsTabsComponent },
+  { path: 'elements-team', component: ElementsTeamComponent },
+  { path: 'elements-testimonials', component: ElementsTestimonialsComponent },
+  { path: 'elements-typography', component: ElementsTypographyComponent },
+  { path: 'elements', component: ElementsComponent },
+  { path: 'faq-2', component: Faq2Component },
+  { path: 'faq', component: FaqComponent },
+  { path: 'footer-style-1', component: FooterStyle1Component },
+  { path: 'footer-style-2', component: FooterStyle2Component },
+  { path: 'footer-style-3', component: FooterStyle3Component },
+  { path: 'footer-style-4', component: FooterStyle4Component },
+  { path: 'footers', component: FootersComponent },
+  { path: 'forgot-password', component: ForgotPasswordComponent },
+  { path: 'gallery-carousel', component: GalleryCarouselComponent },
+  { path: 'gallery-masonry', component: GalleryMasonryComponent },
+  { path: 'gallery', component: GalleryComponent },
+  { path: 'header-style-1', component: HeaderStyle1Component },
+  { path: 'header-style-2', component: HeaderStyle2Component },
+  { path: 'header-style-3', component: HeaderStyle3Component },
+  { path: 'header-style-4', component: HeaderStyle4Component },
+  { path: 'header-style-5', component: HeaderStyle5Component },
+  { path: 'headers', component: HeadersComponent },
+  { path: 'home-2', component: Home2Component },
+  { path: 'home-3', component: Home3Component },
+  { path: 'home-4', component: Home4Component },
+  { path: '', component: IndexComponent },
+  { path: 'login', component: LoginComponent },
+  { path: 'maintenance', component: MaintenanceComponent },
+  { path: 'my-account', component: MyAccountComponent },
+  { path: 'order-received', component: OrderReceivedComponent },
+  { path: 'portfolio-details-2', component: PortfolioDetails2Component },
+  { path: 'portfolio-details-3', component: PortfolioDetails3Component },
+  { path: 'portfolio-details', component: PortfolioDetailsComponent },
+  { path: 'portfolio-grid-2', component: PortfolioGrid2Component },
+  { path: 'portfolio-grid-3', component: PortfolioGrid3Component },
+  { path: 'portfolio-grid-4', component: PortfolioGrid4Component },
+  { path: 'portfolio-list', component: PortfolioListComponent },
+  { path: 'portfolio-masonry', component: PortfolioMasonryComponent },
+  { path: 'portfolio-wide', component: PortfolioWideComponent },
+  { path: 'pricing-2', component: Pricing2Component },
+  { path: 'pricing', component: PricingComponent },
+  { path: 'privacy-policy', component: PrivacyPolicyComponent },
+  { path: 'product-variable', component: ProductVariableComponent },
+  { path: 'product', component: ProductComponent },
+  { path: 'register', component: RegisterComponent },
+  { path: 'search-results', component: SearchResultsComponent },
+  { path: 'service-details', component: ServiceDetailsComponent },
+  { path: 'services-2', component: Services2Component },
+  { path: 'services-3', component: Services3Component },
+  { path: 'services', component: ServicesComponent },
+  { path: 'shop-full', component: ShopFullComponent },
+  { path: 'shop-home', component: ShopHomeComponent },
+  { path: 'shop-list', component: ShopListComponent },
+  { path: 'shop', component: ShopComponent },
+  { path: 'team-2', component: Team2Component },
+  { path: 'team-details', component: TeamDetailsComponent },
+  { path: 'team', component: TeamComponent },
+  { path: 'terms', component: TermsComponent },
+  { path: 'testimonials', component: TestimonialsComponent },
+  { path: 'thank-you', component: ThankYouComponent },
+  { path: 'track-order', component: TrackOrderComponent },
+  { path: 'wishlist', component: WishlistComponent },
+  { path: '**', redirectTo: '' }
+];

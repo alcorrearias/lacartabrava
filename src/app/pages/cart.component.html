@@ -1,0 +1,420 @@
+
+<!-- Shop header: offer bar, search, account / wishlist / cart, category row -->
+<header class="site-header site-header--shop">
+<div class="shop-topbar">
+<div class="container">
+<span><i class="bi bi-truck"></i> Free shipping on orders over $99 · 30-day free returns</span>
+<span class="shop-topbar__links"><a href="/track-order">Track Order</a><a href="/faq">Help</a><a href="/">Back to Simply</a></span>
+</div>
+</div>
+<div class="shop-mainbar">
+<div class="container">
+<button aria-controls="shopMenu" aria-label="Open menu" class="menu-toggle d-lg-none" data-bs-target="#shopMenu" data-bs-toggle="offcanvas" type="button"><span></span><span></span><span></span></button>
+<a aria-label="Simply Store home" class="brand" href="/shop-home"><span aria-hidden="true" class="brand-mark">S</span>Simply<small class="brand-tag">Store</small></a>
+<form action="shop.html" class="shop-search d-none d-lg-flex" role="search">
+<label class="visually-hidden" for="shopSearchCat">Category</label>
+<select class="shop-search__cat" id="shopSearchCat"><option>All categories</option><option>Watches</option><option>Audio</option><option>Bags</option><option>Cameras</option><option>Home</option><option>Accessories</option></select>
+<label class="visually-hidden" for="shopSearch">Search products</label>
+<input id="shopSearch" placeholder="Search for products..." type="search"/>
+<button aria-label="Search" type="submit"><i class="bi bi-search"></i></button>
+</form>
+<div class="shop-icons">
+<button aria-label="Search" class="shop-icon d-lg-none" data-search-open="" type="button"><i class="bi bi-search"></i></button>
+<button aria-label="Toggle dark mode" class="shop-icon theme-toggle d-none d-sm-inline-flex" type="button"><i class="bi bi-moon-stars"></i><i class="bi bi-sun"></i></button>
+<a aria-label="My account" class="shop-icon d-none d-sm-inline-flex" href="/my-account"><i class="bi bi-person"></i></a>
+<a aria-label="Wishlist, 3 items" class="shop-icon" href="/wishlist"><i class="bi bi-heart"></i><span class="shop-icon__count" data-wishlist-count="">3</span></a>
+<button aria-controls="miniCart" aria-label="Cart, 2 items" class="shop-icon shop-icon--cart" data-bs-target="#miniCart" data-bs-toggle="offcanvas" type="button"><i class="bi bi-bag"></i><span class="shop-icon__count" data-cart-count="">2</span><span class="shop-icon__total d-none d-xl-inline">$298.00</span></button>
+</div>
+</div>
+</div>
+<nav aria-label="Shop categories" class="shop-catbar d-none d-lg-block">
+<div class="container">
+<ul class="shop-cats">
+<li><a class="shop-cat" data-nav="shop-home" href="/shop-home"><i class="bi bi-house"></i>Store Home</a></li>
+<li><a aria-current="page" class="shop-cat active" data-nav="shop" href="/shop">Shop All</a></li>
+<li><a class="shop-cat" href="/shop">Watches</a></li>
+<li><a class="shop-cat" href="/shop">Audio</a></li>
+<li><a class="shop-cat" href="/shop">Bags</a></li>
+<li><a class="shop-cat" href="/shop">Cameras</a></li>
+<li><a class="shop-cat" href="/shop-full">Home &amp; Living</a></li>
+<li><a class="shop-cat" href="/shop-list">Accessories</a></li>
+<li><a class="shop-cat shop-cat--sale" href="/shop-full"><i class="bi bi-lightning-charge"></i>Sale</a></li>
+</ul>
+<span class="shop-catbar__help"><i class="bi bi-headset"></i> Need help? <a href="tel:+61390000000">+61 3 9000 0000</a></span>
+</div>
+</nav>
+</header>
+<!-- Mobile shop menu -->
+<div aria-labelledby="shopMenuLabel" class="offcanvas offcanvas-start" id="shopMenu" tabindex="-1">
+<div class="offcanvas-header">
+<a class="brand" href="/shop-home" id="shopMenuLabel"><span aria-hidden="true" class="brand-mark">S</span>Simply</a>
+<button aria-label="Close menu" class="icon-btn" data-bs-dismiss="offcanvas" type="button"><i class="bi bi-x-lg"></i></button>
+</div>
+<div class="offcanvas-body">
+<form action="shop.html" class="widget-search mb-4" role="search">
+<label class="visually-hidden" for="mShopSearch">Search products</label>
+<input id="mShopSearch" placeholder="Search products..." type="search"/>
+<button aria-label="Search" type="submit"><i class="bi bi-search"></i></button>
+</form>
+<ul class="mobile-cats">
+<li><a href="/shop-home">Store Home</a></li>
+<li><a href="/shop">Shop All</a></li>
+<li><a href="/shop">Watches</a></li>
+<li><a href="/shop">Audio</a></li>
+<li><a href="/shop">Bags</a></li>
+<li><a href="/shop">Cameras</a></li>
+<li><a href="/shop-full">Home &amp; Living</a></li>
+<li><a href="/shop-list">Accessories</a></li>
+<li><a class="text-primary" href="/shop-full">Sale</a></li>
+</ul>
+<div class="mobile-cats mobile-cats--small">
+<a href="/my-account"><i class="bi bi-person"></i>My Account</a>
+<a href="/wishlist"><i class="bi bi-heart"></i>Wishlist</a>
+<a href="/cart"><i class="bi bi-bag"></i>Cart</a>
+<a href="/track-order"><i class="bi bi-truck"></i>Track Order</a>
+<a href="/"><i class="bi bi-arrow-left"></i>Back to Simply</a>
+</div>
+</div>
+</div>
+<!-- Mini cart drawer -->
+<div aria-labelledby="miniCartLabel" class="offcanvas offcanvas-end mini-cart" id="miniCart" tabindex="-1">
+<div class="offcanvas-header">
+<h2 class="h4 mb-0" id="miniCartLabel">Your Cart <span class="text-muted fs-6">(2)</span></h2>
+<button aria-label="Close cart" class="icon-btn" data-bs-dismiss="offcanvas" type="button"><i class="bi bi-x-lg"></i></button>
+</div>
+<div class="offcanvas-body">
+<div class="free-ship">
+<p class="mb-2">You're <strong>$0.00</strong> away from free shipping. <i class="bi bi-stars text-primary"></i></p>
+<div aria-label="Free shipping progress" aria-valuemax="100" aria-valuemin="0" aria-valuenow="100" class="progress" role="progressbar"><div class="progress-bar w-100"></div></div>
+</div>
+<div class="mini-cart__empty" hidden=""><i class="bi bi-bag"></i><p class="h-font fw-semibold mb-1">Your cart is empty</p><p class="text-muted small">Add something you love.</p><a class="btn btn-primary btn-sm" href="/shop">Start Shopping</a></div>
+<ul class="mini-cart__list">
+<li class="mini-item">
+<img alt="" height="80" loading="lazy" src="/assets/img/shop/product-3.webp" width="80"/>
+<div>
+<a class="mini-item__name" href="/product">Studio Monitor Headphones</a>
+<small class="text-muted">Black</small>
+<div class="mini-item__row"><span>1 × <strong>$149.00</strong></span><button aria-label="Remove Studio Monitor Headphones" class="link-remove" type="button"><i class="bi bi-trash3"></i></button></div>
+</div>
+</li>
+<li class="mini-item">
+<img alt="" height="80" loading="lazy" src="/assets/img/shop/product-5.webp" width="80"/>
+<div>
+<a class="mini-item__name" href="/product-variable">Trail Canvas Backpack</a>
+<small class="text-muted">Mustard / 24 L</small>
+<div class="mini-item__row"><span>1 × <strong>$149.00</strong></span><button aria-label="Remove Trail Canvas Backpack" class="link-remove" type="button"><i class="bi bi-trash3"></i></button></div>
+</div>
+</li>
+</ul>
+</div>
+<div class="mini-cart__foot">
+<div class="d-flex justify-content-between mb-3"><span class="h-font fw-semibold">Subtotal</span><strong class="h-font fs-5">$298.00</strong></div>
+<div class="d-grid gap-2">
+<a class="btn btn-outline" href="/cart">View Cart</a>
+<a class="btn btn-primary" href="/checkout">Checkout <i class="bi bi-arrow-right"></i></a>
+</div>
+</div>
+</div>
+<!-- Add-to-cart toast -->
+<div class="toast-container position-fixed bottom-0 start-0 p-3">
+<div aria-atomic="true" aria-live="polite" class="toast shop-toast" id="cartToast" role="status">
+<div class="toast-body"><i class="bi bi-check2-circle"></i><span data-toast-text="">Added to your cart</span><a href="/cart">View cart</a></div>
+</div>
+</div>
+<!-- Quick view (filled from the product card by main.js) -->
+<div aria-labelledby="quickViewTitle" class="modal fade quick-view" id="quickView" tabindex="-1">
+<div class="modal-dialog modal-dialog-centered modal-lg">
+<div class="modal-content">
+<button aria-label="Close" class="btn-close quick-view__close" data-bs-dismiss="modal" type="button"></button>
+<div class="row g-0">
+<div class="col-md-6"><div class="quick-view__media"><img alt="" data-qv-img="" height="900" src="/assets/img/shop/product-1.webp" width="900"/></div></div>
+<div class="col-md-6">
+<div class="quick-view__body">
+<span class="product-card__cat" data-qv-cat="">Watches</span>
+<h2 class="h3 mt-1 mb-2" data-qv-name="" id="quickViewTitle">Product</h2>
+<div class="product-rating mb-3"><span aria-hidden="true" class="stars">★★★★★</span><span data-qv-rating=""></span><span class="stock-in"><i class="bi bi-check2-circle"></i> In stock</span></div>
+<p class="product-price mb-3" data-qv-price="">$0.00</p>
+<p class="text-muted" data-qv-desc=""></p>
+<form class="product-buy mt-4" data-cart-form="">
+<div class="qty" data-qty="">
+<button aria-label="Decrease quantity" data-qty-minus="" type="button"><i class="bi bi-dash"></i></button>
+<label class="visually-hidden" for="qvQty">Quantity</label>
+<input id="qvQty" max="10" min="1" type="number" value="1"/>
+<button aria-label="Increase quantity" data-qty-plus="" type="button"><i class="bi bi-plus"></i></button>
+</div>
+<button class="btn btn-primary btn-lg flex-grow-1" data-add-to-cart="Product" data-qv-add="" type="submit"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+</form>
+<a class="link-arrow mt-4" data-qv-link="" href="/product">View full details <i class="bi bi-arrow-up-right"></i></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<main id="main">
+<section class="shop-hero">
+<div class="container">
+<nav aria-label="Breadcrumb">
+<ol class="breadcrumb">
+<li class="breadcrumb-item"><a href="/shop-home">Store</a></li>
+<li aria-current="page" class="breadcrumb-item active">Cart</li>
+</ol>
+</nav>
+<h1>Shopping Cart</h1>
+</div>
+</section>
+<section class="section-sm">
+<div class="container">
+<ol class="checkout-steps">
+<li class="is-active"><span>1</span>Shopping Cart</li>
+<li><span>2</span>Checkout</li>
+<li><span>3</span>Order Complete</li>
+</ol>
+<div class="row g-5">
+<div class="col-lg-8">
+<div class="cart-table card-s p-0" data-cart="">
+<div class="cart-row cart-row--head"><span>Product</span><span>Price</span><span>Quantity</span><span>Subtotal</span><span><span class="visually-hidden">Remove</span></span></div>
+<div class="cart-row" data-cart-row="" data-price="149">
+<div class="cart-product"><img alt="" height="90" loading="lazy" src="/assets/img/shop/product-3.webp" width="90"/><div><a href="/product">Studio Monitor Headphones</a><small>Colour: Black</small></div></div>
+<span class="cart-price" data-label="Price">$149.00</span>
+<div data-label="Quantity"><div class="qty qty--sm" data-qty=""><button aria-label="Decrease quantity" data-qty-minus="" type="button"><i class="bi bi-dash"></i></button><label class="visually-hidden" for="cq1">Quantity</label><input id="cq1" max="10" min="1" type="number" value="1"/><button aria-label="Increase quantity" data-qty-plus="" type="button"><i class="bi bi-plus"></i></button></div></div>
+<strong class="cart-sub" data-label="Subtotal" data-row-total="">$149.00</strong>
+<button aria-label="Remove Studio Monitor Headphones" class="link-remove" data-cart-remove="" type="button"><i class="bi bi-x-lg"></i></button>
+</div>
+<div class="cart-row" data-cart-row="" data-price="129">
+<div class="cart-product"><img alt="" height="90" loading="lazy" src="/assets/img/shop/product-5.webp" width="90"/><div><a href="/product-variable">Trail Canvas Backpack</a><small>Colour: Mustard · Size: 24 L</small></div></div>
+<span class="cart-price" data-label="Price">$129.00</span>
+<div data-label="Quantity"><div class="qty qty--sm" data-qty=""><button aria-label="Decrease quantity" data-qty-minus="" type="button"><i class="bi bi-dash"></i></button><label class="visually-hidden" for="cq2">Quantity</label><input id="cq2" max="10" min="1" type="number" value="1"/><button aria-label="Increase quantity" data-qty-plus="" type="button"><i class="bi bi-plus"></i></button></div></div>
+<strong class="cart-sub" data-label="Subtotal" data-row-total="">$129.00</strong>
+<button aria-label="Remove Trail Canvas Backpack" class="link-remove" data-cart-remove="" type="button"><i class="bi bi-x-lg"></i></button>
+</div>
+<div class="cart-row" data-cart-row="" data-price="22">
+<div class="cart-product"><img alt="" height="90" loading="lazy" src="/assets/img/shop/product-10.webp" width="90"/><div><a href="/product">Never Settle Mug</a><small>Speckled black</small></div></div>
+<span class="cart-price" data-label="Price">$22.00</span>
+<div data-label="Quantity"><div class="qty qty--sm" data-qty=""><button aria-label="Decrease quantity" data-qty-minus="" type="button"><i class="bi bi-dash"></i></button><label class="visually-hidden" for="cq3">Quantity</label><input id="cq3" max="10" min="1" type="number" value="2"/><button aria-label="Increase quantity" data-qty-plus="" type="button"><i class="bi bi-plus"></i></button></div></div>
+<strong class="cart-sub" data-label="Subtotal" data-row-total="">$44.00</strong>
+<button aria-label="Remove Never Settle Mug" class="link-remove" data-cart-remove="" type="button"><i class="bi bi-x-lg"></i></button>
+</div>
+<div class="cart-actions">
+<form class="coupon" data-demo-form="">
+<label class="visually-hidden" for="coupon">Coupon code</label>
+<input class="form-control" id="coupon" placeholder="Coupon code" required="" type="text"/>
+<button class="btn btn-outline" type="submit">Apply Coupon</button>
+<div class="form-alert"><i class="bi bi-check2-circle"></i>Coupon applied.</div>
+</form>
+<a class="link-arrow" href="/shop"><i class="bi bi-arrow-left"></i> Continue shopping</a>
+</div>
+</div>
+</div>
+<div class="col-lg-4">
+<div class="order-box sticky-side">
+<h2 class="h4 mb-4">Cart totals</h2>
+<div class="order-line"><span>Subtotal</span><strong data-cart-subtotal="">$322.00</strong></div>
+<div class="order-line order-line--top">
+<span>Shipping</span>
+<div class="text-end">
+<div class="form-check"><input checked="" class="form-check-input" id="ship-free" name="ship" type="radio"/><label class="form-check-label" for="ship-free">Free shipping</label></div>
+<div class="form-check"><input class="form-check-input" id="ship-express" name="ship" type="radio"/><label class="form-check-label" for="ship-express">Express: $15.00</label></div>
+<div class="form-check"><input class="form-check-input" id="ship-pickup" name="ship" type="radio"/><label class="form-check-label" for="ship-pickup">Pick up in store</label></div>
+<small class="text-muted d-block mt-1">Shipping to Melbourne VIC</small>
+</div>
+</div>
+<div class="order-line order-line--total"><span>Total</span><strong data-cart-total="">$322.00</strong></div>
+<a class="btn btn-primary btn-lg w-100" href="/checkout">Proceed to Checkout <i class="bi bi-arrow-right"></i></a>
+<div class="pay-icons"><i class="bi bi-credit-card-2-front"></i><i class="bi bi-paypal"></i><i class="bi bi-apple"></i><i class="bi bi-google"></i><span>Secure checkout</span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section">
+<div class="container">
+<div class="section-head section-head--wide">
+<div>
+<span class="eyebrow reveal">You may also like</span>
+<h2 class="section-title reveal mb-0 delay-1">Related products</h2>
+</div>
+<a class="btn btn-outline reveal delay-2" href="/shop">View All <i class="bi bi-arrow-right"></i></a>
+</div>
+<div class="row g-4">
+<div class="col-6 col-lg-3 reveal delay-0">
+<article class="product-card" data-desc="Tough enamel mug for coffee at home or by the fire.">
+<div class="product-card__media">
+<a href="/product"><img alt="Enamel Camp Mug" decoding="async" height="900" loading="lazy" src="/assets/img/shop/product-9.webp" width="900"/></a>
+<div class="product-card__actions">
+<button aria-label="Add Enamel Camp Mug to wishlist" aria-pressed="false" class="product-action" data-wishlist="" type="button"><i class="bi bi-heart"></i></button>
+<button aria-label="Quick view Enamel Camp Mug" class="product-action" data-quick-view="" type="button"><i class="bi bi-eye"></i></button>
+</div>
+<button class="product-card__add" data-add-to-cart="Enamel Camp Mug" type="button"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+</div>
+<div class="product-card__body">
+<div class="product-card__top">
+<span class="product-card__cat">Home &amp; Living</span>
+<span aria-label="Available colours" class="product-card__swatches" role="img"><i class="sw-white"></i><i class="sw-charcoal"></i><i class="sw-olive"></i></span>
+</div>
+<h3 class="product-card__name"><a href="/product">Enamel Camp Mug</a></h3>
+<div class="product-card__meta">
+<span class="price"><ins>$18.00</ins></span>
+<span aria-label="Rated 4.6 out of 5 from 148 reviews" class="rating" role="img"><i class="bi bi-star-fill"></i>4.6 <small>(148)</small></span>
+</div>
+<p class="product-card__desc">Tough enamel mug for coffee at home or by the fire.</p>
+</div>
+</article>
+</div>
+<div class="col-6 col-lg-3 reveal delay-1">
+<article class="product-card" data-desc="Speckled stoneware mug with a little motivation.">
+<div class="product-card__media">
+<a href="/product"><img alt="Never Settle Mug" decoding="async" height="900" loading="lazy" src="/assets/img/shop/product-10.webp" width="900"/></a>
+<span class="product-badge product-badge--new">New</span>
+<div class="product-card__actions">
+<button aria-label="Add Never Settle Mug to wishlist" aria-pressed="false" class="product-action" data-wishlist="" type="button"><i class="bi bi-heart"></i></button>
+<button aria-label="Quick view Never Settle Mug" class="product-action" data-quick-view="" type="button"><i class="bi bi-eye"></i></button>
+</div>
+<button class="product-card__add" data-add-to-cart="Never Settle Mug" type="button"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+</div>
+<div class="product-card__body">
+<div class="product-card__top">
+<span class="product-card__cat">Home &amp; Living</span>
+<span aria-label="Available colours" class="product-card__swatches" role="img"><i class="sw-charcoal"></i><i class="sw-white"></i><i class="sw-red"></i></span>
+</div>
+<h3 class="product-card__name"><a href="/product">Never Settle Mug</a></h3>
+<div class="product-card__meta">
+<span class="price"><ins>$22.00</ins></span>
+<span aria-label="Rated 4.8 out of 5 from 203 reviews" class="rating" role="img"><i class="bi bi-star-fill"></i>4.8 <small>(203)</small></span>
+</div>
+<p class="product-card__desc">Speckled stoneware mug with a little motivation.</p>
+</div>
+</article>
+</div>
+<div class="col-6 col-lg-3 reveal delay-2">
+<article class="product-card" data-desc="A5 dotted notebook with 160 pages of thick paper.">
+<div class="product-card__media">
+<a href="/product"><img alt="Everyday Notebook" decoding="async" height="900" loading="lazy" src="/assets/img/shop/product-11.webp" width="900"/></a>
+<div class="product-card__actions">
+<button aria-label="Add Everyday Notebook to wishlist" aria-pressed="false" class="product-action" data-wishlist="" type="button"><i class="bi bi-heart"></i></button>
+<button aria-label="Quick view Everyday Notebook" class="product-action" data-quick-view="" type="button"><i class="bi bi-eye"></i></button>
+</div>
+<button class="product-card__add" data-add-to-cart="Everyday Notebook" type="button"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+</div>
+<div class="product-card__body">
+<div class="product-card__top">
+<span class="product-card__cat">Stationery</span>
+<span aria-label="Available colours" class="product-card__swatches" role="img"><i class="sw-charcoal"></i><i class="sw-tan"></i><i class="sw-olive"></i></span>
+</div>
+<h3 class="product-card__name"><a href="/product">Everyday Notebook</a></h3>
+<div class="product-card__meta">
+<span class="price"><ins>$24.00</ins></span>
+<span aria-label="Rated 4.9 out of 5 from 318 reviews" class="rating" role="img"><i class="bi bi-star-fill"></i>4.9 <small>(318)</small></span>
+</div>
+<p class="product-card__desc">A5 dotted notebook with 160 pages of thick paper.</p>
+</div>
+</article>
+</div>
+<div class="col-6 col-lg-3 reveal delay-3">
+<article class="product-card" data-desc="Slim full-grain leather wallet for six cards.">
+<div class="product-card__media">
+<a href="/product"><img alt="Leather Card Wallet" decoding="async" height="900" loading="lazy" src="/assets/img/shop/product-12.webp" width="900"/></a>
+<div class="product-card__actions">
+<button aria-label="Add Leather Card Wallet to wishlist" aria-pressed="false" class="product-action" data-wishlist="" type="button"><i class="bi bi-heart"></i></button>
+<button aria-label="Quick view Leather Card Wallet" class="product-action" data-quick-view="" type="button"><i class="bi bi-eye"></i></button>
+</div>
+<button class="product-card__add" data-add-to-cart="Leather Card Wallet" type="button"><i class="bi bi-bag-plus"></i> Add to Cart</button>
+</div>
+<div class="product-card__body">
+<div class="product-card__top">
+<span class="product-card__cat">Accessories</span>
+<span aria-label="Available colours" class="product-card__swatches" role="img"><i class="sw-tan"></i><i class="sw-charcoal"></i><i class="sw-walnut"></i></span>
+</div>
+<h3 class="product-card__name"><a href="/product">Leather Card Wallet</a></h3>
+<div class="product-card__meta">
+<span class="price"><ins>$59.00</ins></span>
+<span aria-label="Rated 4.7 out of 5 from 134 reviews" class="rating" role="img"><i class="bi bi-star-fill"></i>4.7 <small>(134)</small></span>
+</div>
+<p class="product-card__desc">Slim full-grain leather wallet for six cards.</p>
+</div>
+</article>
+</div>
+</div>
+</div>
+</section>
+<section class="shop-features">
+<div class="container">
+<div class="row g-4">
+<div class="col-6 col-lg-3"><div class="shop-feature"><i class="bi bi-truck"></i><div><strong>Free shipping</strong><span>On orders over $99</span></div></div></div>
+<div class="col-6 col-lg-3"><div class="shop-feature"><i class="bi bi-arrow-repeat"></i><div><strong>30-day returns</strong><span>No questions asked</span></div></div></div>
+<div class="col-6 col-lg-3"><div class="shop-feature"><i class="bi bi-shield-lock"></i><div><strong>Secure payment</strong><span>Cards, PayPal &amp; more</span></div></div></div>
+<div class="col-6 col-lg-3"><div class="shop-feature"><i class="bi bi-headset"></i><div><strong>Friendly support</strong><span>Mon - Fri, 9 am - 5 pm</span></div></div></div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer style 2: light, newsletter card on top -->
+<footer class="site-footer footer-light">
+<div class="container">
+<div class="footer-newsletter-card">
+<div class="row align-items-center g-4">
+<div class="col-lg-6">
+<h2>Get business tips in your inbox</h2>
+<p class="mb-0">One short email a month. No spam, unsubscribe any time.</p>
+</div>
+<div class="col-lg-6 d-flex justify-content-lg-end">
+<form class="newsletter-inline" data-demo-form="">
+<label class="visually-hidden" for="nl-f2">Email address</label>
+<input id="nl-f2" placeholder="Enter your email" required="" type="email"/>
+<button class="btn btn-primary" type="submit">Subscribe</button>
+<div class="form-alert"><i class="bi bi-check2-circle"></i>Thanks for subscribing!</div>
+</form>
+</div>
+</div>
+</div>
+<div class="row g-5">
+<div class="col-lg-4">
+<a class="brand mb-4" href="/"><span aria-hidden="true" class="brand-mark">S</span>Simply</a>
+<p class="mb-4 mw-340">Strategy, design and technology for growing businesses across Australia and beyond.</p>
+<div class="social">
+<a aria-label="Facebook" href="#"><i class="bi bi-facebook"></i></a>
+<a aria-label="Instagram" href="#"><i class="bi bi-instagram"></i></a>
+<a aria-label="LinkedIn" href="#"><i class="bi bi-linkedin"></i></a>
+<a aria-label="X" href="#"><i class="bi bi-twitter-x"></i></a>
+<a aria-label="Dribbble" href="#"><i class="bi bi-dribbble"></i></a>
+</div>
+</div>
+<div class="col-6 col-md-4 col-lg-2">
+<h2 class="footer-title">Company</h2>
+<ul class="footer-links"><li><a href="/about">About Us</a></li><li><a href="/team">Our Team</a></li><li><a href="/pricing">Pricing</a></li><li><a href="/faq">FAQ</a></li><li><a href="/contact">Contact</a></li></ul>
+</div>
+<div class="col-6 col-md-4 col-lg-2">
+<h2 class="footer-title">Services</h2>
+<ul class="footer-links"><li><a href="/service-details">Consulting</a></li><li><a href="/service-details">Strategy</a></li><li><a href="/service-details">Web Design</a></li><li><a href="/service-details">Marketing</a></li><li><a href="/service-details">Analytics</a></li></ul>
+</div>
+<div class="col-md-4 col-lg-4">
+<h2 class="footer-title">Office</h2>
+<ul class="footer-links footer-contact">
+<li><i class="bi bi-geo-alt"></i>120 Collins Street, Melbourne VIC 3000</li>
+<li><i class="bi bi-clock"></i>Mon - Fri: 9:00 am - 5:30 pm</li>
+<li><i class="bi bi-telephone"></i><a href="tel:+61390000000">+61 3 9000 0000</a></li>
+<li><i class="bi bi-envelope"></i><a href="mailto:hello@simply.example">hello@simply.example</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="footer-bottom">
+<div class="container">
+<span>© <span data-year="">2026</span> Simply. All rights reserved.</span>
+<span class="footer-bottom-links"><a href="/privacy-policy">Privacy Policy</a><a href="/terms">Terms of Use</a><a href="privacy-policy.html#p-3">Cookies</a></span>
+</div>
+</div>
+</footer>
+<div aria-label="Search" class="search-overlay" inert="" role="dialog">
+<button aria-label="Close search" class="icon-btn search-close" type="button"><i class="bi bi-x-lg"></i></button>
+<form action="blog-grid.html" class="position-relative" role="search">
+<label class="visually-hidden" for="site-search">Search</label>
+<input autocomplete="off" id="site-search" name="s" placeholder="Type to search..." type="search"/>
+<button aria-label="Submit search" class="search-submit" type="submit"><i class="bi bi-arrow-right"></i></button>
+<div class="search-tags">Popular: <a href="/services">Branding</a><a href="/portfolio-grid-3">Web Design</a><a href="/blog-grid">UI / UX</a><a href="/pricing">Pricing</a></div>
+</form>
+</div>
+<button aria-label="Back to top" class="to-top" type="button"><i class="bi bi-arrow-up"></i></button>
+
+
+
