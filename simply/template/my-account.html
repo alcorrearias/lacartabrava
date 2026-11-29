@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en-AU" data-bs-theme="light" data-color="indigo">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>My Account | Simply</title>
+	<meta name="description" content="Manage your Simply Store account: orders, addresses, account details and wishlist.">
+	<meta name="robots" content="noindex, follow">
+	<!-- Social sharing. Change og:image to a full URL (https://your-domain/...) and add og:url + canonical when the site is live. -->
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Simply">
+	<meta property="og:title" content="My Account | Simply">
+	<meta property="og:description" content="Manage your Simply Store account: orders, addresses, account details and wishlist.">
+	<meta property="og:image" content="assets/img/og-image.jpg">
+	<meta property="og:locale" content="en_AU">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="theme-color" content="#5b4bff">
+	<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+	<script>
+		/* Preload the main fonts. Skipped when a page is opened straight from disk (file://), where browsers block font preloads. */
+		if (location.protocol !== 'file:') ['assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2', 'assets/fonts/inter-latin-wght-normal.woff2', 'assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff2?e34853135f9e39acf64315236852cd5a'].forEach(function (f) { var l = document.createElement('link'); l.rel = 'preload'; l.as = 'font'; l.type = 'font/woff2'; l.crossOrigin = 'anonymous'; l.href = f; document.head.appendChild(l); });
+	</script>
+	
+	<link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+	<link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+	
+	<link rel="stylesheet" href="assets/css/style.css">
+	
+
+	<script>
+		/* Style options (colour, dark mode, boxed layout, heading font, animation style) saved by the visitor, applied before paint. */
+		(function () { var d = document.documentElement; try { ['theme:data-bs-theme', 'color:data-color', 'layout:data-layout', 'font:data-font', 'animation:data-animation'].forEach(function (p) { var k = p.split(':'), v = localStorage.getItem('simply-' + k[0]); if (v) d.setAttribute(k[1], v); }); } catch (e) {} d.classList.add('js'); setTimeout(function () { if (!window.simplyReady) d.classList.add('no-anim'); }, 4000); })();
+	</script>
+</head>
+<body class="">
+
+<!-- Shop header: offer bar, search, account / wishlist / cart, category row -->
+<header class="site-header site-header--shop">
+	<div class="shop-topbar">
+		<div class="container">
+			<span><i class="bi bi-truck"></i> Free shipping on orders over $99 &middot; 30-day free returns</span>
+			<span class="shop-topbar__links"><a href="track-order.html">Track Order</a><a href="faq.html">Help</a><a href="index.html">Back to Simply</a></span>
+		</div>
+	</div>
+	<div class="shop-mainbar">
+		<div class="container">
+			<button class="menu-toggle d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#shopMenu" aria-controls="shopMenu" aria-label="Open menu"><span></span><span></span><span></span></button>
+			<a class="brand" href="shop-home.html" aria-label="Simply Store home"><span class="brand-mark" aria-hidden="true">S</span>Simply<small class="brand-tag">Store</small></a>
+			<form class="shop-search d-none d-lg-flex" action="shop.html" role="search">
+				<label class="visually-hidden" for="shopSearchCat">Category</label>
+				<select class="shop-search__cat" id="shopSearchCat"><option>All categories</option><option>Watches</option><option>Audio</option><option>Bags</option><option>Cameras</option><option>Home</option><option>Accessories</option></select>
+				<label class="visually-hidden" for="shopSearch">Search products</label>
+				<input id="shopSearch" type="search" placeholder="Search for products...">
+				<button type="submit" aria-label="Search"><i class="bi bi-search"></i></button>
+			</form>
+			<div class="shop-icons">
+				<button type="button" class="shop-icon d-lg-none" data-search-open aria-label="Search"><i class="bi bi-search"></i></button>
+				<button type="button" class="shop-icon theme-toggle d-none d-sm-inline-flex" aria-label="Toggle dark mode"><i class="bi bi-moon-stars"></i><i class="bi bi-sun"></i></button>
+				<a class="shop-icon d-none d-sm-inline-flex" href="my-account.html" aria-label="My account"><i class="bi bi-person"></i></a>
+				<a class="shop-icon" href="wishlist.html" aria-label="Wishlist, 3 items"><i class="bi bi-heart"></i><span class="shop-icon__count" data-wishlist-count>3</span></a>
+				<button type="button" class="shop-icon shop-icon--cart" data-bs-toggle="offcanvas" data-bs-target="#miniCart" aria-controls="miniCart" aria-label="Cart, 2 items"><i class="bi bi-bag"></i><span class="shop-icon__count" data-cart-count>2</span><span class="shop-icon__total d-none d-xl-inline">$298.00</span></button>
+			</div>
+		</div>
+	</div>
+	<nav class="shop-catbar d-none d-lg-block" aria-label="Shop categories">
+		<div class="container">
+			<ul class="shop-cats">
+				<li><a class="shop-cat" data-nav="shop-home" href="shop-home.html"><i class="bi bi-house"></i>Store Home</a></li>
+				<li><a class="shop-cat active" data-nav="shop" aria-current="page" href="shop.html">Shop All</a></li>
+				<li><a class="shop-cat" href="shop.html">Watches</a></li>
+				<li><a class="shop-cat" href="shop.html">Audio</a></li>
+				<li><a class="shop-cat" href="shop.html">Bags</a></li>
+				<li><a class="shop-cat" href="shop.html">Cameras</a></li>
+				<li><a class="shop-cat" href="shop-full.html">Home &amp; Living</a></li>
+				<li><a class="shop-cat" href="shop-list.html">Accessories</a></li>
+				<li><a class="shop-cat shop-cat--sale" href="shop-full.html"><i class="bi bi-lightning-charge"></i>Sale</a></li>
+			</ul>
+			<span class="shop-catbar__help"><i class="bi bi-headset"></i> Need help? <a href="tel:+61390000000">+61&nbsp;3&nbsp;9000&nbsp;0000</a></span>
+		</div>
+	</nav>
+</header>
+
+<!-- Mobile shop menu -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="shopMenu" aria-labelledby="shopMenuLabel">
+	<div class="offcanvas-header">
+		<a class="brand" id="shopMenuLabel" href="shop-home.html"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+		<button type="button" class="icon-btn" data-bs-dismiss="offcanvas" aria-label="Close menu"><i class="bi bi-x-lg"></i></button>
+	</div>
+	<div class="offcanvas-body">
+		<form class="widget-search mb-4" action="shop.html" role="search">
+			<label class="visually-hidden" for="mShopSearch">Search products</label>
+			<input id="mShopSearch" type="search" placeholder="Search products...">
+			<button type="submit" aria-label="Search"><i class="bi bi-search"></i></button>
+		</form>
+		<ul class="mobile-cats">
+			<li><a href="shop-home.html">Store Home</a></li>
+			<li><a href="shop.html">Shop All</a></li>
+			<li><a href="shop.html">Watches</a></li>
+			<li><a href="shop.html">Audio</a></li>
+			<li><a href="shop.html">Bags</a></li>
+			<li><a href="shop.html">Cameras</a></li>
+			<li><a href="shop-full.html">Home &amp; Living</a></li>
+			<li><a href="shop-list.html">Accessories</a></li>
+			<li><a href="shop-full.html" class="text-primary">Sale</a></li>
+		</ul>
+		<div class="mobile-cats mobile-cats--small">
+			<a href="my-account.html"><i class="bi bi-person"></i>My Account</a>
+			<a href="wishlist.html"><i class="bi bi-heart"></i>Wishlist</a>
+			<a href="cart.html"><i class="bi bi-bag"></i>Cart</a>
+			<a href="track-order.html"><i class="bi bi-truck"></i>Track Order</a>
+			<a href="index.html"><i class="bi bi-arrow-left"></i>Back to Simply</a>
+		</div>
+	</div>
+</div>
+
+<!-- Mini cart drawer -->
+<div class="offcanvas offcanvas-end mini-cart" tabindex="-1" id="miniCart" aria-labelledby="miniCartLabel">
+	<div class="offcanvas-header">
+		<h2 class="h4 mb-0" id="miniCartLabel">Your Cart <span class="text-muted fs-6">(2)</span></h2>
+		<button type="button" class="icon-btn" data-bs-dismiss="offcanvas" aria-label="Close cart"><i class="bi bi-x-lg"></i></button>
+	</div>
+	<div class="offcanvas-body">
+		<div class="free-ship">
+			<p class="mb-2">You're <strong>$0.00</strong> away from free shipping. <i class="bi bi-stars text-primary"></i></p>
+			<div class="progress" role="progressbar" aria-label="Free shipping progress" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar w-100"></div></div>
+		</div>
+		<div class="mini-cart__empty" hidden><i class="bi bi-bag"></i><p class="h-font fw-semibold mb-1">Your cart is empty</p><p class="text-muted small">Add something you love.</p><a class="btn btn-primary btn-sm" href="shop.html">Start Shopping</a></div>
+		<ul class="mini-cart__list">
+			<li class="mini-item">
+				<img src="assets/img/shop/product-3.webp" width="80" height="80" alt="" loading="lazy">
+				<div>
+					<a class="mini-item__name" href="product.html">Studio Monitor Headphones</a>
+					<small class="text-muted">Black</small>
+					<div class="mini-item__row"><span>1 &times; <strong>$149.00</strong></span><button type="button" class="link-remove" aria-label="Remove Studio Monitor Headphones"><i class="bi bi-trash3"></i></button></div>
+				</div>
+			</li>
+			<li class="mini-item">
+				<img src="assets/img/shop/product-5.webp" width="80" height="80" alt="" loading="lazy">
+				<div>
+					<a class="mini-item__name" href="product-variable.html">Trail Canvas Backpack</a>
+					<small class="text-muted">Mustard / 24 L</small>
+					<div class="mini-item__row"><span>1 &times; <strong>$149.00</strong></span><button type="button" class="link-remove" aria-label="Remove Trail Canvas Backpack"><i class="bi bi-trash3"></i></button></div>
+				</div>
+			</li>
+		</ul>
+	</div>
+	<div class="mini-cart__foot">
+		<div class="d-flex justify-content-between mb-3"><span class="h-font fw-semibold">Subtotal</span><strong class="h-font fs-5">$298.00</strong></div>
+		<div class="d-grid gap-2">
+			<a class="btn btn-outline" href="cart.html">View Cart</a>
+			<a class="btn btn-primary" href="checkout.html">Checkout <i class="bi bi-arrow-right"></i></a>
+		</div>
+	</div>
+</div>
+
+<!-- Add-to-cart toast -->
+<div class="toast-container position-fixed bottom-0 start-0 p-3">
+	<div class="toast shop-toast" id="cartToast" role="status" aria-live="polite" aria-atomic="true">
+		<div class="toast-body"><i class="bi bi-check2-circle"></i><span data-toast-text>Added to your cart</span><a href="cart.html">View cart</a></div>
+	</div>
+</div>
+
+<!-- Quick view (filled from the product card by main.js) -->
+<div class="modal fade quick-view" id="quickView" tabindex="-1" aria-labelledby="quickViewTitle">
+	<div class="modal-dialog modal-dialog-centered modal-lg">
+		<div class="modal-content">
+			<button type="button" class="btn-close quick-view__close" data-bs-dismiss="modal" aria-label="Close"></button>
+			<div class="row g-0">
+				<div class="col-md-6"><div class="quick-view__media"><img src="assets/img/shop/product-1.webp" width="900" height="900" alt="" data-qv-img></div></div>
+				<div class="col-md-6">
+					<div class="quick-view__body">
+						<span class="product-card__cat" data-qv-cat>Watches</span>
+						<h2 class="h3 mt-1 mb-2" id="quickViewTitle" data-qv-name>Product</h2>
+						<div class="product-rating mb-3"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span data-qv-rating></span><span class="stock-in"><i class="bi bi-check2-circle"></i> In stock</span></div>
+						<p class="product-price mb-3" data-qv-price>$0.00</p>
+						<p class="text-muted" data-qv-desc></p>
+						<form class="product-buy mt-4" data-cart-form>
+							<div class="qty" data-qty>
+								<button type="button" data-qty-minus aria-label="Decrease quantity"><i class="bi bi-dash"></i></button>
+								<label class="visually-hidden" for="qvQty">Quantity</label>
+								<input id="qvQty" type="number" value="1" min="1" max="10">
+								<button type="button" data-qty-plus aria-label="Increase quantity"><i class="bi bi-plus"></i></button>
+							</div>
+							<button class="btn btn-primary btn-lg flex-grow-1" type="submit" data-add-to-cart="Product" data-qv-add><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</form>
+						<a class="link-arrow mt-4" href="product.html" data-qv-link>View full details <i class="bi bi-arrow-up-right"></i></a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<main id="main">
+<section class="shop-hero">
+	<div class="container">
+		<nav aria-label="Breadcrumb">
+			<ol class="breadcrumb">
+				<li class="breadcrumb-item"><a href="shop-home.html">Store</a></li>
+				
+				<li class="breadcrumb-item active" aria-current="page">My Account</li>
+			</ol>
+		</nav>
+		<h1>My Account</h1>
+		
+	</div>
+</section>
+
+<section class="section-sm">
+	<div class="container">
+		<div class="row g-5">
+			<div class="col-lg-3">
+				<div class="account-nav">
+					<div class="account-user"><img src="assets/img/team/team-2.webp" width="56" height="56" alt=""><div><strong>Sophie Bennett</strong><small>Member since 2024</small></div></div>
+					<div class="nav flex-column" role="tablist" aria-orientation="vertical">
+						<button class="nav-link active" data-bs-toggle="tab" data-bs-target="#acc-dash" type="button" role="tab" aria-controls="acc-dash" aria-selected="true"><i class="bi bi-grid"></i>Dashboard</button>
+						<button class="nav-link" data-bs-toggle="tab" data-bs-target="#acc-orders" type="button" role="tab" aria-controls="acc-orders" aria-selected="false"><i class="bi bi-bag"></i>Orders</button>
+						<button class="nav-link" data-bs-toggle="tab" data-bs-target="#acc-downloads" type="button" role="tab" aria-controls="acc-downloads" aria-selected="false"><i class="bi bi-download"></i>Downloads</button>
+						<button class="nav-link" data-bs-toggle="tab" data-bs-target="#acc-address" type="button" role="tab" aria-controls="acc-address" aria-selected="false"><i class="bi bi-geo-alt"></i>Addresses</button>
+						<button class="nav-link" data-bs-toggle="tab" data-bs-target="#acc-details" type="button" role="tab" aria-controls="acc-details" aria-selected="false"><i class="bi bi-person"></i>Account Details</button>
+						<a class="nav-link" href="wishlist.html"><i class="bi bi-heart"></i>Wishlist</a>
+						<a class="nav-link" href="account-login.html"><i class="bi bi-box-arrow-right"></i>Log Out</a>
+					</div>
+				</div>
+			</div>
+			<div class="col-lg-9">
+				<div class="tab-content">
+					<div class="tab-pane fade show active" id="acc-dash" role="tabpanel" tabindex="0">
+						<div class="card-s h-auto mb-4">
+							<h2 class="h3">Hello, Sophie <span aria-hidden="true">&#128075;</span></h2>
+							<p class="mb-0">From your account dashboard you can view your recent orders, manage your shipping and billing addresses, and edit your password and account details.</p>
+						</div>
+						<div class="row g-4">
+							<div class="col-sm-4"><div class="result-card"><strong>12</strong>Total orders</div></div>
+							<div class="col-sm-4"><div class="result-card"><strong>3</strong>Wishlist items</div></div>
+							<div class="col-sm-4"><div class="result-card"><strong>$84</strong>Store credit</div></div>
+						</div>
+					</div>
+					<div class="tab-pane fade" id="acc-orders" role="tabpanel" tabindex="0">
+						<div class="card-s p-0 overflow-hidden">
+							<div class="table-responsive">
+								<table class="table compare-table align-middle mb-0">
+									<thead><tr><th scope="col">Order</th><th scope="col">Date</th><th scope="col">Status</th><th scope="col">Total</th><th scope="col"><span class="visually-hidden">Actions</span></th></tr></thead>
+									<tbody>
+										<tr><td><strong>#10482</strong></td><td>Nov 4, 2026</td><td><span class="status status--processing">Processing</span></td><td>$322.00 for 4 items</td><td class="text-end"><a class="btn btn-outline btn-sm" href="order-received.html">View</a></td></tr>
+										<tr><td><strong>#10391</strong></td><td>Oct 12, 2026</td><td><span class="status status--done">Completed</span></td><td>$189.00 for 1 item</td><td class="text-end"><a class="btn btn-outline btn-sm" href="order-received.html">View</a></td></tr>
+										<tr><td><strong>#10227</strong></td><td>Aug 30, 2026</td><td><span class="status status--done">Completed</span></td><td>$58.00 for 3 items</td><td class="text-end"><a class="btn btn-outline btn-sm" href="order-received.html">View</a></td></tr>
+										<tr><td><strong>#10102</strong></td><td>Jul 2, 2026</td><td><span class="status status--cancel">Cancelled</span></td><td>$79.00 for 1 item</td><td class="text-end"><a class="btn btn-outline btn-sm" href="order-received.html">View</a></td></tr>
+									</tbody>
+								</table>
+							</div>
+						</div>
+					</div>
+					<div class="tab-pane fade" id="acc-downloads" role="tabpanel" tabindex="0">
+						<div class="card-s">
+							<div class="d-flex flex-wrap align-items-center justify-content-between gap-3"><div class="d-flex align-items-center gap-3"><span class="icon-box icon-box--sm"><i class="bi bi-file-earmark-zip"></i></span><div><strong class="h-font d-block">Studio Wallpaper Pack</strong><small class="text-muted">ZIP, 24 MB &middot; Never expires</small></div></div><a class="btn btn-primary btn-sm" href="#"><i class="bi bi-download"></i> Download</a></div>
+						</div>
+					</div>
+					<div class="tab-pane fade" id="acc-address" role="tabpanel" tabindex="0">
+						<p>These addresses are used on the checkout page by default.</p>
+						<div class="row g-4">
+							<div class="col-md-6"><div class="card-s"><div class="d-flex justify-content-between mb-3"><h3 class="h5 mb-0">Billing address</h3><a href="my-account.html">Edit</a></div><address class="mb-0">Sophie Bennett<br>22 Brunswick Street<br>Fitzroy VIC 3065<br>Australia<br>sophie@example.com</address></div></div>
+							<div class="col-md-6"><div class="card-s"><div class="d-flex justify-content-between mb-3"><h3 class="h5 mb-0">Shipping address</h3><a href="my-account.html">Edit</a></div><address class="mb-0">Sophie Bennett<br>22 Brunswick Street<br>Fitzroy VIC 3065<br>Australia</address></div></div>
+						</div>
+					</div>
+					<div class="tab-pane fade" id="acc-details" role="tabpanel" tabindex="0">
+						<form class="card-s" data-demo-form>
+							<div class="row g-3">
+								<div class="col-sm-6"><label class="form-label" for="ad-first">First name</label><input class="form-control" id="ad-first" type="text" value="Sophie" required></div>
+								<div class="col-sm-6"><label class="form-label" for="ad-last">Last name</label><input class="form-control" id="ad-last" type="text" value="Bennett" required></div>
+								<div class="col-12"><label class="form-label" for="ad-email">Email</label><input class="form-control" id="ad-email" type="email" value="sophie@example.com" required></div>
+								<div class="col-12"><h3 class="h5 mt-3">Change password</h3></div>
+								<div class="col-12"><label class="form-label" for="ad-cur">Current password</label><input class="form-control" id="ad-cur" type="password" autocomplete="current-password"></div>
+								<div class="col-sm-6"><label class="form-label" for="ad-new">New password</label><input class="form-control" id="ad-new" type="password" autocomplete="new-password"></div>
+								<div class="col-sm-6"><label class="form-label" for="ad-conf">Confirm new password</label><input class="form-control" id="ad-conf" type="password" autocomplete="new-password"></div>
+								<div class="col-12"><button class="btn btn-primary" type="submit">Save Changes</button></div>
+							</div>
+							<div class="form-alert"><i class="bi bi-check2-circle"></i>Account details saved.</div>
+						</form>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+</main>
+
+<!-- Footer style 2: light, newsletter card on top -->
+<footer class="site-footer footer-light">
+	<div class="container">
+		<div class="footer-newsletter-card">
+			<div class="row align-items-center g-4">
+				<div class="col-lg-6">
+					<h2>Get business tips in your inbox</h2>
+					<p class="mb-0">One short email a month. No spam, unsubscribe any time.</p>
+				</div>
+				<div class="col-lg-6 d-flex justify-content-lg-end">
+					<form class="newsletter-inline" data-demo-form>
+						<label class="visually-hidden" for="nl-f2">Email address</label>
+						<input id="nl-f2" type="email" placeholder="Enter your email" required>
+						<button class="btn btn-primary" type="submit">Subscribe</button>
+						<div class="form-alert"><i class="bi bi-check2-circle"></i>Thanks for subscribing!</div>
+					</form>
+				</div>
+			</div>
+		</div>
+		<div class="row g-5">
+			<div class="col-lg-4">
+				<a class="brand mb-4" href="index.html"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+				<p class="mb-4 mw-340">Strategy, design and technology for growing businesses across Australia and beyond.</p>
+<div class="social">
+	<a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+	<a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+	<a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+	<a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+	<a href="#" aria-label="Dribbble"><i class="bi bi-dribbble"></i></a>
+</div>
+
+			</div>
+			<div class="col-6 col-md-4 col-lg-2">
+				<h2 class="footer-title">Company</h2>
+				<ul class="footer-links"><li><a href="about.html">About Us</a></li><li><a href="team.html">Our Team</a></li><li><a href="pricing.html">Pricing</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li></ul>
+			</div>
+			<div class="col-6 col-md-4 col-lg-2">
+				<h2 class="footer-title">Services</h2>
+				<ul class="footer-links"><li><a href="service-details.html">Consulting</a></li><li><a href="service-details.html">Strategy</a></li><li><a href="service-details.html">Web Design</a></li><li><a href="service-details.html">Marketing</a></li><li><a href="service-details.html">Analytics</a></li></ul>
+			</div>
+			<div class="col-md-4 col-lg-4">
+				<h2 class="footer-title">Office</h2>
+				<ul class="footer-links footer-contact">
+					<li><i class="bi bi-geo-alt"></i>120 Collins Street, Melbourne VIC 3000</li>
+					<li><i class="bi bi-clock"></i>Mon - Fri: 9:00 am - 5:30 pm</li>
+					<li><i class="bi bi-telephone"></i><a href="tel:+61390000000">+61&nbsp;3&nbsp;9000&nbsp;0000</a></li>
+					<li><i class="bi bi-envelope"></i><a href="mailto:hello@simply.example">hello@simply.example</a></li>
+				</ul>
+			</div>
+		</div>
+	</div>
+	<div class="footer-bottom">
+		<div class="container">
+			<span>&copy; <span data-year>2026</span> Simply. All rights reserved.</span>
+			<span class="footer-bottom-links"><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="privacy-policy.html#p-3">Cookies</a></span>
+		</div>
+	</div>
+
+</footer>
+
+<div class="search-overlay" role="dialog" aria-label="Search" inert>
+	<button type="button" class="icon-btn search-close" aria-label="Close search"><i class="bi bi-x-lg"></i></button>
+	<form class="position-relative" action="blog-grid.html" role="search">
+		<label class="visually-hidden" for="site-search">Search</label>
+		<input id="site-search" type="search" name="s" placeholder="Type to search..." autocomplete="off">
+		<button class="search-submit" type="submit" aria-label="Submit search"><i class="bi bi-arrow-right"></i></button>
+		<div class="search-tags">Popular: <a href="services.html">Branding</a><a href="portfolio-grid-3.html">Web Design</a><a href="blog-grid.html">UI / UX</a><a href="pricing.html">Pricing</a></div>
+	</form>
+</div>
+
+<button type="button" class="to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+<script src="assets/vendor/jquery.min.js" defer></script>
+<script src="assets/vendor/bootstrap.bundle.min.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+
+</body>
+</html>

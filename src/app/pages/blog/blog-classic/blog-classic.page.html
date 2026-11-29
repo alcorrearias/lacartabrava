@@ -1,0 +1,112 @@
+<main id="main">
+<section class="page-hero ">
+	<span class="blob blob--1" aria-hidden="true"></span>
+	<span class="blob blob--2" aria-hidden="true"></span>
+	<span class="deco-ring" aria-hidden="true"></span>
+	<div class="container">
+		<span class="eyebrow reveal">Journal</span>
+		<h1 class="reveal delay-1">Blog Classic</h1>
+		<p class="reveal delay-2">Large, magazine-style posts with a sidebar.</p>
+		<nav aria-label="Breadcrumb" class="reveal delay-3">
+			<ol class="breadcrumb">
+				<li class="breadcrumb-item"><a routerLink="/">Home</a></li>
+				<li class="breadcrumb-item"><a routerLink="/blog-grid">Blog</a></li>
+				<li class="breadcrumb-item active" aria-current="page">Classic</li>
+			</ol>
+		</nav>
+	</div>
+</section>
+
+<section class="section">
+	<div class="container">
+		<div class="row g-5">
+			<div class="col-lg-8">
+				<article class="post-classic reveal">
+					<a class="post-classic__img" routerLink="/blog-details"><img src="/assets/img/blog/blog-1.webp" width="1200" height="800" alt="" loading="lazy"><span class="post-card__cat">Design</span></a>
+					<div class="post-meta"><span><img src="/assets/img/team/team-2.webp" width="28" height="28" alt="">Sophie Bennett</span><span><i class="bi bi-calendar3"></i>Oct 28, 2026</span><span><i class="bi bi-chat"></i>12 comments</span></div>
+					<h2><a routerLink="/blog-details">10 design trends that will shape brands in 2027</a></h2>
+					<p>Bold type, honest photos and calmer colours. Every year we look back at the work we loved and forward to what's coming. Here is what we expect to see across brand and web design next year, and how to use these ideas without following the crowd.</p>
+					<a class="btn btn-primary" routerLink="/blog-details">Read More <i class="bi bi-arrow-right"></i></a>
+				</article>
+				<article class="post-classic reveal">
+					<div class="post-quote">
+						<i class="bi bi-quote" aria-hidden="true"></i>
+						<blockquote>Good design is honest. It doesn't try to make a product look better than it really is.</blockquote>
+						<span class="h-font fw-semibold">Quote post format</span>
+					</div>
+				</article>
+				<article class="post-classic reveal">
+					<a class="post-classic__img" routerLink="/blog-details"><img src="/assets/img/blog/blog-3.webp" width="1200" height="800" alt="" loading="lazy"><span class="post-card__cat">Strategy</span></a>
+					<div class="post-meta"><span><img src="/assets/img/team/team-5.webp" width="28" height="28" alt="">Grace Mitchell</span><span><i class="bi bi-calendar3"></i>Oct 14, 2026</span><span><i class="bi bi-chat"></i>5 comments</span></div>
+					<h2><a routerLink="/blog-details">Planning a website project: a simple checklist</a></h2>
+					<p>Goals, content, budget and timeline. A great website starts long before the first design. Answer these questions before you brief a designer and you'll save weeks of back and forth, and probably a fair bit of money too.</p>
+					<a class="btn btn-primary" routerLink="/blog-details">Read More <i class="bi bi-arrow-right"></i></a>
+				</article>
+				<article class="post-classic reveal">
+					<a class="post-classic__img" routerLink="/blog-details"><img src="/assets/img/blog/blog-6.webp" width="1200" height="800" alt="" loading="lazy"><span class="post-card__cat">Culture</span></a>
+					<div class="post-meta"><span><img src="/assets/img/team/team-1.webp" width="28" height="28" alt="">Jack Wilson</span><span><i class="bi bi-calendar3"></i>Sep 23, 2026</span><span><i class="bi bi-chat"></i>7 comments</span></div>
+					<h2><a routerLink="/blog-details">Why every project starts with a coffee</a></h2>
+					<p>The best briefs are conversations, not documents. Here's why we always try to meet clients in person, or at least on a relaxed video call, before writing a single line of code or drawing a single box.</p>
+					<a class="btn btn-primary" routerLink="/blog-details">Read More <i class="bi bi-arrow-right"></i></a>
+				</article>
+
+<nav aria-label="Pagination">
+	<ul class="pagination justify-content-center">
+		<li class="page-item disabled"><span class="page-link"><i class="bi bi-arrow-left" aria-hidden="true"></i><span class="visually-hidden">Previous page</span></span></li>
+		<li class="page-item active" aria-current="page"><span class="page-link">1</span></li>
+		<li class="page-item"><a class="page-link" href="#">2</a></li>
+		<li class="page-item"><a class="page-link" href="#">3</a></li>
+		<li class="page-item"><a class="page-link" href="#" aria-label="Next page"><i class="bi bi-arrow-right"></i></a></li>
+	</ul>
+</nav>
+
+			</div>
+			<div class="col-lg-4">
+					<aside class="sidebar" aria-label="Blog sidebar">
+						<div class="widget reveal">
+							<form class="widget-search" action="/blog-grid" role="search">
+								<label class="visually-hidden" for="sb-search">Search the blog</label>
+								<input id="sb-search" type="search" placeholder="Search articles...">
+								<button type="submit" aria-label="Search"><i class="bi bi-search"></i></button>
+							</form>
+						</div>
+						<div class="widget reveal">
+							<h3 class="widget-title">Categories</h3>
+							<ul class="widget-cats">
+								<li><a routerLink="/blog-grid">Design <span>12</span></a></li>
+								<li><a routerLink="/blog-grid">Development <span>8</span></a></li>
+								<li><a routerLink="/blog-grid">Branding <span>10</span></a></li>
+								<li><a routerLink="/blog-grid">Strategy <span>6</span></a></li>
+								<li><a routerLink="/blog-grid">Studio Life <span>4</span></a></li>
+							</ul>
+						</div>
+						<div class="widget reveal">
+							<h3 class="widget-title">Recent Posts</h3>
+							<div class="recent-post"><img src="/assets/img/blog/blog-1.webp" width="76" height="76" alt="" loading="lazy"><div><h4><a routerLink="/blog-details">10 design trends that will shape brands in 2027</a></h4><small>Oct 28, 2026</small></div></div>
+							<div class="recent-post"><img src="/assets/img/blog/blog-2.webp" width="76" height="76" alt="" loading="lazy"><div><h4><a routerLink="/blog-details">How we make websites load in under one second</a></h4><small>Oct 21, 2026</small></div></div>
+							<div class="recent-post"><img src="/assets/img/blog/blog-4.webp" width="76" height="76" alt="" loading="lazy"><div><h4><a routerLink="/blog-details">Building a brand voice customers remember</a></h4><small>Oct 7, 2026</small></div></div>
+						</div>
+						<div class="widget reveal">
+							<h3 class="widget-title">Tags</h3>
+							<div class="tag-cloud"><a routerLink="/blog-grid">Branding</a><a routerLink="/blog-grid">UI</a><a routerLink="/blog-grid">UX</a><a routerLink="/blog-grid">Web</a><a routerLink="/blog-grid">Typography</a><a routerLink="/blog-grid">Colour</a><a routerLink="/blog-grid">SEO</a><a routerLink="/blog-grid">Startups</a><a routerLink="/blog-grid">Mobile</a></div>
+						</div>
+						<div class="widget widget-cta reveal">
+							<span class="blob blob--1" aria-hidden="true"></span>
+							<span class="icon-box icon-box--accent mb-3"><i class="bi bi-envelope-paper-heart"></i></span>
+							<h3>Join our newsletter</h3>
+							<p>Fresh ideas on design and growth, once a month.</p>
+							<form class="newsletter" data-demo-form>
+								<label class="visually-hidden" for="sb-nl">Email address</label>
+								<input class="form-control--on-dark" id="sb-nl" type="email" placeholder="Your email" required>
+								<button type="submit" aria-label="Subscribe"><i class="bi bi-send"></i></button>
+								<div class="form-alert"><i class="bi bi-check2-circle"></i>Subscribed!</div>
+							</form>
+						</div>
+					</aside>
+
+			</div>
+		</div>
+	</div>
+</section>
+
+</main>

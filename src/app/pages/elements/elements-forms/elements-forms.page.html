@@ -1,0 +1,106 @@
+<main id="main">
+<section class="page-hero ">
+	<span class="blob blob--1" aria-hidden="true"></span>
+	<span class="blob blob--2" aria-hidden="true"></span>
+	<span class="deco-ring" aria-hidden="true"></span>
+	<div class="container">
+		<span class="eyebrow reveal">Elements</span>
+		<h1 class="reveal delay-1">Forms</h1>
+		<p class="reveal delay-2">Every form control styled to match, in light and dark mode.</p>
+		<nav aria-label="Breadcrumb" class="reveal delay-3">
+			<ol class="breadcrumb">
+				<li class="breadcrumb-item"><a routerLink="/">Home</a></li>
+				<li class="breadcrumb-item"><a routerLink="/elements">Elements</a></li>
+				<li class="breadcrumb-item active" aria-current="page">Forms</li>
+			</ol>
+		</nav>
+	</div>
+</section>
+
+<section class="section">
+	<div class="container">
+		<nav class="el-nav reveal" aria-label="Elements">
+			<a class="el-nav__link active" data-nav="elements" aria-current="page" routerLink="/elements"><i class="bi bi-grid"></i>All</a>
+			<a class="el-nav__link" data-nav="elements-typography" routerLink="/elements-typography">Typography</a>
+			<a class="el-nav__link" data-nav="elements-buttons" routerLink="/elements-buttons">Buttons</a>
+			<a class="el-nav__link active" data-nav="elements-forms" aria-current="page" routerLink="/elements-forms">Forms</a>
+			<a class="el-nav__link" data-nav="elements-icon-boxes" routerLink="/elements-icon-boxes">Icon Boxes</a>
+			<a class="el-nav__link" data-nav="elements-tabs" routerLink="/elements-tabs">Tabs &amp; Accordions</a>
+			<a class="el-nav__link" data-nav="elements-counters" routerLink="/elements-counters">Counters</a>
+			<a class="el-nav__link" data-nav="elements-pricing" routerLink="/elements-pricing">Pricing</a>
+			<a class="el-nav__link" data-nav="elements-testimonials" routerLink="/elements-testimonials">Testimonials</a>
+			<a class="el-nav__link" data-nav="elements-team" routerLink="/elements-team">Team</a>
+			<a class="el-nav__link" data-nav="elements-alerts" routerLink="/elements-alerts">Alerts &amp; Modals</a>
+			<a class="el-nav__link" data-nav="elements-cta" routerLink="/elements-cta">Call to Action</a>
+		</nav>
+
+		<div class="el-head reveal"><h2>Text fields and selects</h2></div>
+
+		<div class="el-box">
+			<div class="row g-3">
+				<div class="col-md-6"><label class="form-label" for="ef-text">Text input</label><input class="form-control" id="ef-text" type="text" placeholder="Your name"></div>
+				<div class="col-md-6"><label class="form-label" for="ef-email">Email</label><input class="form-control" id="ef-email" type="email" placeholder="you&#64;example.com"></div>
+				<div class="col-md-6"><label class="form-label" for="ef-select">Select</label><select class="form-select" id="ef-select"><option>Australia</option><option>New Zealand</option><option>United Kingdom</option><option>United States</option></select></div>
+				<div class="col-md-6"><label class="form-label" for="ef-select-sm">Small select</label><select class="form-select form-select-sm" id="ef-select-sm"><option>Sort by popularity</option><option>Sort by price</option></select></div>
+				<div class="col-md-4"><label class="form-label" for="ef-date">Date</label><input class="form-control" id="ef-date" type="date"></div>
+				<div class="col-md-4"><label class="form-label" for="ef-num">Number</label><input class="form-control" id="ef-num" type="number" value="3"></div>
+				<div class="col-md-4"><label class="form-label" for="ef-pass">Password</label><input class="form-control" id="ef-pass" type="password" value="password" autocomplete="new-password"></div>
+				<div class="col-md-6"><label class="form-label" for="ef-file">File upload</label><input class="form-control" id="ef-file" type="file"></div>
+				<div class="col-md-6"><label class="form-label" for="ef-dis">Disabled</label><input class="form-control" id="ef-dis" type="text" value="Can't edit this" disabled></div>
+				<div class="col-12"><label class="form-label" for="ef-area">Textarea</label><textarea class="form-control" id="ef-area" rows="3" placeholder="Tell us about your project"></textarea><div class="form-text">Helper text sits under a field.</div></div>
+			</div>
+		</div>
+		<div class="el-head reveal"><h2>Checks, radios and switches</h2></div>
+
+		<div class="el-box">
+			<div class="row g-4">
+				<div class="col-md-4">
+					<div class="form-check"><input class="form-check-input" type="checkbox" id="ec1" checked><label class="form-check-label" for="ec1">Checked checkbox</label></div>
+					<div class="form-check"><input class="form-check-input" type="checkbox" id="ec2"><label class="form-check-label" for="ec2">Unchecked checkbox</label></div>
+					<div class="form-check"><input class="form-check-input" type="checkbox" id="ec3" disabled><label class="form-check-label" for="ec3">Disabled</label></div>
+				</div>
+				<div class="col-md-4">
+					<div class="form-check"><input class="form-check-input" type="radio" name="er" id="er1" checked><label class="form-check-label" for="er1">Selected radio</label></div>
+					<div class="form-check"><input class="form-check-input" type="radio" name="er" id="er2"><label class="form-check-label" for="er2">Another option</label></div>
+					<div class="form-check"><input class="form-check-input" type="radio" name="er" id="er3"><label class="form-check-label" for="er3">Third option</label></div>
+				</div>
+				<div class="col-md-4">
+					<div class="form-check form-switch"><input class="form-check-input" type="checkbox" role="switch" id="es1" checked><label class="form-check-label" for="es1">Switch on</label></div>
+					<div class="form-check form-switch"><input class="form-check-input" type="checkbox" role="switch" id="es2"><label class="form-check-label" for="es2">Switch off</label></div>
+				</div>
+			</div>
+		</div>
+		<div class="el-head reveal"><h2>Range, choices and swatches</h2></div>
+
+		<div class="el-box">
+			<div class="row g-4">
+				<div class="col-md-6"><label class="form-label" for="ef-range">Range</label><input type="range" class="form-range" id="ef-range" value="60"></div>
+				<div class="col-md-6"><div class="qty" data-qty><button type="button" data-qty-minus aria-label="Decrease"><i class="bi bi-dash"></i></button><label class="visually-hidden" for="ef-qty">Quantity</label><input id="ef-qty" type="number" value="1" min="1" max="10"><button type="button" data-qty-plus aria-label="Increase"><i class="bi bi-plus"></i></button></div></div>
+				<div class="col-md-6"><div class="choice-pills"><input type="checkbox" class="btn-check" id="ep1" checked><label class="choice-pill" for="ep1">Branding</label><input type="checkbox" class="btn-check" id="ep2"><label class="choice-pill" for="ep2">Website</label><input type="checkbox" class="btn-check" id="ep3"><label class="choice-pill" for="ep3">Marketing</label></div></div>
+				<div class="col-md-6"><div class="swatches"><input type="radio" class="btn-check" name="esw" id="esw1" checked><label class="swatch sw-indigo" for="esw1"><span class="visually-hidden">Indigo</span></label><input type="radio" class="btn-check" name="esw" id="esw2"><label class="swatch sw-honey" for="esw2"><span class="visually-hidden">Amber</span></label><input type="radio" class="btn-check" name="esw" id="esw3"><label class="swatch sw-ink" for="esw3"><span class="visually-hidden">Dark</span></label></div></div>
+			</div>
+		</div>
+		<div class="el-head reveal"><h2>Validation</h2><p>Forms with data-demo-form check required fields and show a success message.</p></div>
+
+		<div class="el-box">
+			<form data-demo-form>
+				<div class="row g-3">
+					<div class="col-md-6"><label class="form-label" for="ev-name">Name *</label><input class="form-control" id="ev-name" type="text" required><div class="invalid-feedback">Please enter your name.</div></div>
+					<div class="col-md-6"><label class="form-label" for="ev-email">Email *</label><input class="form-control" id="ev-email" type="email" required><div class="invalid-feedback">Please enter a valid email.</div></div>
+					<div class="col-12"><button class="btn btn-primary" type="submit">Submit to test</button></div>
+				</div>
+				<div class="form-alert"><i class="bi bi-check2-circle"></i>Looks good! The form is valid.</div>
+			</form>
+		</div>
+		<div class="el-head reveal"><h2>Inline and search forms</h2></div>
+
+		<div class="el-box">
+			<div class="row g-4">
+				<div class="col-lg-6"><form class="widget-search" action="#" role="search"><label class="visually-hidden" for="ef-s1">Search</label><input id="ef-s1" type="search" placeholder="Search..."><button type="submit" aria-label="Search"><i class="bi bi-search"></i></button></form></div>
+				<div class="col-lg-6"><form class="faq-search m-0" action="#" role="search"><i class="bi bi-search" aria-hidden="true"></i><label class="visually-hidden" for="ef-s2">Search help</label><input id="ef-s2" type="search" placeholder="Search for answers"><button class="btn btn-primary" type="submit">Search</button></form></div>
+			</div>
+		</div>
+	</div>
+</section>
+
+</main>

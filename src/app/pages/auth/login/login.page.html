@@ -1,0 +1,63 @@
+<main id="main">
+<section class="auth">
+	<div class="auth__aside on-dark">
+		<img src="/assets/img/home/about-1.webp" width="1000" height="1200" alt="" class="auth__bg">
+		<div class="auth__aside-inner">
+			<a class="brand" routerLink="/"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+			<div>
+				<span class="eyebrow">Welcome back</span>
+				<h2>Good to see you again.</h2>
+				<figure class="auth__quote">
+					<blockquote>&ldquo;Working with Simply felt like having an in-house studio. Calm, clever and always on time.&rdquo;</blockquote>
+					<figcaption class="testi-person"><img src="/assets/img/team/team-10.webp" width="48" height="48" alt="" loading="lazy"><div><strong>Amelia Brooks</strong><span>Marketing Director, Lumio</span></div></figcaption>
+				</figure>
+			</div>
+		</div>
+	</div>
+
+	<div class="auth__main">
+		<div class="auth__box">
+			<a class="brand d-lg-none mb-4" routerLink="/"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+			<div class="mb-3">
+				@if (supabase.isConfigured()) {
+					<span class="supabase-status-pill supabase-status-pill--ok"><i class="bi bi-database-check"></i> Supabase conectado</span>
+				} @else {
+					<span class="supabase-status-pill supabase-status-pill--warn"><i class="bi bi-database-gear"></i> Supabase pendiente de credenciales</span>
+				}
+			</div>
+			<h1 class="h2 mb-2">Log in to your account</h1>
+			<p class="text-muted mb-4">Don't have an account? <a routerLink="/register">Sign up for free</a></p>
+			<div class="d-grid gap-2 d-sm-flex mb-2">
+				<button type="button" class="btn btn-outline flex-fill" (click)="onOAuth('google')"><i class="bi bi-google"></i> Google</button>
+				<button type="button" class="btn btn-outline flex-fill" (click)="onOAuth('apple')"><i class="bi bi-apple"></i> Apple</button>
+			</div>
+			<div class="divider-text">or with email</div>
+			<form (ngSubmit)="onSubmit()">
+				<div class="mb-3">
+					<label class="form-label" for="l-email">Email</label>
+					<input class="form-control" id="l-email" name="email" type="email" autocomplete="email" required [ngModel]="email()" (ngModelChange)="email.set($event)">
+				</div>
+				<div class="mb-3">
+					<div class="d-flex justify-content-between">
+						<label class="form-label" for="l-pass">Password</label>
+						<a class="small" routerLink="/forgot-password">Forgot password?</a>
+					</div>
+					<input class="form-control" id="l-pass" name="password" type="password" autocomplete="current-password" required [ngModel]="password()" (ngModelChange)="password.set($event)">
+				</div>
+				<div class="form-check mb-4">
+					<input class="form-check-input" type="checkbox" id="l-remember" name="remember" [ngModel]="rememberMe()" (ngModelChange)="rememberMe.set($event)">
+					<label class="form-check-label" for="l-remember">Keep me logged in</label>
+				</div>
+				<button class="btn btn-primary btn-lg w-100" [class.is-loading]="submitting()" [disabled]="submitting()" type="submit">Log In</button>
+				@if (errorMessage()) {
+					<div class="form-alert is-visible form-alert--error"><i class="bi bi-exclamation-triangle"></i> {{ errorMessage() }}</div>
+				}
+				@if (successMessage()) {
+					<div class="form-alert is-visible"><i class="bi bi-check2-circle"></i> {{ successMessage() }}</div>
+				}
+			</form>
+			<p class="form-note text-center mt-4 mb-0"><a routerLink="/"><i class="bi bi-arrow-left"></i> Back to website</a></p>
+		</div>
+	</div>
+</section>
+</main>

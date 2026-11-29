@@ -1,0 +1,85 @@
+<main id="main">
+<section class="auth">
+	<div class="auth__aside on-dark">
+		<img src="/assets/img/home/about-1.webp" width="1000" height="1200" alt="" class="auth__bg">
+		<div class="auth__aside-inner">
+			<a class="brand" routerLink="/"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+			<div>
+				<span class="eyebrow">Join 2,000+ teams</span>
+				<h2>Start building something great.</h2>
+				<figure class="auth__quote">
+					<blockquote>&ldquo;Working with Simply felt like having an in-house studio. Calm, clever and always on time.&rdquo;</blockquote>
+					<figcaption class="testi-person"><img src="/assets/img/team/team-10.webp" width="48" height="48" alt="" loading="lazy"><div><strong>Amelia Brooks</strong><span>Marketing Director, Lumio</span></div></figcaption>
+				</figure>
+			</div>
+		</div>
+	</div>
+
+	<div class="auth__main">
+		<div class="auth__box">
+			<a class="brand d-lg-none mb-4" routerLink="/"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+			<div class="mb-3">
+				@if (supabase.isConfigured()) {
+					<span class="supabase-status-pill supabase-status-pill--ok"><i class="bi bi-database-check"></i> Supabase conectado</span>
+				} @else {
+					<span class="supabase-status-pill supabase-status-pill--warn"><i class="bi bi-database-gear"></i> Supabase pendiente de credenciales</span>
+				}
+			</div>
+			<h1 class="h2 mb-2">Create your account</h1>
+			<p class="text-muted mb-4">Already have an account? <a routerLink="/login">Log in</a></p>
+			<form (ngSubmit)="onSubmit()">
+				<div class="row g-3">
+					<div class="col-sm-6">
+						<label class="form-label" for="r-first">First name</label>
+						<input class="form-control" id="r-first" name="firstName" type="text" autocomplete="given-name" required [ngModel]="firstName()" (ngModelChange)="firstName.set($event)">
+					</div>
+					<div class="col-sm-6">
+						<label class="form-label" for="r-last">Last name</label>
+						<input class="form-control" id="r-last" name="lastName" type="text" autocomplete="family-name" required [ngModel]="lastName()" (ngModelChange)="lastName.set($event)">
+					</div>
+					<div class="col-12">
+						<label class="form-label" for="r-email">Work email</label>
+						<input class="form-control" id="r-email" name="email" type="email" autocomplete="email" required [ngModel]="email()" (ngModelChange)="email.set($event)">
+					</div>
+					<div class="col-12">
+						<label class="form-label" for="r-pass">Password</label>
+						<input class="form-control" id="r-pass" name="password" type="password" autocomplete="new-password" minlength="8" required [ngModel]="password()" (ngModelChange)="password.set($event)">
+						<div class="form-text">Use 8 or more characters with a mix of letters and numbers.</div>
+					</div>
+					<div class="col-12">
+						<label class="form-label" for="r-role">What describes you best?</label>
+						<select class="form-select" id="r-role" name="roleLabel" [ngModel]="roleLabel()" (ngModelChange)="roleLabel.set($event)">
+							<option value="Founder or owner">Founder or owner</option>
+							<option value="Marketing">Marketing</option>
+							<option value="Design">Design</option>
+							<option value="Development">Development</option>
+							<option value="Something else">Something else</option>
+						</select>
+					</div>
+					<div class="col-12">
+						<div class="form-check">
+							<input class="form-check-input" type="checkbox" id="r-terms" name="acceptedTerms" required [ngModel]="acceptedTerms()" (ngModelChange)="acceptedTerms.set($event)">
+							<label class="form-check-label" for="r-terms">I agree to the <a routerLink="/terms">terms</a> and <a routerLink="/privacy-policy">privacy policy</a></label>
+						</div>
+					</div>
+					<div class="col-12">
+						<div class="form-check">
+							<input class="form-check-input" type="checkbox" id="r-news" name="newsletterOptIn" [ngModel]="newsletterOptIn()" (ngModelChange)="newsletterOptIn.set($event)">
+							<label class="form-check-label" for="r-news">Send me tips and news (once a month)</label>
+						</div>
+					</div>
+					<div class="col-12">
+						<button class="btn btn-primary btn-lg w-100" [class.is-loading]="submitting()" [disabled]="submitting()" type="submit">Create Account</button>
+					</div>
+				</div>
+				@if (errorMessage()) {
+					<div class="form-alert is-visible form-alert--error"><i class="bi bi-exclamation-triangle"></i> {{ errorMessage() }}</div>
+				}
+				@if (successMessage()) {
+					<div class="form-alert is-visible"><i class="bi bi-check2-circle"></i> {{ successMessage() }}</div>
+				}
+			</form>
+		</div>
+	</div>
+</section>
+</main>

@@ -1,0 +1,124 @@
+Simply - Creative Agency, Portfolio & Business HTML Template
+Credits and licences
+=============================================================
+
+FRAMEWORKS AND LIBRARIES
+------------------------
+Bootstrap 5.3.8 - MIT License - https://getbootstrap.com/
+  assets/vendor/bootstrap.min.css, assets/vendor/bootstrap.bundle.min.js
+jQuery 4.0.0 - MIT License - https://jquery.com/
+  assets/vendor/jquery.min.js
+GSAP 3.15.1 with ScrollTrigger, SplitText and ScrambleTextPlugin - GreenSock Standard "No Charge" License (free for commercial use) - https://gsap.com/standard-license
+  assets/vendor/gsap/ (loaded only when the GSAP animation style is turned on)
+Bootstrap Icons 1.13.2 - MIT License - https://icons.getbootstrap.com/
+  assets/vendor/bootstrap-icons/ (licence: assets/vendor/bootstrap-icons/LICENSE)
+Swiper 14.4.0 - MIT License - https://swiperjs.com/
+  assets/vendor/swiper-bundle.min.css, assets/vendor/swiper-bundle.min.js
+
+FONTS
+-----
+Plus Jakarta Sans (variable) - SIL Open Font License 1.1 - https://fonts.google.com/specimen/Plus+Jakarta+Sans
+  assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2 (licence: assets/fonts/OFL-plus-jakarta-sans.txt)
+Inter (variable) - SIL Open Font License 1.1 - https://rsms.me/inter/
+  assets/fonts/inter-latin-wght-normal.woff2 (licence: assets/fonts/OFL-inter.txt)
+Space Grotesk (variable) - SIL Open Font License 1.1 - https://fonts.google.com/specimen/Space+Grotesk
+  assets/fonts/space-grotesk-latin-wght-normal.woff2 (licence: assets/fonts/OFL-space-grotesk.txt)
+Fraunces (variable) - SIL Open Font License 1.1 - https://fonts.google.com/specimen/Fraunces
+  assets/fonts/fraunces-latin-wght-normal.woff2 (licence: assets/fonts/OFL-fraunces.txt)
+
+IMAGES
+------
+All demo photos are included in the download. Each one was published on Unsplash under the
+Creative Commons Zero (CC0 1.0) public domain dedication and is kept on Wikimedia Commons
+with that licence; the Commons page listed for each file is the licence record.
+CC0 allows copying, changing and commercial use without asking permission. Credit is not
+required, but we thank every photographer below.
+Photos were resized, cropped, colour-graded (shop products share one warm grade) and converted to WebP.
+Photos of people are sample content only: CC0 covers the photographer's copyright, not the
+rights of the people shown, so do not use them in a way that suggests a person endorses a
+business or product. Replace them with your own photos for a live site.
+Format: file | original title | photographer | licence | licence record
+
+assets/img/blog/blog-1.webp | White work table with notes, smartphone and laptop (Unsplash).jpg | Photo by JESHOOTS.COM (Unsplash, https://unsplash.com/photos/pUAM5hPaCRI) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:White_work_table_with_notes,_smartphone_and_laptop_(Unsplash).jpg
+assets/img/blog/blog-2.webp | Laptop and coffee on a desk.jpg | Photo by Lauren Mancke (Unsplash, https://unsplash.com/photos/aOC7TSLb1o8) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Laptop_and_coffee_on_a_desk.jpg
+assets/img/blog/blog-3.webp | Round the world trip planning (Unsplash).jpg | Photo by Ewan Robertson (Unsplash, https://unsplash.com/photos/fDsCIIGdw9g) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Round_the_world_trip_planning_(Unsplash).jpg
+assets/img/blog/blog-4.webp | Design work (Unsplash).jpg | Photo by Kelly Sikkema (Unsplash, https://unsplash.com/photos/cXkrqY2wFyc) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Design_work_(Unsplash).jpg
+assets/img/blog/blog-5.webp | Workspace 1 (Unsplash).jpg | Photo by Pineapple Supply Co. (Unsplash, https://unsplash.com/photos/SRKxB1B_sn4) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Workspace_1_(Unsplash).jpg
+assets/img/blog/blog-6.webp | Kyiv city, Ukraine (Unsplash NdfiqNqL7I8).jpg | Photo by Dmytro Ostapenko (Unsplash, https://unsplash.com/photos/NdfiqNqL7I8) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Kyiv_city,_Ukraine_(Unsplash_NdfiqNqL7I8).jpg
+assets/img/blog/blog-7.webp | Markus Spiske 2017 (Unsplash).jpg | Photo by Markus Spiske (Unsplash, https://unsplash.com/photos/AfKyYsE9j6w) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Markus_Spiske_2017_(Unsplash).jpg
+assets/img/blog/blog-8.webp | Planning over coffee (Unsplash).jpg | Photo by Hope House Press (Unsplash, https://unsplash.com/photos/PJzc7LOt2Ig) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Planning_over_coffee_(Unsplash).jpg
+assets/img/blog/blog-9.webp | Camera - Desk - Computer - Notepad - Life (Unsplash).jpg | Photo by Lilly Rum (Unsplash, https://unsplash.com/photos/7b9ZUx3NPV0) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Camera_-_Desk_-_Computer_-_Notepad_-_Life_(Unsplash).jpg
+assets/img/home/about-1.webp | Desks in an open office space (Unsplash).jpg | Photo by Crew (Unsplash, https://unsplash.com/photos/IXHNBGTKJfw) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Desks_in_an_open_office_space_(Unsplash).jpg
+assets/img/home/about-2.webp | Two people meeting with iphone and ipad (Unsplash).jpg | Photo by Alejandro Escamilla (Unsplash, https://unsplash.com/photos/BbQLHCpVUqA) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Two_people_meeting_with_iphone_and_ipad_(Unsplash).jpg
+assets/img/home/hero-1-sub.webp | Camera, coaster and coffee in flatlay (Unsplash).jpg | Photo by Melinda Pack (Unsplash, https://unsplash.com/photos/cFIZ6TBJT-Y) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Camera,_coaster_and_coffee_in_flatlay_(Unsplash).jpg
+assets/img/home/hero-1.webp | Girl Camera (Unsplash).jpg | Photo by Tikkho Maciel (Unsplash, https://unsplash.com/photos/fWrwOKLGzaY) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Girl_Camera_(Unsplash).jpg
+assets/img/home/hero-2.webp | Working in open office space (Unsplash).jpg | Photo by Crew (Unsplash, https://unsplash.com/photos/KPBG8BaKJQ4) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Working_in_open_office_space_(Unsplash).jpg
+assets/img/home/service-1.webp | Workspace organization (Unsplash).jpg | Photo by Jeff Sheldon (Unsplash, https://unsplash.com/photos/a8K-puaPyVk) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Workspace_organization_(Unsplash).jpg
+assets/img/home/service-2.webp | White office space (Unsplash).jpg | Photo by Breather (Unsplash, https://unsplash.com/photos/oKlhoijT2JM) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:White_office_space_(Unsplash).jpg
+assets/img/home/service-3.webp | Overhead desktop workspace (Unsplash).jpg | Photo by Jeff Sheldon (Unsplash, https://unsplash.com/photos/mKxdiW2QEkE) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Overhead_desktop_workspace_(Unsplash).jpg
+assets/img/home/video-2.webp | Reading in Atlanta (Unsplash).jpg | Photo by Tamarcus Brown (Unsplash, https://unsplash.com/photos/T3uKisfmABY) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Reading_in_Atlanta_(Unsplash).jpg
+assets/img/portfolio/work-1.webp | Planning on the floor (Unsplash).jpg | Photo by STIL (Unsplash, https://unsplash.com/photos/-GlLI8K8JZI) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Planning_on_the_floor_(Unsplash).jpg
+assets/img/portfolio/work-10.webp | Phone (Unsplash).jpg | Photo by Jenu Prasad (Unsplash, https://unsplash.com/photos/j3uncnQ-eAw) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Phone_(Unsplash).jpg
+assets/img/portfolio/work-11.webp | Design smartphone definition (Unsplash).jpg | Photo by Edho Pratama (Unsplash, https://unsplash.com/photos/T6fDN60bMWY) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Design_smartphone_definition_(Unsplash).jpg
+assets/img/portfolio/work-12.webp | Looking up in HongKong (Unsplash).jpg | Photo by Eugene Lim (Unsplash, https://unsplash.com/photos/sorCkbu4Nzw) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Looking_up_in_HongKong_(Unsplash).jpg
+assets/img/portfolio/work-2.webp | Abstract artwork in white room (Unsplash).jpg | Photo by Breather (Unsplash, https://unsplash.com/photos/pw7w_I7iiOE) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Abstract_artwork_in_white_room_(Unsplash).jpg
+assets/img/portfolio/work-3.webp | Website design books (Unsplash).jpg | Photo by Greg Rakozy (Unsplash, https://unsplash.com/photos/vw3Ahg4x1tY) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Website_design_books_(Unsplash).jpg
+assets/img/portfolio/work-4.webp | Desktop Workspace (Unsplash).jpg | Photo by Carl Heyerdahl (Unsplash, https://unsplash.com/photos/KE0nC8-58MQ) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Desktop_Workspace_(Unsplash).jpg
+assets/img/portfolio/work-5.webp | Abstract Livin (Unsplash).jpg | Photo by Andre Benz (Unsplash, https://unsplash.com/photos/oYGjuTckcEs) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Abstract_Livin_(Unsplash).jpg
+assets/img/portfolio/work-6.webp | Pink building at The Rocks.jpg | Photo by Zachary Staines (Unsplash, https://unsplash.com/photos/xJn_LXHsvA0) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Pink_building_at_The_Rocks.jpg
+assets/img/portfolio/work-7.webp | Frozen soap bubble behind fir twigs (Unsplash BojuZpqw4zM).jpg | Photo by Aaron Burden (Unsplash, https://unsplash.com/photos/BojuZpqw4zM) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Frozen_soap_bubble_behind_fir_twigs_(Unsplash_BojuZpqw4zM).jpg
+assets/img/portfolio/work-8.webp | Do Design, Madrid, Spain (Unsplash w2uvoJo woE).jpg | Photo by Jason Briscoe (Unsplash, https://unsplash.com/photos/w2uvoJo_woE) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Do_Design,_Madrid,_Spain_(Unsplash_w2uvoJo_woE).jpg
+assets/img/portfolio/work-9.webp | Camera keys notebook coffee (Unsplash).jpg | Photo by Melinda Pack (Unsplash, https://unsplash.com/photos/3IA4-tUDyKI) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Camera_keys_notebook_coffee_(Unsplash).jpg
+assets/img/slider/slide-1.webp | Abstract spiral pattern (Unsplash).jpg | Photo by Samuel Zeller (Unsplash, https://unsplash.com/photos/j0g8taxHZa0) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Abstract_spiral_pattern_(Unsplash).jpg
+assets/img/slider/slide-2.webp | Étienne Beauregard-Riverin 2015 (Unsplash).jpg | Photo by Étienne Beauregard-Riverin (Unsplash, https://unsplash.com/photos/yA-WIoC-wiA) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:%C3%89tienne_Beauregard-Riverin_2015_(Unsplash).jpg
+assets/img/slider/slide-3.webp | Abstract sandstone ravine (Unsplash).jpg | Photo by Preston Pownell (Unsplash, https://unsplash.com/photos/v0bNMwWDUcA) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Abstract_sandstone_ravine_(Unsplash).jpg
+assets/img/team/team-1.webp | Always smile (Unsplash).jpg | Photo by michael m (Unsplash, https://unsplash.com/photos/gKbrJTDV6os) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Always_smile_(Unsplash).jpg
+assets/img/team/team-10.webp | Smiling woman with a phone (Unsplash).jpg | Photo by rawpixel.com (Unsplash, https://unsplash.com/photos/xYjWeyS235w) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Smiling_woman_with_a_phone_(Unsplash).jpg
+assets/img/team/team-2.webp | Brunette woman portrait (Unsplash).jpg | Photo by Christopher Campbell (Unsplash, https://unsplash.com/photos/3hoAon9Mc88) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Brunette_woman_portrait_(Unsplash).jpg
+assets/img/team/team-3.webp | Man with crossed arms (Unsplash).jpg | Photo by Warren Wong (Unsplash, https://unsplash.com/photos/VVEwJJRRHgk) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Man_with_crossed_arms_(Unsplash).jpg
+assets/img/team/team-4.webp | Smiling woman by a window (Unsplash NoRsyXmHGpI).jpg | Photo by Brooke Cagle (Unsplash, https://unsplash.com/photos/NoRsyXmHGpI) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Smiling_woman_by_a_window_(Unsplash_NoRsyXmHGpI).jpg
+assets/img/team/team-5.webp | Mother Nature, Summer (Unsplash).jpg | Photo by Autumn Goodman (Unsplash, https://unsplash.com/photos/vTL_qy03D1I) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Mother_Nature,_Summer_(Unsplash).jpg
+assets/img/team/team-6.webp | Sitting And Smiling (Unsplash).jpg | Photo by Brooke Cagle (Unsplash, https://unsplash.com/photos/Nm70URdtf3c) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Sitting_And_Smiling_(Unsplash).jpg
+assets/img/team/team-7.webp | Woman knitwear car (Unsplash).jpg | Photo by Brooke Cagle (Unsplash, https://unsplash.com/photos/lxme55hsGx0) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Woman_knitwear_car_(Unsplash).jpg
+assets/img/team/team-8.webp | Man vanguard glasses outdoors (Unsplash).jpg | Photo by Seth Doyle (Unsplash, https://unsplash.com/photos/vmBik4xv27s) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Man_vanguard_glasses_outdoors_(Unsplash).jpg
+assets/img/team/team-9.webp | Gray-haired man portrait (Unsplash).jpg | Photo by Foto Sushi (Unsplash, https://unsplash.com/photos/6anudmpILw4) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Gray-haired_man_portrait_(Unsplash).jpg
+
+Shop product photos:
+assets/img/shop/product-1.webp | Eric Didier 2017 (Unsplash).jpg | Photo by Eric Didier (Unsplash, https://unsplash.com/photos/ow0ekez_QvM) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Eric_Didier_2017_(Unsplash).jpg
+assets/img/shop/product-10.webp | Never settle mug (Unsplash).jpg | Photo by Ryan Riggins (Unsplash, https://unsplash.com/photos/kBJEJqWNtNY) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Never_settle_mug_(Unsplash).jpg
+assets/img/shop/product-11.webp | Stickers on a notebook (Unsplash).jpg | Photo by Ian Schneider (Unsplash, https://unsplash.com/photos/8COAUK8ckv8) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Stickers_on_a_notebook_(Unsplash).jpg
+assets/img/shop/product-12.webp | Leather notebook (Unsplash).jpg | Photo by Kelly Jean (Unsplash, https://unsplash.com/photos/cKjbI0Y00X0) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Leather_notebook_(Unsplash).jpg
+assets/img/shop/product-13.webp | Plant Portraits (Unsplash).jpg | Photo by Kari Shea (Unsplash, https://unsplash.com/photos/IY3IdSknNXI) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Plant_Portraits_(Unsplash).jpg
+assets/img/shop/product-14.webp | Reflection in sunglasses (Unsplash).jpg | Photo by GianCarlo Greco (Unsplash, https://unsplash.com/photos/nAdZH0_SRx0) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Reflection_in_sunglasses_(Unsplash).jpg
+assets/img/shop/product-15.webp | Laptop and lamp on table (Unsplash).jpg | Photo by Tatiana Lapina (Unsplash, https://unsplash.com/photos/E3I9thV98kQ) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Laptop_and_lamp_on_table_(Unsplash).jpg
+assets/img/shop/product-16.webp | Black Eames Style Chair (Unsplash).jpg | Photo by Andrew Jasso (Unsplash, https://unsplash.com/photos/ssbgw3cKdXg) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Black_Eames_Style_Chair_(Unsplash).jpg
+assets/img/shop/product-2.webp | Time Flies (Unsplash).jpg | Photo by Greg Rakozy (Unsplash, https://unsplash.com/photos/Vwi2hXmC-jQ) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Time_Flies_(Unsplash).jpg
+assets/img/shop/product-3-b.webp | Alphacolor 13 2016-12-29 (Unsplash).jpg | Photo by Alphacolor 13 (Unsplash, https://unsplash.com/photos/2FxEBbEO6Fo) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Alphacolor_13_2016-12-29_(Unsplash).jpg
+assets/img/shop/product-3-c.webp | Music equipment in green light (Unsplash).jpg | Photo by Andre Hunter (Unsplash, https://unsplash.com/photos/EHLbBpuZWVQ) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Music_equipment_in_green_light_(Unsplash).jpg
+assets/img/shop/product-3-d.webp | Alphacolor 13 2016 (Unsplash).jpg | Photo by Alphacolor 13 (Unsplash, https://unsplash.com/photos/66JMudIjDTw) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Alphacolor_13_2016_(Unsplash).jpg
+assets/img/shop/product-3.webp | Grado Headphones SR80e (Unsplash).jpg | Photo by Michael Mroczek (Unsplash, https://unsplash.com/photos/byW_4p0EKMA) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Grado_Headphones_SR80e_(Unsplash).jpg
+assets/img/shop/product-4.webp | Meizu headphones keyboard (Unsplash).jpg | Photo by wu yi (Unsplash, https://unsplash.com/photos/SEgJqTJ91c4) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Meizu_headphones_keyboard_(Unsplash).jpg
+assets/img/shop/product-5-b.webp | Herschel backpack by rocks (Unsplash).jpg | Photo by Mayra Carreno (Unsplash, https://unsplash.com/photos/exNB9Q_9zVY) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Herschel_backpack_by_rocks_(Unsplash).jpg
+assets/img/shop/product-5-c.webp | Woman wearing red backpack (Unsplash).jpg | Photo by Jeremy Bishop (Unsplash, https://unsplash.com/photos/cEDzAukBYIc) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Woman_wearing_red_backpack_(Unsplash).jpg
+assets/img/shop/product-5-d.webp | Woman with black backpack in Paris.jpg | Photo by Oliver Cole (Unsplash, https://unsplash.com/photos/1lnDA2RQRqA) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Woman_with_black_backpack_in_Paris.jpg
+assets/img/shop/product-5.webp | Trendy Backpack (Unsplash).jpg | Photo by Crew (Unsplash, https://unsplash.com/photos/BZF9TV9d8I0) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Trendy_Backpack_(Unsplash).jpg
+assets/img/shop/product-6.webp | Weston-super-Mare backpack (Unsplash).jpg | Photo by Felix Russell-Saw (Unsplash, https://unsplash.com/photos/Q2yWkGV5Cqk) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Weston-super-Mare_backpack_(Unsplash).jpg
+assets/img/shop/product-7.webp | Vintage black kodak camera (Unsplash).jpg | Photo by Grant McCurdy (Unsplash, https://unsplash.com/photos/c6h9mwoeT4Y) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Vintage_black_kodak_camera_(Unsplash).jpg
+assets/img/shop/product-8.webp | Annie Spratt 2016-03-10 (Unsplash).jpg | Photo by Annie Spratt (Unsplash, https://unsplash.com/photos/tKla6vT466U) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Annie_Spratt_2016-03-10_(Unsplash).jpg
+assets/img/shop/product-9.webp | Coffee Mug (Unsplash).jpg | Photo by Ryan Holloway (Unsplash, https://unsplash.com/photos/JyDmUaXMib4) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Coffee_Mug_(Unsplash).jpg
+assets/img/shop/shop-banner-1.webp | The Photographers Backpack (Unsplash).jpg | Photo by Alexander Andrews (Unsplash, https://unsplash.com/photos/X62F1WQhuLI) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:The_Photographers_Backpack_(Unsplash).jpg
+assets/img/shop/shop-banner-2.webp | Vinyl + Grado Headphones (Unsplash).jpg | Photo by Mark Solarski (Unsplash, https://unsplash.com/photos/T3mKJXfdims) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Vinyl_%2B_Grado_Headphones_(Unsplash).jpg
+assets/img/shop/shop-banner-3.webp | Marek Prygiel 2015-12-28 (Unsplash).jpg | Photo by Marek Prygiel (Unsplash, https://unsplash.com/photos/dOXcpBWc7Yw) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Marek_Prygiel_2015-12-28_(Unsplash).jpg
+
+VIDEO
+-----
+assets/video/hero.mp4 and hero-poster.webp were made for Simply from these CC0 photos (slow zoom and crossfade):
+assets/video/hero.mp4 (frame 1) | Working in open office space (Unsplash).jpg | Photo by Crew (Unsplash, https://unsplash.com/photos/KPBG8BaKJQ4) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Working_in_open_office_space_(Unsplash).jpg
+assets/video/hero.mp4 (frame 2) | Statistics on a laptop (Unsplash).jpg | Photo by Carlos Muza (Unsplash, https://unsplash.com/photos/hpjSkU2UYSU) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Statistics_on_a_laptop_(Unsplash).jpg
+assets/video/hero.mp4 (frame 3) | Planning a trip over coffee (Unsplash).jpg | Photo by rawpixel.com (Unsplash, https://unsplash.com/photos/lRssALOk1fU) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Planning_a_trip_over_coffee_(Unsplash).jpg
+assets/video/hero.mp4 (frame 4) | Two people meeting with iphone and ipad (Unsplash).jpg | Photo by Alejandro Escamilla (Unsplash, https://unsplash.com/photos/BbQLHCpVUqA) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Two_people_meeting_with_iphone_and_ipad_(Unsplash).jpg
+assets/video/hero.mp4 (frame 5) | Desktop Workspace (Unsplash).jpg | Photo by Carl Heyerdahl (Unsplash, https://unsplash.com/photos/KE0nC8-58MQ) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Desktop_Workspace_(Unsplash).jpg
+assets/video/hero.mp4 (frame 6) | Typing on a laptop (Unsplash).jpg | Photo by Simon Hattinga Verschure (Unsplash, https://unsplash.com/photos/WNevBlZWCKA) | CC0 1.0 | https://commons.wikimedia.org/wiki/File:Typing_on_a_laptop_(Unsplash).jpg
+
+The logo, favicon, client wordmark logos (fictional brands), the social share image (assets/img/og-image.jpg, made from screenshots of Simply) and all other graphics are made for Simply. All photos have a light colour grade applied for a consistent look.
+All names, companies, addresses and phone numbers in the demo content are fictional.

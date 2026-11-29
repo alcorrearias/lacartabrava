@@ -1,0 +1,145 @@
+<main id="main">
+<section class="page-hero ">
+	<span class="blob blob--1" aria-hidden="true"></span>
+	<span class="blob blob--2" aria-hidden="true"></span>
+	<span class="deco-ring" aria-hidden="true"></span>
+	<div class="container">
+		<span class="eyebrow reveal">Elements</span>
+		<h1 class="reveal delay-1">Tabs &amp; Accordions</h1>
+		<p class="reveal delay-2">Organise content with pills, feature tabs and FAQ accordions.</p>
+		<nav aria-label="Breadcrumb" class="reveal delay-3">
+			<ol class="breadcrumb">
+				<li class="breadcrumb-item"><a routerLink="/">Home</a></li>
+				<li class="breadcrumb-item"><a routerLink="/elements">Elements</a></li>
+				<li class="breadcrumb-item active" aria-current="page">Tabs &amp; Accordions</li>
+			</ol>
+		</nav>
+	</div>
+</section>
+
+<section class="section">
+	<div class="container">
+		<nav class="el-nav reveal" aria-label="Elements">
+			<a class="el-nav__link active" data-nav="elements" aria-current="page" routerLink="/elements"><i class="bi bi-grid"></i>All</a>
+			<a class="el-nav__link" data-nav="elements-typography" routerLink="/elements-typography">Typography</a>
+			<a class="el-nav__link" data-nav="elements-buttons" routerLink="/elements-buttons">Buttons</a>
+			<a class="el-nav__link" data-nav="elements-forms" routerLink="/elements-forms">Forms</a>
+			<a class="el-nav__link" data-nav="elements-icon-boxes" routerLink="/elements-icon-boxes">Icon Boxes</a>
+			<a class="el-nav__link active" data-nav="elements-tabs" aria-current="page" routerLink="/elements-tabs">Tabs &amp; Accordions</a>
+			<a class="el-nav__link" data-nav="elements-counters" routerLink="/elements-counters">Counters</a>
+			<a class="el-nav__link" data-nav="elements-pricing" routerLink="/elements-pricing">Pricing</a>
+			<a class="el-nav__link" data-nav="elements-testimonials" routerLink="/elements-testimonials">Testimonials</a>
+			<a class="el-nav__link" data-nav="elements-team" routerLink="/elements-team">Team</a>
+			<a class="el-nav__link" data-nav="elements-alerts" routerLink="/elements-alerts">Alerts &amp; Modals</a>
+			<a class="el-nav__link" data-nav="elements-cta" routerLink="/elements-cta">Call to Action</a>
+		</nav>
+
+		<div class="el-head reveal"><h2>Pill tabs</h2><p>.nav-pills</p></div>
+
+		<div class="el-box">
+			<ul class="nav nav-pills gap-2 mb-4" role="tablist">
+				<li class="nav-item" role="none"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#et-1" type="button" role="tab" aria-controls="et-1" aria-selected="true">Overview</button></li>
+				<li class="nav-item" role="none"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#et-2" type="button" role="tab" aria-controls="et-2" aria-selected="false">Features</button></li>
+				<li class="nav-item" role="none"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#et-3" type="button" role="tab" aria-controls="et-3" aria-selected="false">Pricing</button></li>
+			</ul>
+			<div class="tab-content">
+				<div class="tab-pane fade show active" id="et-1" role="tabpanel" tabindex="0"><p class="mb-0">Overview content. Tabs are great for showing related content without making the page longer.</p></div>
+				<div class="tab-pane fade" id="et-2" role="tabpanel" tabindex="0"><p class="mb-0">Features content. Each tab panel can hold any HTML, including images and buttons.</p></div>
+				<div class="tab-pane fade" id="et-3" role="tabpanel" tabindex="0"><p class="mb-0">Pricing content. Keyboard users can move between tabs with the arrow keys.</p></div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="section section--surface">
+	<div class="container">
+		<div class="section-head text-center">
+			<span class="eyebrow reveal">What we do</span>
+			<h2 class="section-title reveal delay-1">One partner, four superpowers</h2>
+		</div>
+		<ul class="nav feature-tabs reveal" role="tablist">
+			<li class="nav-item" role="none"><button class="nav-link active" data-bs-toggle="tab" data-bs-target="#ft-strategy" type="button" role="tab" aria-controls="ft-strategy" aria-selected="true"><i class="bi bi-compass"></i>Strategy</button></li>
+			<li class="nav-item" role="none"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#ft-design" type="button" role="tab" aria-controls="ft-design" aria-selected="false"><i class="bi bi-palette2"></i>Design</button></li>
+			<li class="nav-item" role="none"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#ft-dev" type="button" role="tab" aria-controls="ft-dev" aria-selected="false"><i class="bi bi-code-slash"></i>Development</button></li>
+			<li class="nav-item" role="none"><button class="nav-link" data-bs-toggle="tab" data-bs-target="#ft-growth" type="button" role="tab" aria-controls="ft-growth" aria-selected="false"><i class="bi bi-graph-up-arrow"></i>Growth</button></li>
+		</ul>
+		<div class="tab-content feature-panels">
+			<div class="tab-pane fade show active" id="ft-strategy" role="tabpanel" tabindex="0">
+				<div class="row g-5 align-items-center">
+					<div class="col-lg-6"><div class="feature-panel__img"><img src="/assets/img/blog/blog-3.webp" width="1200" height="800" alt="Planning a trip with a map and laptop" loading="lazy"></div></div>
+					<div class="col-lg-6">
+						<h3 class="feature-panel__title">Know where you're going before you start</h3>
+						<p>Workshops, research and clear roadmaps that line up your brand, your customers and your business goals.</p>
+						<ul class="check-list my-4"><li><i class="bi bi-check2-circle"></i>Brand and market research</li><li><i class="bi bi-check2-circle"></i>Customer interviews and personas</li><li><i class="bi bi-check2-circle"></i>Product roadmaps and priorities</li></ul>
+						<a class="btn btn-primary" routerLink="/service-details">Explore Strategy <i class="bi bi-arrow-right"></i></a>
+					</div>
+				</div>
+			</div>
+			<div class="tab-pane fade" id="ft-design" role="tabpanel" tabindex="0">
+				<div class="row g-5 align-items-center">
+					<div class="col-lg-6"><div class="feature-panel__img"><img src="/assets/img/blog/blog-4.webp" width="1200" height="800" alt="Designer drawing with a marker" loading="lazy"></div></div>
+					<div class="col-lg-6">
+						<h3 class="feature-panel__title">Design people remember (and enjoy)</h3>
+						<p>Identities, interfaces and campaigns that look beautiful and feel effortless on every screen.</p>
+						<ul class="check-list my-4"><li><i class="bi bi-check2-circle"></i>Logo and visual identity</li><li><i class="bi bi-check2-circle"></i>Website and app UI / UX</li><li><i class="bi bi-check2-circle"></i>Design systems that scale</li></ul>
+						<a class="btn btn-primary" routerLink="/service-details">Explore Design <i class="bi bi-arrow-right"></i></a>
+					</div>
+				</div>
+			</div>
+			<div class="tab-pane fade" id="ft-dev" role="tabpanel" tabindex="0">
+				<div class="row g-5 align-items-center">
+					<div class="col-lg-6"><div class="feature-panel__img"><img src="/assets/img/blog/blog-7.webp" width="1200" height="800" alt="Laptop on a desk by a window" loading="lazy"></div></div>
+					<div class="col-lg-6">
+						<h3 class="feature-panel__title">Fast, accessible and easy to update</h3>
+						<p>Clean code, modern tools and sites that load in a blink, so your customers never wait.</p>
+						<ul class="check-list my-4"><li><i class="bi bi-check2-circle"></i>Websites and web apps</li><li><i class="bi bi-check2-circle"></i>E-commerce and integrations</li><li><i class="bi bi-check2-circle"></i>Performance and accessibility</li></ul>
+						<a class="btn btn-primary" routerLink="/service-details">Explore Development <i class="bi bi-arrow-right"></i></a>
+					</div>
+				</div>
+			</div>
+			<div class="tab-pane fade" id="ft-growth" role="tabpanel" tabindex="0">
+				<div class="row g-5 align-items-center">
+					<div class="col-lg-6"><div class="feature-panel__img"><img src="/assets/img/home/service-1.webp" width="1200" height="800" alt="Desk with a large monitor" loading="lazy"></div></div>
+					<div class="col-lg-6">
+						<h3 class="feature-panel__title">Turn visitors into loyal customers</h3>
+						<p>SEO, content and campaigns measured against the numbers that actually matter to you.</p>
+						<ul class="check-list my-4"><li><i class="bi bi-check2-circle"></i>SEO and content strategy</li><li><i class="bi bi-check2-circle"></i>Paid social and search</li><li><i class="bi bi-check2-circle"></i>Analytics and monthly reports</li></ul>
+						<a class="btn btn-primary" routerLink="/service-details">Explore Growth <i class="bi bi-arrow-right"></i></a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="section">
+	<div class="container container-narrow">
+		<div class="el-head reveal"><h2>Accordion</h2><p>.accordion.faq, one item open at a time</p></div>
+
+				<div class="accordion faq" id="elFaq">
+					<div class="accordion-item reveal">
+						<h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#elFaq-1" aria-expanded="true" aria-controls="elFaq-1">How long does a typical project take?</button></h3>
+						<div id="elFaq-1" class="accordion-collapse collapse show" data-bs-parent="#elFaq"><div class="accordion-body">Most websites take 4 to 8 weeks from kick-off to launch. Brand identity projects usually take 3 to 5 weeks. We share a clear timeline before we start.</div></div>
+					</div>
+					<div class="accordion-item reveal delay-1">
+						<h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#elFaq-2" aria-expanded="false" aria-controls="elFaq-2">How much does a website cost?</button></h3>
+						<div id="elFaq-2" class="accordion-collapse collapse" data-bs-parent="#elFaq"><div class="accordion-body">Our plans start at $29 per month, and custom projects are quoted after a free discovery call. You always get a fixed price, with no surprise bills.</div></div>
+					</div>
+					<div class="accordion-item reveal delay-2">
+						<h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#elFaq-3" aria-expanded="false" aria-controls="elFaq-3">Can I update the website myself?</button></h3>
+						<div id="elFaq-3" class="accordion-collapse collapse" data-bs-parent="#elFaq"><div class="accordion-body">Yes. We build on easy-to-use platforms and give your team a short training session, so you can edit pages, posts and images without help.</div></div>
+					</div>
+					<div class="accordion-item reveal delay-3">
+						<h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#elFaq-4" aria-expanded="false" aria-controls="elFaq-4">Do you work with clients outside Australia?</button></h3>
+						<div id="elFaq-4" class="accordion-collapse collapse" data-bs-parent="#elFaq"><div class="accordion-body">Absolutely. About a third of our clients are overseas. We work across time zones with video calls, shared boards and weekly updates.</div></div>
+					</div>
+					<div class="accordion-item reveal delay-4">
+						<h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#elFaq-5" aria-expanded="false" aria-controls="elFaq-5">What happens after launch?</button></h3>
+						<div id="elFaq-5" class="accordion-collapse collapse" data-bs-parent="#elFaq"><div class="accordion-body">Every project includes 30 days of free support. After that you can choose a care plan for updates, backups, security checks and small changes.</div></div>
+					</div>
+				</div>
+
+	</div>
+</section>
+
+</main>

@@ -1,0 +1,37 @@
+# Simply - speed settings for Apache hosting (most shared hosts).
+# Every block only runs when the host has that module, so this file never breaks the site.
+# On Nginx or other servers, ask your host to turn on gzip/Brotli and browser caching instead.
+
+# 1. Compress text files (HTML, CSS, JS, SVG, JSON) before sending them
+<IfModule mod_brotli.c>
+	AddOutputFilterByType BROTLI_COMPRESS text/html text/plain text/css text/javascript application/javascript application/json image/svg+xml application/xml
+</IfModule>
+<IfModule mod_deflate.c>
+	AddOutputFilterByType DEFLATE text/html text/plain text/css text/javascript application/javascript application/json image/svg+xml application/xml
+</IfModule>
+
+# 2. Let browsers keep static files, so returning visitors load pages faster
+<IfModule mod_expires.c>
+	ExpiresActive On
+	ExpiresDefault "access plus 1 month"
+	ExpiresByType text/html "access plus 0 seconds"
+	ExpiresByType text/css "access plus 1 year"
+	ExpiresByType application/javascript "access plus 1 year"
+	ExpiresByType text/javascript "access plus 1 year"
+	ExpiresByType image/webp "access plus 1 year"
+	ExpiresByType image/svg+xml "access plus 1 year"
+	ExpiresByType image/jpeg "access plus 1 year"
+	ExpiresByType image/png "access plus 1 year"
+	ExpiresByType font/woff2 "access plus 1 year"
+	ExpiresByType video/mp4 "access plus 1 year"
+</IfModule>
+
+# 3. Correct file types for fonts and WebP on older servers
+<IfModule mod_mime.c>
+	AddType font/woff2 .woff2
+	AddType image/webp .webp
+	AddType image/svg+xml .svg
+</IfModule>
+
+# 4. Custom 404 page (if the site lives in a subfolder, use that path, e.g. /subfolder/404.html)
+ErrorDocument 404 /404.html

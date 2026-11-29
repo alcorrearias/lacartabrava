@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en-AU" data-bs-theme="light" data-color="indigo">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Log In | Simply</title>
+	<meta name="description" content="Log in to your Simply account.">
+	<meta name="robots" content="noindex, follow">
+	<!-- Social sharing. Change og:image to a full URL (https://your-domain/...) and add og:url + canonical when the site is live. -->
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Simply">
+	<meta property="og:title" content="Log In | Simply">
+	<meta property="og:description" content="Log in to your Simply account.">
+	<meta property="og:image" content="assets/img/og-image.jpg">
+	<meta property="og:locale" content="en_AU">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="theme-color" content="#5b4bff">
+	<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+	<script>
+		/* Preload the main fonts. Skipped when a page is opened straight from disk (file://), where browsers block font preloads. */
+		if (location.protocol !== 'file:') ['assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2', 'assets/fonts/inter-latin-wght-normal.woff2', 'assets/vendor/bootstrap-icons/fonts/bootstrap-icons.woff2?e34853135f9e39acf64315236852cd5a'].forEach(function (f) { var l = document.createElement('link'); l.rel = 'preload'; l.as = 'font'; l.type = 'font/woff2'; l.crossOrigin = 'anonymous'; l.href = f; document.head.appendChild(l); });
+	</script>
+	
+	<link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+	<link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+	
+	<link rel="stylesheet" href="assets/css/style.css">
+	
+
+	<script>
+		/* Style options (colour, dark mode, boxed layout, heading font, animation style) saved by the visitor, applied before paint. */
+		(function () { var d = document.documentElement; try { ['theme:data-bs-theme', 'color:data-color', 'layout:data-layout', 'font:data-font', 'animation:data-animation'].forEach(function (p) { var k = p.split(':'), v = localStorage.getItem('simply-' + k[0]); if (v) d.setAttribute(k[1], v); }); } catch (e) {} d.classList.add('js'); setTimeout(function () { if (!window.simplyReady) d.classList.add('no-anim'); }, 4000); })();
+	</script>
+</head>
+<body class="">
+
+<main id="main">
+<section class="auth">
+	<div class="auth__aside on-dark">
+		<img src="assets/img/home/about-1.webp" width="1000" height="1200" alt="" class="auth__bg">
+		<div class="auth__aside-inner">
+			<a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+			<div>
+				<span class="eyebrow">Welcome back</span>
+				<h2>Good to see you again.</h2>
+				<figure class="auth__quote">
+					<blockquote>&ldquo;Working with Simply felt like having an in-house studio. Calm, clever and always on time.&rdquo;</blockquote>
+					<figcaption class="testi-person"><img src="assets/img/team/team-10.webp" width="48" height="48" alt="" loading="lazy"><div><strong>Amelia Brooks</strong><span>Marketing Director, Lumio</span></div></figcaption>
+				</figure>
+			</div>
+		</div>
+	</div>
+
+	<div class="auth__main">
+		<div class="auth__box">
+			<a class="brand d-lg-none mb-4" href="index.html"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+			<h1 class="h2 mb-2">Log in to your account</h1>
+			<p class="text-muted mb-4">Don't have an account? <a href="register.html">Sign up for free</a></p>
+			<div class="d-grid gap-2 d-sm-flex mb-2">
+				<a class="btn btn-outline flex-fill" href="#"><i class="bi bi-google"></i> Google</a>
+				<a class="btn btn-outline flex-fill" href="#"><i class="bi bi-apple"></i> Apple</a>
+			</div>
+			<div class="divider-text">or with email</div>
+			<form data-demo-form>
+				<div class="mb-3"><label class="form-label" for="l-email">Email</label><input class="form-control" id="l-email" type="email" autocomplete="email" required><div class="invalid-feedback">Please enter your email.</div></div>
+				<div class="mb-3"><div class="d-flex justify-content-between"><label class="form-label" for="l-pass">Password</label><a class="small" href="forgot-password.html">Forgot password?</a></div><input class="form-control" id="l-pass" type="password" autocomplete="current-password" required><div class="invalid-feedback">Please enter your password.</div></div>
+				<div class="form-check mb-4"><input class="form-check-input" type="checkbox" id="l-remember"><label class="form-check-label" for="l-remember">Keep me logged in</label></div>
+				<button class="btn btn-primary btn-lg w-100" type="submit">Log In</button>
+				<div class="form-alert"><i class="bi bi-check2-circle"></i>Demo: you would now be logged in.</div>
+			</form>
+			<p class="form-note text-center mt-4 mb-0"><a href="index.html"><i class="bi bi-arrow-left"></i> Back to website</a></p>
+		</div>
+	</div>
+</section>
+
+</main>
+
+<div class="search-overlay" role="dialog" aria-label="Search" inert>
+	<button type="button" class="icon-btn search-close" aria-label="Close search"><i class="bi bi-x-lg"></i></button>
+	<form class="position-relative" action="blog-grid.html" role="search">
+		<label class="visually-hidden" for="site-search">Search</label>
+		<input id="site-search" type="search" name="s" placeholder="Type to search..." autocomplete="off">
+		<button class="search-submit" type="submit" aria-label="Submit search"><i class="bi bi-arrow-right"></i></button>
+		<div class="search-tags">Popular: <a href="services.html">Branding</a><a href="portfolio-grid-3.html">Web Design</a><a href="blog-grid.html">UI / UX</a><a href="pricing.html">Pricing</a></div>
+	</form>
+</div>
+
+<button type="button" class="to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+<script src="assets/vendor/jquery.min.js" defer></script>
+<script src="assets/vendor/bootstrap.bundle.min.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+
+</body>
+</html>

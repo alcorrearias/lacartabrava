@@ -1,0 +1,114 @@
+<main id="main">
+<section class="page-hero page-hero--left">
+	<span class="blob blob--1" aria-hidden="true"></span>
+	<span class="blob blob--2" aria-hidden="true"></span>
+	<div class="container">
+		<nav aria-label="Breadcrumb" class="reveal mb-4">
+			<ol class="breadcrumb">
+				<li class="breadcrumb-item"><a routerLink="/">Home</a></li>
+				<li class="breadcrumb-item"><a routerLink="/portfolio-grid-3">Portfolio</a></li>
+				<li class="breadcrumb-item active" aria-current="page">Lumio Gallery</li>
+			</ol>
+		</nav>
+		<h1 class="reveal delay-1">Lumio Gallery Website</h1>
+		<p class="reveal mb-0 delay-2">A calm, image-first website for a contemporary art gallery in Fitzroy.</p>
+	</div>
+</section>
+
+<section class="section">
+	<div class="container">
+		<dl class="project-info-row reveal mb-5">
+			<div><dt>Client</dt><dd>Lumio Gallery</dd></div>
+			<div><dt>Services</dt><dd>Web Design, Development</dd></div>
+			<div><dt>Year</dt><dd>2025</dd></div>
+			<div><dt>Website</dt><dd><a href="#">lumio.example <i class="bi bi-arrow-up-right"></i></a></dd></div>
+		</dl>
+
+		<div data-slider class="reveal reveal--zoom">
+			<div class="swiper gallery-swiper" data-swiper="gallery">
+				<div class="swiper-wrapper">
+					<div class="swiper-slide"><img src="/assets/img/portfolio/work-2.webp" width="1200" height="800" alt="Abstract artwork in a white room"></div>
+					<div class="swiper-slide"><img src="/assets/img/portfolio/work-5.webp" width="1200" height="1651" alt="White building against a blue sky" loading="lazy"></div>
+					<div class="swiper-slide"><img src="/assets/img/portfolio/work-3.webp" width="1200" height="900" alt="Cactus and books on a shelf" loading="lazy"></div>
+					<div class="swiper-slide"><img src="/assets/img/portfolio/work-7.webp" width="1200" height="900" alt="Frozen soap bubble" loading="lazy"></div>
+					<div class="swiper-slide"><img src="/assets/img/portfolio/work-12.webp" width="1200" height="800" alt="Geometric corridor" loading="lazy"></div>
+				</div>
+				<div class="position-absolute bottom-0 end-0 p-3 z-1 slider-nav">
+					<button type="button" class="slider-btn slider-prev" aria-label="Previous image"><i class="bi bi-chevron-left"></i></button>
+					<button type="button" class="slider-btn slider-next" aria-label="Next image"><i class="bi bi-chevron-right"></i></button>
+				</div>
+			</div>
+			<div class="swiper gallery-thumbs">
+				<div class="swiper-wrapper">
+					<div class="swiper-slide"><img src="/assets/img/portfolio/work-2.webp" width="1200" height="800" alt="" loading="lazy"></div>
+					<div class="swiper-slide"><img src="/assets/img/portfolio/work-5.webp" width="1200" height="1651" alt="" loading="lazy"></div>
+					<div class="swiper-slide"><img src="/assets/img/portfolio/work-3.webp" width="1200" height="900" alt="" loading="lazy"></div>
+					<div class="swiper-slide"><img src="/assets/img/portfolio/work-7.webp" width="1200" height="900" alt="" loading="lazy"></div>
+					<div class="swiper-slide"><img src="/assets/img/portfolio/work-12.webp" width="1200" height="800" alt="" loading="lazy"></div>
+				</div>
+			</div>
+		</div>
+
+		<div class="row g-5 mt-4">
+			<div class="col-lg-5">
+				<h2 class="section-title reveal">Letting the art speak first</h2>
+			</div>
+			<div class="col-lg-7 entry-content reveal delay-1">
+				<p class="lead">Lumio wanted a website that felt like walking into their gallery: quiet, bright and focused on the work.</p>
+				<p>We designed a minimal layout with plenty of white space, large images and simple navigation. Exhibitions, artists and events are easy to browse, and the team can publish a new show in minutes.</p>
+				<ul class="check-list mt-3">
+					<li><i class="bi bi-check2-circle"></i>Online bookings for openings and private tours</li>
+					<li><i class="bi bi-check2-circle"></i>Artist profiles with full-screen galleries</li>
+					<li><i class="bi bi-check2-circle"></i>Newsletter sign-up connected to their mailing tool</li>
+				</ul>
+			</div>
+		</div>
+
+		<div class="video-box my-5 reveal">
+			<img src="/assets/img/portfolio/work-8.webp" width="1200" height="800" alt="Design store interior with shelves" loading="lazy">
+		</div>
+		<nav class="project-nav" aria-label="Project navigation">
+			<a class="project-nav__link" routerLink="/portfolio-details-3"><small><i class="bi bi-arrow-left"></i> Previous</small><strong>Bloom Studio Rebrand</strong></a>
+			<a class="icon-btn" routerLink="/portfolio-grid-3" aria-label="All projects"><i class="bi bi-grid"></i></a>
+			<a class="project-nav__link project-nav__link--next" routerLink="/portfolio-details-2"><small>Next <i class="bi bi-arrow-right"></i></small><strong>Lumio Gallery Website</strong></a>
+		</nav>
+
+	</div>
+</section>
+
+<section class="section section--surface">
+	<div class="container">
+		<div class="section-head section-head--wide">
+			<div>
+				<span class="eyebrow reveal">More work</span>
+				<h2 class="section-title reveal mb-0 delay-1">Related projects</h2>
+			</div>
+			<a class="btn btn-outline reveal delay-2" routerLink="/portfolio-grid-3">All Projects <i class="bi bi-arrow-right"></i></a>
+		</div>
+		<div class="row g-4 works-grid">
+				<div class="col-md-6 col-lg-4 reveal delay-0" data-cat="web">
+					<a class="work work--caption" routerLink="/portfolio-details-2">
+						<div class="work__img"><img src="/assets/img/portfolio/work-2.webp" width="1200" height="800" alt="Lumio Gallery Website project" loading="lazy" decoding="async"></div>
+						<div class="work__info"><div><span class="work__cat">Web Design</span><h3 class="work__title">Lumio Gallery Website</h3></div><span class="work__arrow"><i class="bi bi-arrow-up-right"></i></span></div>
+					</a>
+				</div>
+
+				<div class="col-md-6 col-lg-4 reveal delay-1" data-cat="app">
+					<a class="work work--caption" routerLink="/portfolio-details">
+						<div class="work__img"><img src="/assets/img/portfolio/work-9.webp" width="1200" height="800" alt="Veloce Travel App project" loading="lazy" decoding="async"></div>
+						<div class="work__info"><div><span class="work__cat">Mobile App</span><h3 class="work__title">Veloce Travel App</h3></div><span class="work__arrow"><i class="bi bi-arrow-up-right"></i></span></div>
+					</a>
+				</div>
+
+				<div class="col-md-6 col-lg-4 reveal delay-2" data-cat="branding">
+					<a class="work work--caption" routerLink="/portfolio-details-3">
+						<div class="work__img"><img src="/assets/img/portfolio/work-8.webp" width="1200" height="800" alt="Do Design Store project" loading="lazy" decoding="async"></div>
+						<div class="work__info"><div><span class="work__cat">Branding</span><h3 class="work__title">Do Design Store</h3></div><span class="work__arrow"><i class="bi bi-arrow-up-right"></i></span></div>
+					</a>
+				</div>
+
+		</div>
+	</div>
+</section>
+
+</main>

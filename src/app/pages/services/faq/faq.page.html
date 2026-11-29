@@ -1,0 +1,104 @@
+<main id="main">
+<section class="page-hero ">
+	<span class="blob blob--1" aria-hidden="true"></span>
+	<span class="blob blob--2" aria-hidden="true"></span>
+	<span class="deco-ring" aria-hidden="true"></span>
+	<div class="container">
+		<span class="eyebrow reveal">Help centre</span>
+		<h1 class="reveal delay-1">Frequently Asked Questions</h1>
+		<p class="reveal delay-2">Quick answers about projects, pricing and support. Can't find yours? Just ask.</p>
+		<nav aria-label="Breadcrumb" class="reveal delay-3">
+			<ol class="breadcrumb">
+				<li class="breadcrumb-item"><a routerLink="/">Home</a></li>
+				<li class="breadcrumb-item"><a routerLink="/about">Pages</a></li>
+				<li class="breadcrumb-item active" aria-current="page">FAQ</li>
+			</ol>
+		</nav>
+	</div>
+</section>
+
+<h2 class="visually-hidden">Questions and answers</h2>
+
+<section class="section">
+	<div class="container">
+		<div class="row g-5">
+			<div class="col-lg-4">
+				<div class="sticky-side">
+					<ul class="nav nav-pills flex-lg-column gap-2 reveal" role="tablist">
+						<li class="nav-item" role="none"><button class="nav-link active w-100 text-start" data-bs-toggle="pill" data-bs-target="#faq-general" type="button" role="tab" aria-controls="faq-general" aria-selected="true"><i class="bi bi-info-circle me-2"></i>General</button></li>
+						<li class="nav-item" role="none"><button class="nav-link w-100 text-start" data-bs-toggle="pill" data-bs-target="#faq-billing" type="button" role="tab" aria-controls="faq-billing" aria-selected="false"><i class="bi bi-credit-card me-2"></i>Pricing &amp; Billing</button></li>
+						<li class="nav-item" role="none"><button class="nav-link w-100 text-start" data-bs-toggle="pill" data-bs-target="#faq-support" type="button" role="tab" aria-controls="faq-support" aria-selected="false"><i class="bi bi-life-preserver me-2"></i>Support</button></li>
+					</ul>
+					<div class="widget widget-cta mt-4 reveal">
+						<span class="blob blob--1" aria-hidden="true"></span>
+						<span class="icon-box icon-box--accent mb-3"><i class="bi bi-chat-dots"></i></span>
+						<h3>Still have questions?</h3>
+						<p>Our team usually replies within a few hours.</p>
+						<a class="btn btn-accent w-100" routerLink="/contact">Contact Us</a>
+					</div>
+				</div>
+			</div>
+			<div class="col-lg-8">
+				<div class="tab-content">
+					<div class="tab-pane fade show active" id="faq-general" role="tabpanel">
+				<div class="accordion faq" id="faqA">
+					<div class="accordion-item reveal">
+						<h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqA-1" aria-expanded="true" aria-controls="faqA-1">How long does a typical project take?</button></h3>
+						<div id="faqA-1" class="accordion-collapse collapse show" data-bs-parent="#faqA"><div class="accordion-body">Most websites take 4 to 8 weeks from kick-off to launch. Brand identity projects usually take 3 to 5 weeks. We share a clear timeline before we start.</div></div>
+					</div>
+					<div class="accordion-item reveal delay-1">
+						<h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqA-2" aria-expanded="false" aria-controls="faqA-2">How much does a website cost?</button></h3>
+						<div id="faqA-2" class="accordion-collapse collapse" data-bs-parent="#faqA"><div class="accordion-body">Our plans start at $29 per month, and custom projects are quoted after a free discovery call. You always get a fixed price, with no surprise bills.</div></div>
+					</div>
+					<div class="accordion-item reveal delay-2">
+						<h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqA-3" aria-expanded="false" aria-controls="faqA-3">Can I update the website myself?</button></h3>
+						<div id="faqA-3" class="accordion-collapse collapse" data-bs-parent="#faqA"><div class="accordion-body">Yes. We build on easy-to-use platforms and give your team a short training session, so you can edit pages, posts and images without help.</div></div>
+					</div>
+					<div class="accordion-item reveal delay-3">
+						<h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqA-4" aria-expanded="false" aria-controls="faqA-4">Do you work with clients outside Australia?</button></h3>
+						<div id="faqA-4" class="accordion-collapse collapse" data-bs-parent="#faqA"><div class="accordion-body">Absolutely. About a third of our clients are overseas. We work across time zones with video calls, shared boards and weekly updates.</div></div>
+					</div>
+					<div class="accordion-item reveal delay-4">
+						<h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqA-5" aria-expanded="false" aria-controls="faqA-5">What happens after launch?</button></h3>
+						<div id="faqA-5" class="accordion-collapse collapse" data-bs-parent="#faqA"><div class="accordion-body">Every project includes 30 days of free support. After that you can choose a care plan for updates, backups, security checks and small changes.</div></div>
+					</div>
+				</div>
+
+					</div>
+					<div class="tab-pane fade" id="faq-billing" role="tabpanel">
+						<div class="accordion faq" id="faqB">
+							<div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqB-1" aria-expanded="true" aria-controls="faqB-1">Which payment methods do you accept?</button></h3><div id="faqB-1" class="accordion-collapse collapse show" data-bs-parent="#faqB"><div class="accordion-body">We accept all major credit cards, bank transfer and PayPal. Invoices are sent in USD.</div></div></div>
+							<div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqB-2" aria-expanded="false" aria-controls="faqB-2">Do you offer payment plans?</button></h3><div id="faqB-2" class="accordion-collapse collapse" data-bs-parent="#faqB"><div class="accordion-body">Yes. Larger projects are split into milestones, so you pay as the work progresses.</div></div></div>
+							<div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqB-3" aria-expanded="false" aria-controls="faqB-3">Can I cancel my plan?</button></h3><div id="faqB-3" class="accordion-collapse collapse" data-bs-parent="#faqB"><div class="accordion-body">Monthly plans can be cancelled any time. Yearly plans can be cancelled at the end of the billing year.</div></div></div>
+						</div>
+					</div>
+					<div class="tab-pane fade" id="faq-support" role="tabpanel">
+						<div class="accordion faq" id="faqC">
+							<div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqC-1" aria-expanded="true" aria-controls="faqC-1">How do I contact support?</button></h3><div id="faqC-1" class="accordion-collapse collapse show" data-bs-parent="#faqC"><div class="accordion-body">Email us at hello&#64;simply.example or call +61&nbsp;3&nbsp;9000&nbsp;0000, Monday to Friday, 9 am to 5:30 pm (Melbourne time).</div></div></div>
+							<div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqC-2" aria-expanded="false" aria-controls="faqC-2">How fast do you reply?</button></h3><div id="faqC-2" class="accordion-collapse collapse" data-bs-parent="#faqC"><div class="accordion-body">Most messages are answered within four working hours. Priority plans get a reply within one hour.</div></div></div>
+							<div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqC-3" aria-expanded="false" aria-controls="faqC-3">Do you offer training?</button></h3><div id="faqC-3" class="accordion-collapse collapse" data-bs-parent="#faqC"><div class="accordion-body">Every launch includes a recorded training session, and we're happy to run extra sessions for new team members.</div></div></div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="py-5">
+	<div class="container">
+		<div class="cta-box reveal reveal--zoom">
+			<span class="blob blob--1" aria-hidden="true"></span>
+			<span class="blob blob--2" aria-hidden="true"></span>
+			<span class="eyebrow">Let's work together</span>
+			<h2 class="cta-title">Have a project in mind? <em>Let's talk.</em></h2>
+			<p class="mx-auto mb-4 mw-520">Tell us about your idea and we'll get back to you within 24 hours with a free plan and quote.</p>
+			<div class="d-flex flex-wrap justify-content-center gap-3">
+				<a class="btn btn-accent btn-lg" routerLink="/contact">Start a Project <i class="bi bi-arrow-right"></i></a>
+				<a class="btn btn-light-ghost btn-lg" routerLink="/contact"><i class="bi bi-telephone"></i> Book a Call</a>
+			</div>
+		</div>
+	</div>
+</section>
+
+</main>

@@ -1,0 +1,119 @@
+<main id="main">
+<section class="page-hero ">
+	<span class="blob blob--1" aria-hidden="true"></span>
+	<span class="blob blob--2" aria-hidden="true"></span>
+	<span class="deco-ring" aria-hidden="true"></span>
+	<div class="container">
+		<span class="eyebrow reveal">Elements</span>
+		<h1 class="reveal delay-1">Icon Boxes</h1>
+		<p class="reveal delay-2">Feature cards, service cards, icon grids and the bento layout.</p>
+		<nav aria-label="Breadcrumb" class="reveal delay-3">
+			<ol class="breadcrumb">
+				<li class="breadcrumb-item"><a routerLink="/">Home</a></li>
+				<li class="breadcrumb-item"><a routerLink="/elements">Elements</a></li>
+				<li class="breadcrumb-item active" aria-current="page">Icon Boxes</li>
+			</ol>
+		</nav>
+	</div>
+</section>
+
+<section class="section">
+	<div class="container">
+		<nav class="el-nav reveal" aria-label="Elements">
+			<a class="el-nav__link active" data-nav="elements" aria-current="page" routerLink="/elements"><i class="bi bi-grid"></i>All</a>
+			<a class="el-nav__link" data-nav="elements-typography" routerLink="/elements-typography">Typography</a>
+			<a class="el-nav__link" data-nav="elements-buttons" routerLink="/elements-buttons">Buttons</a>
+			<a class="el-nav__link" data-nav="elements-forms" routerLink="/elements-forms">Forms</a>
+			<a class="el-nav__link active" data-nav="elements-icon-boxes" aria-current="page" routerLink="/elements-icon-boxes">Icon Boxes</a>
+			<a class="el-nav__link" data-nav="elements-tabs" routerLink="/elements-tabs">Tabs &amp; Accordions</a>
+			<a class="el-nav__link" data-nav="elements-counters" routerLink="/elements-counters">Counters</a>
+			<a class="el-nav__link" data-nav="elements-pricing" routerLink="/elements-pricing">Pricing</a>
+			<a class="el-nav__link" data-nav="elements-testimonials" routerLink="/elements-testimonials">Testimonials</a>
+			<a class="el-nav__link" data-nav="elements-team" routerLink="/elements-team">Team</a>
+			<a class="el-nav__link" data-nav="elements-alerts" routerLink="/elements-alerts">Alerts &amp; Modals</a>
+			<a class="el-nav__link" data-nav="elements-cta" routerLink="/elements-cta">Call to Action</a>
+		</nav>
+
+		<div class="el-head reveal"><h2>Feature cards</h2><p>.feature-card and .feature-card--active</p></div>
+
+		<div class="row g-4">
+			<div class="col-md-4 reveal"><div class="feature-card"><span class="icon-box"><i class="bi bi-bullseye"></i></span><div><h3>Strategy</h3><p>Clear goals and a plan to reach them.</p></div></div></div>
+			<div class="col-md-4 reveal delay-1"><div class="feature-card feature-card--active"><span class="icon-box"><i class="bi bi-pie-chart"></i></span><div><h3>Planning</h3><p>Budgets and forecasts that make sense.</p></div></div></div>
+			<div class="col-md-4 reveal delay-2"><div class="feature-card"><span class="icon-box"><i class="bi bi-rocket-takeoff"></i></span><div><h3>Growth</h3><p>Campaigns that bring in customers.</p></div></div></div>
+		</div>
+		<div class="el-head reveal"><h2>Service cards</h2><p>.service-card fills with colour on hover</p></div>
+
+		<div class="row g-4">
+			<div class="col-md-6 col-lg-3 reveal"><div class="service-card"><span class="icon-box"><i class="bi bi-palette2"></i></span><h3>Branding</h3><p>Logos and visual systems.</p><a class="link-arrow" routerLink="/service-details">Learn more<span class="visually-hidden"> about Branding</span> <i class="bi bi-arrow-up-right"></i></a></div></div>
+			<div class="col-md-6 col-lg-3 reveal delay-1"><div class="service-card"><span class="icon-box"><i class="bi bi-code-slash"></i></span><h3>Development</h3><p>Fast, secure websites.</p><a class="link-arrow" routerLink="/service-details">Learn more<span class="visually-hidden"> about Development</span> <i class="bi bi-arrow-up-right"></i></a></div></div>
+			<div class="col-md-6 col-lg-3 reveal delay-2"><div class="service-card"><span class="icon-box"><i class="bi bi-phone"></i></span><h3>Mobile Apps</h3><p>Native-feeling apps.</p><a class="link-arrow" routerLink="/service-details">Learn more<span class="visually-hidden"> about Mobile Apps</span> <i class="bi bi-arrow-up-right"></i></a></div></div>
+			<div class="col-md-6 col-lg-3 reveal delay-3"><div class="service-card"><span class="icon-box"><i class="bi bi-megaphone"></i></span><h3>Marketing</h3><p>SEO and social campaigns.</p><a class="link-arrow" routerLink="/service-details">Learn more<span class="visually-hidden"> about Marketing</span> <i class="bi bi-arrow-up-right"></i></a></div></div>
+		</div>
+		<div class="el-head reveal"><h2>Icon grid</h2><p>.icon-grid with border lines</p></div>
+
+		<div class="icon-grid">
+			<div class="icon-grid__item reveal"><i class="bi bi-search"></i><h3>SEO Audit</h3><p>Find what holds you back.</p></div>
+			<div class="icon-grid__item reveal delay-1"><i class="bi bi-universal-access"></i><h3>Accessibility</h3><p>Usable for everyone.</p></div>
+			<div class="icon-grid__item reveal delay-2"><i class="bi bi-speedometer2"></i><h3>Speed</h3><p>Faster pages, better rankings.</p></div>
+			<div class="icon-grid__item reveal delay-3"><i class="bi bi-shield-lock"></i><h3>Security</h3><p>Updates and backups.</p></div>
+		</div>
+		<div class="el-head reveal"><h2>Bento grid</h2><p>.bento with mixed card sizes</p></div>
+
+		<div class="bento">
+			<article class="bento-card bento-card--feature reveal">
+				<span class="bento-card__num">01</span>
+				<span class="icon-box"><svg class="duo-icon" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><path class="duo-icon__fill" d="M16 11.5a3.5 3.5 0 1 1 0 7a3.5 3.5 0 0 1 0-7z"/><path d="M16 4l9 9.5L16 28 7 13.5z"/><path d="M16 18.5V28"/></svg></span>
+				<h3>Brand Identity &amp; Strategy</h3>
+				<p>Logos, visual systems and brand voice built on real research, so your brand looks and feels right everywhere.</p>
+				<ul class="tag-list"><li>Logo</li><li>Guidelines</li><li>Naming</li><li>Packaging</li></ul>
+				<a class="link-arrow" routerLink="/service-details">Explore service<span class="visually-hidden"> about Brand Identity &amp; Strategy</span> <i class="bi bi-arrow-up-right"></i></a>
+			</article>
+			<article class="bento-card reveal delay-1">
+				<span class="bento-card__num">02</span>
+				<span class="icon-box"><svg class="duo-icon" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><path class="duo-icon__fill" d="M9 16.5h7a1.5 1.5 0 0 1 1.5 1.5v4a1.5 1.5 0 0 1-1.5 1.5H9A1.5 1.5 0 0 1 7.5 22v-4A1.5 1.5 0 0 1 9 16.5z"/><rect x="4" y="6" width="24" height="20" rx="3"/><path d="M4 12h24M21 17h3M21 21h3"/></svg></span>
+				<h3>UI / UX Design</h3>
+				<p>Clear, beautiful interfaces that turn visitors into customers.</p>
+				<a class="link-arrow" routerLink="/service-details">Learn more<span class="visually-hidden"> about UI / UX Design</span> <i class="bi bi-arrow-up-right"></i></a>
+			</article>
+			<article class="bento-card reveal delay-2">
+				<span class="bento-card__num">03</span>
+				<span class="icon-box icon-box--accent"><svg class="duo-icon" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><path class="duo-icon__fill" d="M16 12.5l3.5 3.5-3.5 3.5-3.5-3.5z"/><path d="M11 9l-7 7 7 7M21 9l7 7-7 7"/></svg></span>
+				<h3>Web Development</h3>
+				<p>Fast, secure websites and custom builds that scale with you.</p>
+				<a class="link-arrow" routerLink="/service-details">Learn more<span class="visually-hidden"> about Web Development</span> <i class="bi bi-arrow-up-right"></i></a>
+			</article>
+			<article class="bento-card reveal delay-1">
+				<span class="bento-card__num">04</span>
+				<span class="icon-box icon-box--accent"><svg class="duo-icon" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><path class="duo-icon__fill" d="M5 12.5h5v7H5z"/><path d="M10 12.5l11-6v19l-11-6zM5 12.5h5v7H5zM8 19.5l2 6h3l-1.5-6M25 12.5a4.5 4.5 0 0 1 0 7"/></svg></span>
+				<h3>Digital Marketing</h3>
+				<p>SEO, social and paid campaigns that bring the right people in.</p>
+				<a class="link-arrow" routerLink="/service-details">Learn more<span class="visually-hidden"> about Digital Marketing</span> <i class="bi bi-arrow-up-right"></i></a>
+			</article>
+			<article class="bento-card reveal delay-2">
+				<span class="bento-card__num">05</span>
+				<span class="icon-box"><svg class="duo-icon" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><path class="duo-icon__fill" d="M13 8h6a1.5 1.5 0 0 1 1.5 1.5v8a1.5 1.5 0 0 1-1.5 1.5h-6a1.5 1.5 0 0 1-1.5-1.5v-8A1.5 1.5 0 0 1 13 8z"/><rect x="8.5" y="3.5" width="15" height="25" rx="3.5"/><path d="M14 24h4"/></svg></span>
+				<h3>Mobile Apps</h3>
+				<p>iOS and Android apps with smooth, native-feeling experiences.</p>
+				<a class="link-arrow" routerLink="/service-details">Learn more<span class="visually-hidden"> about Mobile Apps</span> <i class="bi bi-arrow-up-right"></i></a>
+			</article>
+			<article class="bento-card bento-card--wide reveal">
+				<span class="icon-box"><svg class="duo-icon" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><path class="duo-icon__fill" d="M16 15a3 3 0 1 1 0 6a3 3 0 0 1 0-6z"/><rect x="4" y="10" width="24" height="16" rx="3"/><path d="M11 10l2-3.5h6L21 10"/><circle cx="16" cy="18" r="5.5"/><path d="M23.5 14h.01"/></svg></span>
+				<div>
+					<h3>Content &amp; Photography</h3>
+					<p>Photos, video and copy that tell your story the way it deserves to be told.</p>
+				</div>
+				<a class="btn btn-outline ms-md-auto flex-shrink-0" routerLink="/services">All Services <i class="bi bi-arrow-right"></i></a>
+			</article>
+			<article class="bento-card reveal delay-1">
+				<span class="bento-card__num">07</span>
+				<span class="icon-box icon-box--accent"><svg class="duo-icon" viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><path class="duo-icon__fill" d="M5 21h4v6H5zM12.5 17h4v10h-4zM20 13h4v14h-4z"/><path d="M5 15l7-6 5 4 10-8M21 5h6v6"/></svg></span>
+				<h3>Growth Consulting</h3>
+				<p>Data-driven plans to grow revenue month after month.</p>
+				<a class="link-arrow" routerLink="/service-details">Learn more<span class="visually-hidden"> about Growth Consulting</span> <i class="bi bi-arrow-up-right"></i></a>
+			</article>
+		</div>
+
+	</div>
+</section>
+
+</main>

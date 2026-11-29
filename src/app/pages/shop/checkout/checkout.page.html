@@ -1,0 +1,92 @@
+<main id="main">
+<section class="shop-hero">
+	<div class="container">
+		<nav aria-label="Breadcrumb">
+			<ol class="breadcrumb">
+				<li class="breadcrumb-item"><a routerLink="/shop-home">Store</a></li>
+				<li class="breadcrumb-item"><a routerLink="/cart">Cart</a></li>
+				<li class="breadcrumb-item active" aria-current="page">Checkout</li>
+			</ol>
+		</nav>
+		<h1>Checkout</h1>
+		
+	</div>
+</section>
+
+<section class="section-sm">
+	<div class="container">
+		<ol class="checkout-steps">
+			<li class="is-done"><span><i class="bi bi-check-lg"></i></span>Shopping Cart</li>
+			<li class="is-active"><span>2</span>Checkout</li>
+			<li><span>3</span>Order Complete</li>
+		</ol>
+		<div class="checkout-notice"><i class="bi bi-person-circle"></i>Returning customer? <a routerLink="/account-login">Click here to log in</a></div>
+		<form class="row g-5" action="/order-received" data-checkout-form novalidate>
+			<div class="col-lg-7">
+				<div class="card-s h-auto">
+					<h2 class="h4 mb-4">Billing details</h2>
+					<div class="row g-3">
+						<div class="col-sm-6"><label class="form-label" for="b-first">First name *</label><input class="form-control" id="b-first" type="text" autocomplete="given-name" required><div class="invalid-feedback">Required.</div></div>
+						<div class="col-sm-6"><label class="form-label" for="b-last">Last name *</label><input class="form-control" id="b-last" type="text" autocomplete="family-name" required><div class="invalid-feedback">Required.</div></div>
+						<div class="col-12"><label class="form-label" for="b-company">Company (optional)</label><input class="form-control" id="b-company" type="text" autocomplete="organization"></div>
+						<div class="col-12"><label class="form-label" for="b-country">Country *</label><select class="form-select" id="b-country" autocomplete="country-name"><option>Australia</option><option>New Zealand</option><option>United Kingdom</option><option>United States</option><option>Canada</option></select></div>
+						<div class="col-12"><label class="form-label" for="b-address">Street address *</label><input class="form-control mb-2" id="b-address" type="text" placeholder="House number and street name" autocomplete="address-line1" required><label class="visually-hidden" for="b-address2">Unit, apartment or suite</label><input class="form-control" id="b-address2" type="text" placeholder="Unit, apartment or suite (optional)" autocomplete="address-line2"></div>
+						<div class="col-sm-5"><label class="form-label" for="b-city">Suburb / City *</label><input class="form-control" id="b-city" type="text" autocomplete="address-level2" required><div class="invalid-feedback">Required.</div></div>
+						<div class="col-sm-4"><label class="form-label" for="b-state">State *</label><select class="form-select" id="b-state" autocomplete="address-level1"><option>Victoria</option><option>New South Wales</option><option>Queensland</option><option>Western Australia</option><option>South Australia</option><option>Tasmania</option><option>ACT</option><option>Northern Territory</option></select></div>
+						<div class="col-sm-3"><label class="form-label" for="b-post">Postcode *</label><input class="form-control" id="b-post" type="text" inputmode="numeric" autocomplete="postal-code" required><div class="invalid-feedback">Required.</div></div>
+						<div class="col-sm-6"><label class="form-label" for="b-phone">Phone *</label><input class="form-control" id="b-phone" type="tel" autocomplete="tel" required><div class="invalid-feedback">Required.</div></div>
+						<div class="col-sm-6"><label class="form-label" for="b-email">Email address *</label><input class="form-control" id="b-email" type="email" autocomplete="email" required><div class="invalid-feedback">Please enter a valid email.</div></div>
+						<div class="col-12"><div class="form-check"><input class="form-check-input" type="checkbox" id="b-account"><label class="form-check-label" for="b-account">Create an account for faster checkout next time</label></div></div>
+					</div>
+				</div>
+				<div class="card-s h-auto mt-4">
+					<div class="form-check form-switch fs-5 mb-0"><input class="form-check-input" type="checkbox" role="switch" id="shipDiff" data-bs-toggle="collapse" data-bs-target="#shipFields" aria-expanded="false" aria-controls="shipFields"><label class="form-check-label h-font fw-bold" for="shipDiff">Ship to a different address?</label></div>
+					<div class="collapse" id="shipFields">
+						<div class="row g-3 pt-4">
+							<div class="col-sm-6"><label class="form-label" for="s-first">First name</label><input class="form-control" id="s-first" type="text"></div>
+							<div class="col-sm-6"><label class="form-label" for="s-last">Last name</label><input class="form-control" id="s-last" type="text"></div>
+							<div class="col-12"><label class="form-label" for="s-address">Street address</label><input class="form-control" id="s-address" type="text"></div>
+							<div class="col-sm-6"><label class="form-label" for="s-city">Suburb / City</label><input class="form-control" id="s-city" type="text"></div>
+							<div class="col-sm-6"><label class="form-label" for="s-post">Postcode</label><input class="form-control" id="s-post" type="text"></div>
+						</div>
+					</div>
+					<div class="mt-4"><label class="form-label" for="o-notes">Order notes (optional)</label><textarea class="form-control" id="o-notes" rows="3" placeholder="Notes about your order, e.g. special delivery instructions."></textarea></div>
+				</div>
+			</div>
+			<div class="col-lg-5">
+				<div class="order-box sticky-side">
+					<h2 class="h4 mb-4">Your order</h2>
+					<ul class="review-items">
+						<li><span class="review-items__img"><img src="/assets/img/shop/product-3.webp" width="64" height="64" alt="" loading="lazy"><b>1</b></span><span>Studio Monitor Headphones<small>Black</small></span><strong>$149.00</strong></li>
+						<li><span class="review-items__img"><img src="/assets/img/shop/product-5.webp" width="64" height="64" alt="" loading="lazy"><b>1</b></span><span>Trail Canvas Backpack<small>Mustard / 24 L</small></span><strong>$129.00</strong></li>
+						<li><span class="review-items__img"><img src="/assets/img/shop/product-10.webp" width="64" height="64" alt="" loading="lazy"><b>2</b></span><span>Never Settle Mug<small>Speckled black</small></span><strong>$44.00</strong></li>
+					</ul>
+					<div class="order-line"><span>Subtotal</span><strong>$322.00</strong></div>
+					<div class="order-line"><span>Shipping</span><strong>Free</strong></div>
+					<div class="order-line"><span>Tax (incl.)</span><strong>$29.27</strong></div>
+					<div class="order-line order-line--total"><span>Total</span><strong>$322.00</strong></div>
+					<h3 class="h6 mt-4 mb-3">Payment method</h3>
+					<div class="pay-methods" data-pay-methods>
+						<label class="pay-method is-active"><input class="form-check-input" type="radio" name="pay" checked> <span><strong>Credit or debit card</strong><i class="bi bi-credit-card-2-front"></i></span></label>
+						<div class="pay-detail" data-pay-detail>
+							<div class="row g-2">
+								<div class="col-12"><label class="visually-hidden" for="card-no">Card number</label><input class="form-control" id="card-no" type="text" inputmode="numeric" placeholder="Card number" autocomplete="cc-number"></div>
+								<div class="col-6"><label class="visually-hidden" for="card-exp">Expiry</label><input class="form-control" id="card-exp" type="text" placeholder="MM / YY" autocomplete="cc-exp"></div>
+								<div class="col-6"><label class="visually-hidden" for="card-cvc">CVC</label><input class="form-control" id="card-cvc" type="text" inputmode="numeric" placeholder="CVC" autocomplete="cc-csc"></div>
+							</div>
+						</div>
+						<label class="pay-method"><input class="form-check-input" type="radio" name="pay"> <span><strong>PayPal</strong><i class="bi bi-paypal"></i></span></label>
+						<div class="pay-detail" data-pay-detail hidden><p class="mb-0 small">You'll be sent to PayPal to finish your payment safely.</p></div>
+						<label class="pay-method"><input class="form-check-input" type="radio" name="pay"> <span><strong>Direct bank transfer</strong><i class="bi bi-bank"></i></span></label>
+						<div class="pay-detail" data-pay-detail hidden><p class="mb-0 small">Use your order number as the payment reference. We ship once the money arrives.</p></div>
+					</div>
+					<div class="form-check mt-3"><input class="form-check-input" type="checkbox" id="terms" required><label class="form-check-label" for="terms">I have read and agree to the <a routerLink="/terms">terms and conditions</a> *</label><div class="invalid-feedback">Please accept the terms.</div></div>
+					<button class="btn btn-primary btn-lg w-100 mt-4" type="submit"><i class="bi bi-lock"></i> Place Order</button>
+					<p class="form-note text-center mt-3 mb-0">Demo only: no payment is taken.</p>
+				</div>
+			</div>
+		</form>
+	</div>
+</section>
+
+</main>

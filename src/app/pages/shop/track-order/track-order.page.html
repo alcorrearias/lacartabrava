@@ -1,0 +1,54 @@
+<main id="main">
+<section class="shop-hero">
+	<div class="container">
+		<nav aria-label="Breadcrumb">
+			<ol class="breadcrumb">
+				<li class="breadcrumb-item"><a routerLink="/shop-home">Store</a></li>
+				
+				<li class="breadcrumb-item active" aria-current="page">Track Order</li>
+			</ol>
+		</nav>
+		<h1>Track Your Order</h1>
+		<p>Enter your order number and email to see where your parcel is.</p>
+	</div>
+</section>
+
+<section class="section-sm">
+	<div class="container container-narrow">
+		<form class="card-s h-auto mb-5" data-demo-form>
+			<div class="row g-3 align-items-end">
+				<div class="col-md-5"><label class="form-label" for="tr-order">Order ID</label><input class="form-control" id="tr-order" type="text" placeholder="e.g. 10482" required></div>
+				<div class="col-md-5"><label class="form-label" for="tr-email">Billing email</label><input class="form-control" id="tr-email" type="email" placeholder="you&#64;example.com" required></div>
+				<div class="col-md-2"><button class="btn btn-primary w-100" type="submit">Track</button></div>
+			</div>
+			<div class="form-alert"><i class="bi bi-check2-circle"></i>Order found. See the status below.</div>
+		</form>
+
+		<div class="card-s">
+			<div class="d-flex flex-wrap justify-content-between gap-3 mb-4">
+				<div><small class="text-muted">Order</small><h2 class="h4 mb-0">#10482</h2></div>
+				<div><small class="text-muted">Estimated delivery</small><h2 class="h4 mb-0 text-primary">Friday, Nov 7</h2></div>
+				<div><small class="text-muted">Carrier</small><h2 class="h4 mb-0">Australia Post</h2></div>
+			</div>
+			<ol class="track-timeline">
+				<li class="is-done"><span class="track-dot"><i class="bi bi-check-lg"></i></span><div><strong>Order placed</strong><small>Nov 4, 2026 &middot; 10:24 am</small></div></li>
+				<li class="is-done"><span class="track-dot"><i class="bi bi-check-lg"></i></span><div><strong>Packed in our Melbourne studio</strong><small>Nov 4, 2026 &middot; 3:10 pm</small></div></li>
+				<li class="is-current"><span class="track-dot"><i class="bi bi-truck"></i></span><div><strong>On the way</strong><small>In transit to Fitzroy VIC</small></div></li>
+				<li><span class="track-dot"><i class="bi bi-house"></i></span><div><strong>Delivered</strong><small>Expected Nov 7</small></div></li>
+			</ol>
+		</div>
+	</div>
+</section>
+
+<section class="shop-features">
+	<div class="container">
+		<div class="row g-4">
+			<div class="col-6 col-lg-3"><div class="shop-feature"><i class="bi bi-truck"></i><div><strong>Free shipping</strong><span>On orders over $99</span></div></div></div>
+			<div class="col-6 col-lg-3"><div class="shop-feature"><i class="bi bi-arrow-repeat"></i><div><strong>30-day returns</strong><span>No questions asked</span></div></div></div>
+			<div class="col-6 col-lg-3"><div class="shop-feature"><i class="bi bi-shield-lock"></i><div><strong>Secure payment</strong><span>Cards, PayPal &amp; more</span></div></div></div>
+			<div class="col-6 col-lg-3"><div class="shop-feature"><i class="bi bi-headset"></i><div><strong>Friendly support</strong><span>Mon - Fri, 9 am - 5 pm</span></div></div></div>
+		</div>
+	</div>
+</section>
+
+</main>

@@ -1,0 +1,101 @@
+<main id="main">
+<section class="shop-hero">
+	<div class="container">
+		<nav aria-label="Breadcrumb">
+			<ol class="breadcrumb">
+				<li class="breadcrumb-item"><a routerLink="/shop-home">Store</a></li>
+				<li class="breadcrumb-item active" aria-current="page">My Account</li>
+			</ol>
+		</nav>
+		<h1>My Account</h1>
+	</div>
+</section>
+
+<section class="section-sm">
+	<div class="container">
+		<div class="row g-5">
+			<div class="col-lg-3">
+				<div class="account-nav">
+					<div class="account-user">
+						<img src="/assets/img/team/team-2.webp" width="56" height="56" alt="">
+						<div>
+							<strong>{{ displayName() }}</strong>
+							<small>{{ supabase.isAuthenticated() ? userEmail() : 'Member since 2024' }}</small>
+						</div>
+					</div>
+					<div class="nav flex-column" role="tablist" aria-orientation="vertical">
+						<button class="nav-link active" data-bs-toggle="tab" data-bs-target="#acc-dash" type="button" role="tab" aria-controls="acc-dash" aria-selected="true"><i class="bi bi-grid"></i>Dashboard</button>
+						<button class="nav-link" data-bs-toggle="tab" data-bs-target="#acc-orders" type="button" role="tab" aria-controls="acc-orders" aria-selected="false"><i class="bi bi-bag"></i>Orders</button>
+						<button class="nav-link" data-bs-toggle="tab" data-bs-target="#acc-downloads" type="button" role="tab" aria-controls="acc-downloads" aria-selected="false"><i class="bi bi-download"></i>Downloads</button>
+						<button class="nav-link" data-bs-toggle="tab" data-bs-target="#acc-address" type="button" role="tab" aria-controls="acc-address" aria-selected="false"><i class="bi bi-geo-alt"></i>Addresses</button>
+						<button class="nav-link" data-bs-toggle="tab" data-bs-target="#acc-details" type="button" role="tab" aria-controls="acc-details" aria-selected="false"><i class="bi bi-person"></i>Account Details</button>
+						<a class="nav-link" routerLink="/wishlist"><i class="bi bi-heart"></i>Wishlist</a>
+						<button class="nav-link text-start" type="button" (click)="onSignOut()"><i class="bi bi-box-arrow-right"></i>Log Out</button>
+					</div>
+				</div>
+			</div>
+			<div class="col-lg-9">
+				<div class="tab-content">
+					<div class="tab-pane fade show active" id="acc-dash" role="tabpanel" tabindex="0">
+						<div class="card-s h-auto mb-4">
+							<h2 class="h3">Hello, {{ displayName() }} <span aria-hidden="true">&#128075;</span></h2>
+							<p class="mb-0">From your account dashboard you can view your recent orders, manage your shipping and billing addresses, and edit your password and account details.</p>
+						</div>
+						<div class="row g-4">
+							<div class="col-sm-4"><div class="result-card"><strong>12</strong>Total orders</div></div>
+							<div class="col-sm-4"><div class="result-card"><strong>3</strong>Wishlist items</div></div>
+							<div class="col-sm-4"><div class="result-card"><strong>$84</strong>Store credit</div></div>
+						</div>
+					</div>
+					<div class="tab-pane fade" id="acc-orders" role="tabpanel" tabindex="0">
+						<div class="card-s p-0 overflow-hidden">
+							<div class="table-responsive">
+								<table class="table compare-table align-middle mb-0">
+									<thead><tr><th scope="col">Order</th><th scope="col">Date</th><th scope="col">Status</th><th scope="col">Total</th><th scope="col"><span class="visually-hidden">Actions</span></th></tr></thead>
+									<tbody>
+										<tr><td><strong>#10482</strong></td><td>Nov 4, 2026</td><td><span class="status status--processing">Processing</span></td><td>$322.00 for 4 items</td><td class="text-end"><a class="btn btn-outline btn-sm" routerLink="/order-received">View</a></td></tr>
+										<tr><td><strong>#10391</strong></td><td>Oct 12, 2026</td><td><span class="status status--done">Completed</span></td><td>$189.00 for 1 item</td><td class="text-end"><a class="btn btn-outline btn-sm" routerLink="/order-received">View</a></td></tr>
+										<tr><td><strong>#10227</strong></td><td>Aug 30, 2026</td><td><span class="status status--done">Completed</span></td><td>$58.00 for 3 items</td><td class="text-end"><a class="btn btn-outline btn-sm" routerLink="/order-received">View</a></td></tr>
+										<tr><td><strong>#10102</strong></td><td>Jul 2, 2026</td><td><span class="status status--cancel">Cancelled</span></td><td>$79.00 for 1 item</td><td class="text-end"><a class="btn btn-outline btn-sm" routerLink="/order-received">View</a></td></tr>
+									</tbody>
+								</table>
+							</div>
+						</div>
+					</div>
+					<div class="tab-pane fade" id="acc-downloads" role="tabpanel" tabindex="0">
+						<div class="card-s">
+							<div class="d-flex flex-wrap align-items-center justify-content-between gap-3"><div class="d-flex align-items-center gap-3"><span class="icon-box icon-box--sm"><i class="bi bi-file-earmark-zip"></i></span><div><strong class="h-font d-block">Studio Wallpaper Pack</strong><small class="text-muted">ZIP, 24 MB &middot; Never expires</small></div></div><a class="btn btn-primary btn-sm" href="#"><i class="bi bi-download"></i> Download</a></div>
+						</div>
+					</div>
+					<div class="tab-pane fade" id="acc-address" role="tabpanel" tabindex="0">
+						<p>These addresses are used on the checkout page by default.</p>
+						<div class="row g-4">
+							<div class="col-md-6"><div class="card-s"><div class="d-flex justify-content-between mb-3"><h3 class="h5 mb-0">Billing address</h3><a routerLink="/my-account">Edit</a></div><address class="mb-0">{{ displayName() }}<br>22 Brunswick Street<br>Fitzroy VIC 3065<br>Australia<br>{{ userEmail() }}</address></div></div>
+							<div class="col-md-6"><div class="card-s"><div class="d-flex justify-content-between mb-3"><h3 class="h5 mb-0">Shipping address</h3><a routerLink="/my-account">Edit</a></div><address class="mb-0">{{ displayName() }}<br>22 Brunswick Street<br>Fitzroy VIC 3065<br>Australia</address></div></div>
+						</div>
+					</div>
+					<div class="tab-pane fade" id="acc-details" role="tabpanel" tabindex="0">
+						<form class="card-s" (ngSubmit)="onSaveDetails()">
+							<div class="row g-3">
+								<div class="col-sm-6"><label class="form-label" for="ad-first">First name</label><input class="form-control" id="ad-first" name="firstName" type="text" required [ngModel]="firstName()" (ngModelChange)="firstName.set($event)"></div>
+								<div class="col-sm-6"><label class="form-label" for="ad-last">Last name</label><input class="form-control" id="ad-last" name="lastName" type="text" required [ngModel]="lastName()" (ngModelChange)="lastName.set($event)"></div>
+								<div class="col-12"><label class="form-label" for="ad-email">Email</label><input class="form-control" id="ad-email" name="email" type="email" [value]="userEmail()" readonly></div>
+								<div class="col-12"><h3 class="h5 mt-3">Change password</h3></div>
+								<div class="col-sm-6"><label class="form-label" for="ad-new">New password</label><input class="form-control" id="ad-new" name="newPassword" type="password" autocomplete="new-password" [ngModel]="newPassword()" (ngModelChange)="newPassword.set($event)"></div>
+								<div class="col-sm-6"><label class="form-label" for="ad-conf">Confirm new password</label><input class="form-control" id="ad-conf" name="confirmPassword" type="password" autocomplete="new-password" [ngModel]="confirmPassword()" (ngModelChange)="confirmPassword.set($event)"></div>
+								<div class="col-12"><button class="btn btn-primary" [class.is-loading]="saving()" [disabled]="saving()" type="submit">Save Changes</button></div>
+							</div>
+							@if (error()) {
+								<div class="form-alert is-visible form-alert--error"><i class="bi bi-exclamation-triangle"></i> {{ error() }}</div>
+							}
+							@if (message()) {
+								<div class="form-alert is-visible"><i class="bi bi-check2-circle"></i> {{ message() }}</div>
+							}
+						</form>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+</main>

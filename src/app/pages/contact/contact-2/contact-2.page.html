@@ -1,0 +1,88 @@
+<main id="main">
+<!-- Split contact: dark info panel + form -->
+<section class="contact-split">
+	<div class="contact-split__info on-dark">
+		<span class="blob blob--1" aria-hidden="true"></span>
+		<div class="contact-split__inner">
+			<nav aria-label="Breadcrumb" class="mb-4 reveal">
+				<ol class="breadcrumb">
+					<li class="breadcrumb-item"><a routerLink="/">Home</a></li>
+					<li class="breadcrumb-item active" aria-current="page">Contact 2</li>
+				</ol>
+			</nav>
+			<span class="eyebrow reveal">Contact us</span>
+			<h1 class="contact-split__title reveal delay-1">Let's build something <em>great</em> together</h1>
+			<p class="reveal mb-5 delay-2">Book a free call, ask a question or just say hello. A real person replies within one working day.</p>
+			<div class="contact-line reveal delay-3"><span class="icon-box"><i class="bi bi-envelope"></i></span><div><strong>Email</strong><a href="mailto:hello&#64;simply.example">hello&#64;simply.example</a></div></div>
+			<div class="contact-line reveal delay-3"><span class="icon-box"><i class="bi bi-telephone"></i></span><div><strong>Phone</strong><a href="tel:+61390000000">+61&nbsp;3&nbsp;9000&nbsp;0000</a></div></div>
+			<div class="contact-line reveal delay-4"><span class="icon-box"><i class="bi bi-geo-alt"></i></span><div><strong>Studio</strong>120 Collins Street, Melbourne VIC 3000</div></div>
+			<div class="d-flex align-items-center gap-3 mt-5 reveal delay-5">
+				<div class="avatars"><img class="avatar--ring-dark" src="/assets/img/team/team-1.webp" width="46" height="46" alt="" loading="lazy"><img class="avatar--ring-dark" src="/assets/img/team/team-2.webp" width="46" height="46" alt="" loading="lazy"><img class="avatar--ring-dark" src="/assets/img/team/team-4.webp" width="46" height="46" alt="" loading="lazy"></div>
+				<small>Our team is online now, usually replies in under 2 hours</small>
+			</div>
+		</div>
+	</div>
+	<div class="contact-split__form">
+		<div class="contact-split__inner">
+			<h2 class="h1 mb-2 reveal">Tell us about your project</h2>
+			<p class="text-muted mb-4 reveal delay-1">Pick what you need and we'll match you with the right person.</p>
+			<form data-demo-form class="reveal delay-2">
+				<fieldset class="mb-4">
+					<legend class="form-label mb-3">I'm interested in</legend>
+					<div class="choice-pills">
+						<input type="checkbox" class="btn-check" id="ch-brand"><label class="choice-pill" for="ch-brand">Branding</label>
+						<input type="checkbox" class="btn-check" id="ch-web" checked><label class="choice-pill" for="ch-web">Website</label>
+						<input type="checkbox" class="btn-check" id="ch-app"><label class="choice-pill" for="ch-app">Mobile App</label>
+						<input type="checkbox" class="btn-check" id="ch-mkt"><label class="choice-pill" for="ch-mkt">Marketing</label>
+						<input type="checkbox" class="btn-check" id="ch-other"><label class="choice-pill" for="ch-other">Something else</label>
+					</div>
+				</fieldset>
+				<div class="row g-3">
+					<div class="col-sm-6"><label class="form-label" for="c2-name">Your name</label><input class="form-control" id="c2-name" type="text" autocomplete="name" required><div class="invalid-feedback">Please enter your name.</div></div>
+					<div class="col-sm-6"><label class="form-label" for="c2-company">Company</label><input class="form-control" id="c2-company" type="text" autocomplete="organization"></div>
+					<div class="col-sm-6"><label class="form-label" for="c2-email">Email</label><input class="form-control" id="c2-email" type="email" autocomplete="email" required><div class="invalid-feedback">Please enter a valid email.</div></div>
+					<div class="col-sm-6"><label class="form-label" for="c2-budget">Budget (USD)</label><select class="form-select" id="c2-budget"><option>Under $5k</option><option>$5k - $15k</option><option>$15k - $50k</option><option>$50k+</option></select></div>
+					<div class="col-12"><label class="form-label" for="c2-msg">Project details</label><textarea class="form-control" id="c2-msg" rows="5" required></textarea><div class="invalid-feedback">Please tell us a little about the project.</div></div>
+					<div class="col-12 d-flex flex-wrap align-items-center justify-content-between gap-3">
+						<span class="form-note"><i class="bi bi-lock"></i> We never share your details.</span>
+						<button class="btn btn-primary btn-lg" type="submit">Send Enquiry <i class="bi bi-send"></i></button>
+					</div>
+				</div>
+				<div class="form-alert"><i class="bi bi-check2-circle"></i>Thanks! We'll be in touch within one working day.</div>
+			</form>
+		</div>
+	</div>
+</section>
+
+<!-- Offices -->
+<section class="section">
+	<div class="container">
+		<div class="section-head text-center">
+			<span class="eyebrow reveal">Our offices</span>
+			<h2 class="section-title reveal delay-1">Come and visit us</h2>
+		</div>
+		<div class="row g-4">
+			<div class="col-md-4 reveal"><div class="office-card"><div class="office-card__img"><img src="/assets/img/home/about-1.webp" width="1000" height="1200" alt="Melbourne studio" loading="lazy"></div><div class="office-card__body"><h3>Melbourne</h3><p>120 Collins Street<br>Melbourne VIC 3000</p><a class="link-arrow" routerLink="/contact">Get directions <i class="bi bi-arrow-up-right"></i></a></div></div></div>
+			<div class="col-md-4 reveal delay-1"><div class="office-card"><div class="office-card__img"><img src="/assets/img/home/hero-2.webp" width="1000" height="1150" alt="Sydney office" loading="lazy"></div><div class="office-card__body"><h3>Sydney</h3><p>45 George Street<br>Sydney NSW 2000</p><a class="link-arrow" routerLink="/contact">Get directions <i class="bi bi-arrow-up-right"></i></a></div></div></div>
+			<div class="col-md-4 reveal delay-2"><div class="office-card"><div class="office-card__img"><img src="/assets/img/home/service-2.webp" width="1200" height="800" alt="Brisbane meeting room" loading="lazy"></div><div class="office-card__body"><h3>Brisbane</h3><p>18 Eagle Street<br>Brisbane QLD 4000</p><a class="link-arrow" routerLink="/contact">Get directions <i class="bi bi-arrow-up-right"></i></a></div></div></div>
+		</div>
+	</div>
+</section>
+
+<section class="section-sm">
+	<div class="container">
+		<div class="cta-band reveal">
+			<div class="row align-items-center g-4">
+				<div class="col-lg-8">
+					<h2>Ready to grow your business?</h2>
+					<p class="mb-0">Book a free 30-minute call and get a clear plan for your next step.</p>
+				</div>
+				<div class="col-lg-4 text-lg-end">
+					<a class="btn btn-white btn-lg" routerLink="/contact">Book a Free Call <i class="bi bi-arrow-right"></i></a>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+</main>

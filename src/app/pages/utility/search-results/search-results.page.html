@@ -1,0 +1,108 @@
+<main id="main">
+<section class="page-hero ">
+	<span class="blob blob--1" aria-hidden="true"></span>
+	<span class="blob blob--2" aria-hidden="true"></span>
+	<span class="deco-ring" aria-hidden="true"></span>
+	<div class="container">
+		<span class="eyebrow reveal">Search</span>
+		<h1 class="reveal delay-1">Results for &ldquo;design&rdquo;</h1>
+		<p class="reveal delay-2">We found 14 results across pages, projects, articles and products.</p>
+		<nav aria-label="Breadcrumb" class="reveal delay-3">
+			<ol class="breadcrumb">
+				<li class="breadcrumb-item"><a routerLink="/">Home</a></li>
+				
+				<li class="breadcrumb-item active" aria-current="page">Search Results</li>
+			</ol>
+		</nav>
+	</div>
+</section>
+
+<section class="section">
+	<div class="container">
+		<div class="row g-5">
+			<div class="col-lg-8">
+				<form class="widget-search mb-4" action="/search-results" role="search">
+					<label class="visually-hidden" for="sr-q">Search</label>
+					<input id="sr-q" type="search" value="design">
+					<button type="submit" aria-label="Search"><i class="bi bi-search"></i></button>
+				</form>
+				<ul class="nav nav-pills gap-2 mb-4" role="tablist">
+					<li class="nav-item" role="none"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#sr-all" type="button" role="tab" aria-controls="sr-all" aria-selected="true">All <span class="opacity-75">14</span></button></li>
+					<li class="nav-item" role="none"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#sr-posts" type="button" role="tab" aria-controls="sr-posts" aria-selected="false">Articles <span class="opacity-75">6</span></button></li>
+					<li class="nav-item" role="none"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#sr-work" type="button" role="tab" aria-controls="sr-work" aria-selected="false">Projects <span class="opacity-75">5</span></button></li>
+				</ul>
+				<div class="tab-content">
+					<div class="tab-pane fade show active" id="sr-all" role="tabpanel" tabindex="0">
+						<div class="search-result"><span class="search-result__type">Page</span><h2><a routerLink="/services">Our Services: Brand <mark>Design</mark>, Web and Marketing</a></h2><p>Everything you need to launch, grow and stand out, from brand strategy to websites and marketing...</p><small>simply.example/services</small></div>
+						<div class="search-result"><span class="search-result__type">Article</span><h2><a routerLink="/blog-details">10 <mark>design</mark> trends that will shape brands in 2027</a></h2><p>Bold type, honest photos and calmer colours. Here is what we expect to see across brand work next year...</p><small>Blog &middot; Oct 28, 2026</small></div>
+						<div class="search-result"><span class="search-result__type">Project</span><h2><a routerLink="/portfolio-details-2">Lumio Gallery: website <mark>design</mark> and development</a></h2><p>A calm, image-first website for a contemporary art gallery in Fitzroy...</p><small>Portfolio &middot; Web Design</small></div>
+						<div class="search-result"><span class="search-result__type">Service</span><h2><a routerLink="/service-details">UI / UX <mark>Design</mark></a></h2><p>Clear, beautiful interfaces that turn visitors into customers...</p><small>simply.example/service-details</small></div>
+						<div class="search-result"><span class="search-result__type">Article</span><h2><a routerLink="/blog-details">Writing website copy that actually converts</a></h2><p>Clear beats clever. A simple structure for headlines, sections and calls to action that people read, with <mark>design</mark> tips...</p><small>Blog &middot; Sep 9, 2026</small></div>
+					</div>
+					<div class="tab-pane fade" id="sr-posts" role="tabpanel" tabindex="0">
+						<div class="search-result"><span class="search-result__type">Article</span><h2><a routerLink="/blog-details">10 <mark>design</mark> trends that will shape brands in 2027</a></h2><p>Bold type, honest photos and calmer colours...</p><small>Blog &middot; Oct 28, 2026</small></div>
+					</div>
+					<div class="tab-pane fade" id="sr-work" role="tabpanel" tabindex="0">
+						<div class="search-result"><span class="search-result__type">Project</span><h2><a routerLink="/portfolio-details-2">Lumio Gallery: website <mark>design</mark></a></h2><p>A calm, image-first website for an art gallery...</p><small>Portfolio &middot; Web Design</small></div>
+					</div>
+				</div>
+<nav aria-label="Pagination">
+	<ul class="pagination justify-content-center">
+		<li class="page-item disabled"><span class="page-link"><i class="bi bi-arrow-left" aria-hidden="true"></i><span class="visually-hidden">Previous page</span></span></li>
+		<li class="page-item active" aria-current="page"><span class="page-link">1</span></li>
+		<li class="page-item"><a class="page-link" href="#">2</a></li>
+		<li class="page-item"><a class="page-link" href="#">3</a></li>
+		<li class="page-item"><a class="page-link" href="#" aria-label="Next page"><i class="bi bi-arrow-right"></i></a></li>
+	</ul>
+</nav>
+
+			</div>
+			<div class="col-lg-4">
+					<aside class="sidebar" aria-label="Blog sidebar">
+						<div class="widget reveal">
+							<form class="widget-search" action="/blog-grid" role="search">
+								<label class="visually-hidden" for="sb-search">Search the blog</label>
+								<input id="sb-search" type="search" placeholder="Search articles...">
+								<button type="submit" aria-label="Search"><i class="bi bi-search"></i></button>
+							</form>
+						</div>
+						<div class="widget reveal">
+							<h3 class="widget-title">Categories</h3>
+							<ul class="widget-cats">
+								<li><a routerLink="/blog-grid">Design <span>12</span></a></li>
+								<li><a routerLink="/blog-grid">Development <span>8</span></a></li>
+								<li><a routerLink="/blog-grid">Branding <span>10</span></a></li>
+								<li><a routerLink="/blog-grid">Strategy <span>6</span></a></li>
+								<li><a routerLink="/blog-grid">Studio Life <span>4</span></a></li>
+							</ul>
+						</div>
+						<div class="widget reveal">
+							<h3 class="widget-title">Recent Posts</h3>
+							<div class="recent-post"><img src="/assets/img/blog/blog-1.webp" width="76" height="76" alt="" loading="lazy"><div><h4><a routerLink="/blog-details">10 design trends that will shape brands in 2027</a></h4><small>Oct 28, 2026</small></div></div>
+							<div class="recent-post"><img src="/assets/img/blog/blog-2.webp" width="76" height="76" alt="" loading="lazy"><div><h4><a routerLink="/blog-details">How we make websites load in under one second</a></h4><small>Oct 21, 2026</small></div></div>
+							<div class="recent-post"><img src="/assets/img/blog/blog-4.webp" width="76" height="76" alt="" loading="lazy"><div><h4><a routerLink="/blog-details">Building a brand voice customers remember</a></h4><small>Oct 7, 2026</small></div></div>
+						</div>
+						<div class="widget reveal">
+							<h3 class="widget-title">Tags</h3>
+							<div class="tag-cloud"><a routerLink="/blog-grid">Branding</a><a routerLink="/blog-grid">UI</a><a routerLink="/blog-grid">UX</a><a routerLink="/blog-grid">Web</a><a routerLink="/blog-grid">Typography</a><a routerLink="/blog-grid">Colour</a><a routerLink="/blog-grid">SEO</a><a routerLink="/blog-grid">Startups</a><a routerLink="/blog-grid">Mobile</a></div>
+						</div>
+						<div class="widget widget-cta reveal">
+							<span class="blob blob--1" aria-hidden="true"></span>
+							<span class="icon-box icon-box--accent mb-3"><i class="bi bi-envelope-paper-heart"></i></span>
+							<h3>Join our newsletter</h3>
+							<p>Fresh ideas on design and growth, once a month.</p>
+							<form class="newsletter" data-demo-form>
+								<label class="visually-hidden" for="sb-nl">Email address</label>
+								<input class="form-control--on-dark" id="sb-nl" type="email" placeholder="Your email" required>
+								<button type="submit" aria-label="Subscribe"><i class="bi bi-send"></i></button>
+								<div class="form-alert"><i class="bi bi-check2-circle"></i>Subscribed!</div>
+							</form>
+						</div>
+					</aside>
+
+			</div>
+		</div>
+	</div>
+</section>
+
+</main>

@@ -1,0 +1,102 @@
+<main id="main">
+<section class="page-hero ">
+	<span class="blob blob--1" aria-hidden="true"></span>
+	<span class="blob blob--2" aria-hidden="true"></span>
+	<span class="deco-ring" aria-hidden="true"></span>
+	<div class="container">
+		<span class="eyebrow reveal">Elements</span>
+		<h1 class="reveal delay-1">Alerts &amp; Modals</h1>
+		<p class="reveal delay-2">Messages, badges, toasts, popups and tooltips.</p>
+		<nav aria-label="Breadcrumb" class="reveal delay-3">
+			<ol class="breadcrumb">
+				<li class="breadcrumb-item"><a routerLink="/">Home</a></li>
+				<li class="breadcrumb-item"><a routerLink="/elements">Elements</a></li>
+				<li class="breadcrumb-item active" aria-current="page">Alerts &amp; Modals</li>
+			</ol>
+		</nav>
+	</div>
+</section>
+
+<section class="section">
+	<div class="container">
+		<nav class="el-nav reveal" aria-label="Elements">
+			<a class="el-nav__link active" data-nav="elements" aria-current="page" routerLink="/elements"><i class="bi bi-grid"></i>All</a>
+			<a class="el-nav__link" data-nav="elements-typography" routerLink="/elements-typography">Typography</a>
+			<a class="el-nav__link" data-nav="elements-buttons" routerLink="/elements-buttons">Buttons</a>
+			<a class="el-nav__link" data-nav="elements-forms" routerLink="/elements-forms">Forms</a>
+			<a class="el-nav__link" data-nav="elements-icon-boxes" routerLink="/elements-icon-boxes">Icon Boxes</a>
+			<a class="el-nav__link" data-nav="elements-tabs" routerLink="/elements-tabs">Tabs &amp; Accordions</a>
+			<a class="el-nav__link" data-nav="elements-counters" routerLink="/elements-counters">Counters</a>
+			<a class="el-nav__link" data-nav="elements-pricing" routerLink="/elements-pricing">Pricing</a>
+			<a class="el-nav__link" data-nav="elements-testimonials" routerLink="/elements-testimonials">Testimonials</a>
+			<a class="el-nav__link" data-nav="elements-team" routerLink="/elements-team">Team</a>
+			<a class="el-nav__link active" data-nav="elements-alerts" aria-current="page" routerLink="/elements-alerts">Alerts &amp; Modals</a>
+			<a class="el-nav__link" data-nav="elements-cta" routerLink="/elements-cta">Call to Action</a>
+		</nav>
+
+		<div class="el-head reveal"><h2>Alerts</h2><p>.alert-s with four tones</p></div>
+
+		<div class="d-grid gap-3">
+			<div class="alert-s alert-s--info reveal" role="status"><i class="bi bi-info-circle"></i><div><strong>Heads up!</strong> Your trial ends in 3 days.</div></div>
+			<div class="alert-s alert-s--success reveal" role="status"><i class="bi bi-check2-circle"></i><div><strong>Saved.</strong> Your changes are live.</div></div>
+			<div class="alert-s alert-s--warning reveal" role="status"><i class="bi bi-exclamation-triangle"></i><div><strong>Almost there.</strong> Please add a billing address.</div></div>
+			<div class="alert-s alert-s--danger reveal" role="alert"><i class="bi bi-x-octagon"></i><div><strong>Payment failed.</strong> Please try another card.</div><button type="button" class="link-remove ms-auto" aria-label="Dismiss" data-dismiss-parent><i class="bi bi-x-lg"></i></button></div>
+		</div>
+		<div class="el-head reveal"><h2>Badges and labels</h2></div>
+
+		<div class="el-box d-flex flex-wrap align-items-center gap-3">
+			<span class="eyebrow mb-0">Eyebrow</span>
+			<span class="product-badge position-static">Default</span>
+			<span class="product-badge product-badge--new position-static">New</span>
+			<span class="product-badge product-badge--sale position-static">-20%</span>
+			<span class="product-badge product-badge--hot position-static">Best Seller</span>
+			<span class="menu-badge">Menu</span>
+			<span class="status status--done">Completed</span>
+			<span class="status status--processing">Processing</span>
+			<span class="status status--cancel">Cancelled</span>
+			<span class="job__tag">Design</span>
+		</div>
+		<div class="el-head reveal"><h2>Modal, toast and tooltip</h2><p>Bootstrap components, styled to match</p></div>
+
+		<div class="el-box d-flex flex-wrap gap-3">
+			<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#elModal">Open Modal</button>
+			<button type="button" class="btn btn-outline" data-add-to-cart="Sample product">Show Toast</button>
+			<button type="button" class="btn btn-outline" data-bs-toggle="tooltip" data-bs-title="Hello from a tooltip!">Hover for Tooltip</button>
+			<button type="button" class="btn btn-outline" data-bs-toggle="modal" data-bs-target="#elVideo"><i class="bi bi-play-circle"></i> Video Popup</button>
+		</div>
+	</div>
+</section>
+
+<div class="modal fade" id="elModal" tabindex="-1" aria-labelledby="elModalLabel">
+	<div class="modal-dialog modal-dialog-centered">
+		<div class="modal-content el-modal">
+			<button type="button" class="btn-close position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="Close"></button>
+			<span class="icon-box mb-3"><i class="bi bi-gift"></i></span>
+			<h2 class="h3" id="elModalLabel">Get 10% off your first project</h2>
+			<p class="text-muted">Join our newsletter and we'll send you a code straight away.</p>
+			<form data-demo-form>
+				<label class="visually-hidden" for="elm-email">Email</label>
+				<input class="form-control mb-3" id="elm-email" type="email" placeholder="you&#64;example.com" required>
+				<button class="btn btn-primary w-100" type="submit">Send My Code</button>
+				<div class="form-alert"><i class="bi bi-check2-circle"></i>Check your inbox!</div>
+			</form>
+		</div>
+	</div>
+</div>
+
+<div class="modal fade video-modal" id="elVideo" tabindex="-1" aria-label="Video">
+	<div class="modal-dialog modal-dialog-centered modal-xl">
+		<div class="modal-content">
+			<button type="button" class="btn-close btn-close-white video-modal__close" data-bs-dismiss="modal" aria-label="Close"></button>
+			<div class="ratio ratio-16x9"><video controls playsinline preload="none" poster="/assets/video/hero-poster.webp"><source src="/assets/video/hero.mp4" type="video/mp4"></video></div>
+		</div>
+	</div>
+</div>
+
+<div class="toast-container position-fixed bottom-0 start-0 p-3">
+	<div class="toast shop-toast" id="cartToast" role="status" aria-live="polite" aria-atomic="true">
+		<div class="toast-body"><i class="bi bi-check2-circle"></i><span data-toast-text>Added to your cart</span><a routerLink="/cart">View cart</a></div>
+	</div>
+</div>
+
+</main>

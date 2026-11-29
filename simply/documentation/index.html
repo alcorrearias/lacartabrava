@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Simply Documentation</title>
+	<meta name="description" content="Documentation for Simply, a creative agency, portfolio, business and shop HTML template.">
+	<style>
+		:root { --p: #5b4bff; --p-soft: #efedff; --ink: #0e0e1a; --text: #3d3d55; --muted: #67677f; --border: #e7e6f2; --surface: #f7f6ff; --code: #1c1940; --warn: #fff6e5; --warn-b: #ffb84c; }
+		* { box-sizing: border-box; }
+		html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+		body { margin: 0; font: 16px/1.7 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--text); background: #fff; }
+		a { color: var(--p); }
+		a:focus-visible, button:focus-visible { outline: 2px solid var(--p); outline-offset: 2px; }
+		.layout { display: grid; grid-template-columns: 280px 1fr; min-height: 100vh; }
+		.side { position: sticky; top: 0; height: 100vh; overflow-y: auto; background: var(--surface); border-right: 1px solid var(--border); padding: 28px 22px; }
+		.brand { display: flex; align-items: center; gap: 10px; font: 800 1.35rem/1 system-ui, sans-serif; color: var(--ink); text-decoration: none; letter-spacing: -.02em; }
+		.brand span { width: 34px; height: 34px; border-radius: 10px; background: var(--p); color: #fff; display: grid; place-items: center; font-size: 1.1rem; }
+		.ver { display: inline-block; margin: 10px 0 22px; font-size: .8125rem; font-weight: 600; color: var(--p); background: var(--p-soft); padding: 2px 10px; border-radius: 20px; }
+		.side ol { list-style: none; padding: 0; margin: 0; counter-reset: s; }
+		.side li { counter-increment: s; }
+		.side li a { display: flex; gap: 10px; padding: 6px 8px; border-radius: 8px; color: var(--text); text-decoration: none; font-size: .9375rem; }
+		.side li a::before { content: counter(s, decimal-leading-zero); color: var(--muted); font-size: .8125rem; min-width: 20px; padding-top: 1px; }
+		.side li a:hover { background: #fff; color: var(--p); }
+		main { padding: 48px clamp(20px, 5vw, 72px) 96px; max-width: 980px; }
+		h1 { font-size: 2.5rem; line-height: 1.15; letter-spacing: -.03em; color: var(--ink); margin: 0 0 12px; }
+		h2 { font-size: 1.75rem; letter-spacing: -.02em; color: var(--ink); margin: 64px 0 16px; padding-top: 24px; border-top: 1px solid var(--border); }
+		h3 { font-size: 1.2rem; color: var(--ink); margin: 32px 0 10px; }
+		p, li { max-width: 72ch; }
+		.lead { font-size: 1.15rem; color: var(--muted); }
+		code { font: .875em/1.5 ui-monospace, SFMono-Regular, Consolas, monospace; background: var(--surface); border: 1px solid var(--border); padding: 1px 6px; border-radius: 6px; color: var(--code); }
+		pre { background: var(--code); color: #e9e7ff; padding: 18px 20px; border-radius: 12px; overflow-x: auto; font: .875rem/1.6 ui-monospace, SFMono-Regular, Consolas, monospace; }
+		pre code { background: none; border: 0; padding: 0; color: inherit; }
+		table { width: 100%; border-collapse: collapse; margin: 16px 0 24px; font-size: .9375rem; }
+		th, td { text-align: left; vertical-align: top; padding: 9px 12px; border-bottom: 1px solid var(--border); }
+		th { background: var(--surface); color: var(--ink); font-weight: 600; }
+		.note { background: var(--p-soft); border-left: 4px solid var(--p); padding: 14px 18px; border-radius: 0 10px 10px 0; margin: 20px 0; }
+		.warn { background: var(--warn); border-left: 4px solid var(--warn-b); padding: 14px 18px; border-radius: 0 10px 10px 0; margin: 20px 0; }
+		.cols { columns: 3 200px; column-gap: 32px; padding-left: 18px; }
+		.swatch { display: inline-block; width: 14px; height: 14px; border-radius: 4px; vertical-align: -2px; margin-right: 6px; }
+		.swatch--indigo { background: #5b4bff; } .swatch--teal { background: #0d9488; } .swatch--coral { background: #ef4f57; } .swatch--blue { background: #2563eb; } .swatch--emerald { background: #059669; } .swatch--rose { background: #db2777; } .swatch--orange { background: #ea580c; }
+		@media (max-width: 900px) {
+			.layout { grid-template-columns: 1fr; }
+			.side { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--border); }
+			.side ol { columns: 2 160px; }
+			main { padding-top: 32px; }
+			h1 { font-size: 2rem; }
+		}
+	</style>
+</head>
+<body>
+<div class="layout">
+	<nav class="side" aria-label="Documentation sections">
+		<a class="brand" href="#introduction"><span aria-hidden="true">S</span>Simply</a>
+		<div class="ver">Version 1.0.2</div>
+		<ol>
+			<li><a href="#introduction">Introduction</a></li>
+			<li><a href="#requirements">Requirements</a></li>
+			<li><a href="#getting-started">Getting started</a></li>
+			<li><a href="#file-structure">File structure</a></li>
+			<li><a href="#pages">Pages</a></li>
+			<li><a href="#style-options">Style options</a></li>
+			<li><a href="#colours">Colours and presets</a></li>
+			<li><a href="#fonts-logo">Fonts and logo</a></li>
+			<li><a href="#header-menu">Header, menu and footer</a></li>
+			<li><a href="#images">Images and media</a></li>
+			<li><a href="#animations">Animations</a></li>
+			<li><a href="#components">Components</a></li>
+			<li><a href="#shop">Shop pages</a></li>
+			<li><a href="#forms">Forms</a></li>
+			<li><a href="#javascript">JavaScript</a></li>
+			<li><a href="#privacy">External connections and privacy</a></li>
+			<li><a href="#seo">SEO</a></li>
+			<li><a href="#performance">Performance</a></li>
+			<li><a href="#accessibility">Accessibility</a></li>
+			<li><a href="#wordpress">WordPress conversion</a></li>
+			<li><a href="#browsers">Browser support</a></li>
+			<li><a href="#credits">Credits</a></li>
+			<li><a href="#support">Support</a></li>
+			<li><a href="#changelog">Changelog</a></li>
+		</ol>
+	</nav>
+
+	<main>
+		<h1 id="introduction">Simply</h1>
+		<p class="lead">A creative agency, portfolio, business and shop HTML template built with Bootstrap 5.3. Thank you for choosing Simply. This guide explains how the files are organised and how to change everything to fit your project.</p>
+		<p>Simply contains 83 ready-made pages plus 11 small demo pages that show each header and footer style on its own. It includes 4 home pages, inner pages for agencies and businesses, a blog, a portfolio, a WooCommerce-style shop with its own header, account pages and utility pages. All of it is plain HTML, CSS and JavaScript that you can open, edit and upload as it is.</p>
+		<ul>
+			<li>Bootstrap 5.3.8, jQuery 4.0.0, Swiper 14.4.0 and Bootstrap Icons 1.13.2, all included locally</li>
+			<li>Style options on the <code>&lt;html&gt;</code> tag: 7 colour presets, light and dark mode, wide or boxed layout, 3 heading fonts, two animation styles</li>
+			<li>5 header styles, a shop header and 4 footer styles</li>
+			<li>Two animation styles: <strong>Simple</strong> (light CSS fade-ins) and <strong>GSAP</strong> (rich scroll and pointer effects with GSAP 3.15.1)</li>
+			<li>Responsive from 320px phones to large desktops, with a hamburger menu on smaller screens</li>
+			<li>No external requests: fonts, icons, scripts, images and the video are all inside the package</li>
+		</ul>
+
+		<h2 id="requirements">Requirements</h2>
+		<div class="note"><strong>Simply is an HTML template, not a WordPress theme.</strong> It is a set of static HTML pages with their CSS, JavaScript and images. It does not include a CMS, a database, a page builder or a shopping cart backend.</div>
+		<ul>
+			<li>A code editor, for example Visual Studio Code, Sublime Text or Notepad++</li>
+			<li>A modern web browser to preview the pages</li>
+			<li>Web hosting (any plain static hosting works) when you want to publish the site</li>
+			<li>Basic HTML and CSS knowledge to change content and styles</li>
+		</ul>
+		<p>No build tools, Node.js or command line are needed. The forms and the shop are front-end demos: see <a href="#forms">Forms</a> and <a href="#shop">Shop pages</a> for what you need to connect.</p>
+
+		<h2 id="getting-started">Getting started</h2>
+		<ol>
+			<li>Unzip the download. Open the <code>template</code> folder.</li>
+			<li>Double-click <code>index.html</code> to open the first home page in your browser. Every page works straight from your computer.</li>
+			<li>Choose the home page and inner pages you want to use. Delete the pages you don't need, and remove their links from the menu (see <a href="#header-menu">Header, menu and footer</a>).</li>
+			<li>Change the text, images, logo and colours.</li>
+			<li>Connect the forms to your own form service or backend.</li>
+			<li>Upload the contents of the <code>template</code> folder to your web host (for example to <code>public_html</code>) with your host's file manager or an FTP program.</li>
+		</ol>
+		<div class="note">Tip: use a local server while editing (for example the "Live Server" extension in Visual Studio Code). Pages also open directly from disk, but a local server behaves exactly like your live host.</div>
+
+		<h2 id="file-structure">File structure</h2>
+<pre><code>simply-html-v1.0.2/
+├── template/                  the website: upload this folder's contents
+│   ├── index.html             home 1 (creative agency)
+│   ├── home-2.html … home-4.html
+│   ├── *.html                 all other pages (see Pages)
+│   ├── .htaccess              compression + browser caching for Apache hosts (see Performance)
+│   ├── robots.txt, sitemap.xml   for search engines (see SEO)
+│   └── assets/
+│       ├── css/style.css      all template styles, one commented file
+│       ├── js/main.js         template scripts (jQuery)
+│       ├── js/gsap-animations.js   GSAP animation style (loaded only when it is on)
+│       ├── fonts/             4 variable fonts (woff2) + their OFL licences
+│       ├── img/               photos, grouped by blog, home, portfolio, shop, slider, team
+│       ├── video/             hero.mp4 + poster for home 4
+│       └── vendor/            Bootstrap, jQuery, Swiper, Bootstrap Icons, GSAP
+├── documentation/index.html   this guide
+├── README.txt                 quick start
+├── changelog.txt              version history
+├── license.txt                licence and support links
+└── credits.txt                libraries, fonts and every photo with its licence</code></pre>
+		<p><code>style.css</code> starts with a numbered table of contents. Search for a section number (for example <code>17.</code>) to jump to it. The same applies to <code>main.js</code> and <code>gsap-animations.js</code>.</p>
+
+		<h2 id="pages">Pages</h2>
+		<table>
+			<thead><tr><th>Group</th><th>Pages</th></tr></thead>
+			<tbody>
+				<tr><td>Home pages</td><td><code>index.html</code> creative agency (photo collage with a latest-project card, a stat card and a turning badge), <code>home-2.html</code> business consulting, <code>home-3.html</code> creative studio with a full-screen slider, <code>home-4.html</code> video hero</td></tr>
+				<tr><td>About and team</td><td><code>about.html</code>, <code>about-2.html</code>, <code>about-3.html</code>, <code>team.html</code>, <code>team-2.html</code>, <code>team-details.html</code>, <code>careers.html</code>, <code>career-details.html</code>, <code>clients.html</code>, <code>testimonials.html</code></td></tr>
+				<tr><td>Services and pricing</td><td><code>services.html</code>, <code>services-2.html</code>, <code>services-3.html</code>, <code>service-details.html</code>, <code>pricing.html</code>, <code>pricing-2.html</code> (with an estimate calculator), <code>faq.html</code>, <code>faq-2.html</code></td></tr>
+				<tr><td>Portfolio</td><td><code>portfolio-grid-2.html</code>, <code>portfolio-grid-3.html</code>, <code>portfolio-grid-4.html</code>, <code>portfolio-masonry.html</code>, <code>portfolio-wide.html</code>, <code>portfolio-list.html</code>, <code>portfolio-details.html</code>, <code>portfolio-details-2.html</code>, <code>portfolio-details-3.html</code></td></tr>
+				<tr><td>Gallery</td><td><code>gallery.html</code>, <code>gallery-masonry.html</code>, <code>gallery-carousel.html</code></td></tr>
+				<tr><td>Blog</td><td><code>blog-grid.html</code>, <code>blog-grid-sidebar.html</code>, <code>blog-grid-left.html</code>, <code>blog-list.html</code>, <code>blog-classic.html</code>, <code>blog-masonry.html</code>, <code>blog-details.html</code>, <code>blog-details-left.html</code>, <code>blog-details-full.html</code>, <code>search-results.html</code></td></tr>
+				<tr><td>Contact</td><td><code>contact.html</code>, <code>contact-2.html</code>, <code>contact-3.html</code></td></tr>
+				<tr><td>Shop</td><td><code>shop-home.html</code>, <code>shop.html</code>, <code>shop-full.html</code>, <code>shop-list.html</code>, <code>product.html</code>, <code>product-variable.html</code>, <code>cart.html</code>, <code>cart-empty.html</code>, <code>checkout.html</code>, <code>order-received.html</code>, <code>wishlist.html</code>, <code>my-account.html</code>, <code>account-login.html</code>, <code>track-order.html</code></td></tr>
+				<tr><td>Account and utility</td><td><code>login.html</code>, <code>register.html</code>, <code>forgot-password.html</code>, <code>coming-soon.html</code>, <code>maintenance.html</code>, <code>thank-you.html</code>, <code>404.html</code>, <code>404-2.html</code>, <code>privacy-policy.html</code>, <code>terms.html</code></td></tr>
+				<tr><td>Elements</td><td><code>elements.html</code> (overview) and <code>elements-buttons.html</code>, <code>elements-typography.html</code>, <code>elements-forms.html</code>, <code>elements-alerts.html</code>, <code>elements-tabs.html</code>, <code>elements-icon-boxes.html</code>, <code>elements-counters.html</code>, <code>elements-pricing.html</code>, <code>elements-team.html</code>, <code>elements-testimonials.html</code>, <code>elements-cta.html</code></td></tr>
+				<tr><td>Header and footer demos</td><td><code>headers.html</code>, <code>header-style-1.html</code> … <code>header-style-5.html</code>, <code>footers.html</code>, <code>footer-style-1.html</code> … <code>footer-style-4.html</code>. These small pages show each style on its own so you can copy it (see <a href="#header-menu">Header, menu and footer</a>).</td></tr>
+			</tbody>
+		</table>
+
+		<h2 id="style-options">Style options</h2>
+		<p>The look of a page is set with attributes on its <code>&lt;html&gt;</code> tag. Set them on every page you use, so all pages match.</p>
+<pre><code>&lt;html lang="en" data-bs-theme="light" data-color="indigo" data-layout="boxed" data-font="grotesk" data-animation="gsap"&gt;</code></pre>
+		<table>
+			<thead><tr><th>Attribute</th><th>Values</th><th>What it does</th></tr></thead>
+			<tbody>
+				<tr><td><code>data-bs-theme</code></td><td><code>light</code> (default), <code>dark</code></td><td>Light or dark colour mode (Bootstrap's own colour-mode attribute)</td></tr>
+				<tr><td><code>data-color</code></td><td><code>indigo</code> (default), <code>teal</code>, <code>coral</code>, <code>blue</code>, <code>emerald</code>, <code>rose</code>, <code>orange</code></td><td>Colour preset (see <a href="#colours">Colours</a>)</td></tr>
+				<tr><td><code>data-layout</code></td><td>not set (wide, default), <code>boxed</code></td><td>Boxed layout: the page sits in a centred box with a background around it</td></tr>
+				<tr><td><code>data-font</code></td><td>not set (Plus Jakarta Sans), <code>grotesk</code> (Space Grotesk), <code>serif</code> (Fraunces)</td><td>Heading font. Body text stays Inter.</td></tr>
+				<tr><td><code>data-animation</code></td><td>not set (Simple), <code>gsap</code></td><td>Animation style (see <a href="#animations">Animations</a>)</td></tr>
+			</tbody>
+		</table>
+		<h3>Dark mode toggle and remembered choices</h3>
+		<p>The moon/sun button in the headers switches dark mode and remembers the visitor's choice in the browser (<code>localStorage</code> key <code>simply-theme</code>). A small script in the <code>&lt;head&gt;</code> of each page applies remembered choices before the page is drawn, so there is no flash. It reads these keys: <code>simply-theme</code>, <code>simply-color</code>, <code>simply-layout</code>, <code>simply-font</code> and <code>simply-animation</code>. Only <code>simply-theme</code> is written by the template itself; the others are kept so you can add your own option buttons later.</p>
+		<div class="note">If you change an attribute and don't see it, your browser may still remember an older choice. Clear the site data for your local address, or open the page in a private window.</div>
+		<p>To remove the dark mode button, delete the <code>&lt;button class="… theme-toggle"&gt;</code> element from the header.</p>
+
+		<h2 id="colours">Colours and presets</h2>
+		<p>All colours are CSS custom properties in section 02 (Design tokens) of <code>assets/css/style.css</code> (<code>:root</code>); section 03 maps them onto Bootstrap. This way buttons, links, forms and alerts follow the template colours too.</p>
+		<table>
+			<thead><tr><th>Preset</th><th>Primary colour</th></tr></thead>
+			<tbody>
+				<tr><td><code>indigo</code> (default)</td><td><span class="swatch swatch--indigo"></span>#5b4bff</td></tr>
+				<tr><td><code>teal</code></td><td><span class="swatch swatch--teal"></span>#0d9488</td></tr>
+				<tr><td><code>coral</code></td><td><span class="swatch swatch--coral"></span>#ef4f57</td></tr>
+				<tr><td><code>blue</code></td><td><span class="swatch swatch--blue"></span>#2563eb</td></tr>
+				<tr><td><code>emerald</code></td><td><span class="swatch swatch--emerald"></span>#059669</td></tr>
+				<tr><td><code>rose</code></td><td><span class="swatch swatch--rose"></span>#db2777</td></tr>
+				<tr><td><code>orange</code></td><td><span class="swatch swatch--orange"></span>#ea580c</td></tr>
+			</tbody>
+		</table>
+		<h3>Use your own brand colour</h3>
+		<p>Change the values in <code>:root</code>. Soft tints, glows and hover shades are calculated from them automatically.</p>
+<pre><code>:root {
+	--s-primary: #5b4bff;        /* main brand colour */
+	--s-primary-dark: #4636e8;   /* hover shade */
+	--s-primary-rgb: 91, 75, 255;/* same colour as r, g, b */
+	--s-accent: #ffb84c;         /* highlight colour (badges, one call to action) */
+}</code></pre>
+		<p>Other useful tokens: <code>--s-ink</code> (headings), <code>--s-text</code> (body text), <code>--s-muted</code>, <code>--s-bg</code>, <code>--s-surface</code>, <code>--s-border</code>, <code>--s-dark</code> (dark sections), the radii <code>--s-radius-sm</code> / <code>--s-radius</code> / <code>--s-radius-lg</code> (12, 20 and 32px) and the type scale <code>--fs-xs</code> … <code>--fs-display</code>. Dark mode values are in the <code>[data-bs-theme="dark"]</code> block right below.</p>
+
+		<h2 id="fonts-logo">Fonts and logo</h2>
+		<p>The fonts are included as local variable WOFF2 files in <code>assets/fonts/</code>, so no font service is contacted: Inter (body), Plus Jakarta Sans (headings), and the optional heading fonts Space Grotesk and Fraunces. All four use the SIL Open Font License; the licence files are next to the fonts.</p>
+		<p>To use another font, add its <code>@font-face</code> rule in section 01 of <code>style.css</code> and change <code>--s-font-head</code> or <code>--s-font-body</code> in <code>:root</code>. If you stop using Inter or Plus Jakarta Sans, remove its file name from the small font preload script near the top of each page's <code>Remove the matching <code>&lt;link rel="preload"&gt;</code> lines in each page's <code>&lt;head&gt;</code> if you stop using a font.lt;headRemove the matching <code>&lt;link rel="preload"&gt;</code> lines in each page's <code>&lt;head&gt;</code> if you stop using a font.gt;</code>.</p>
+		<h3>Logo</h3>
+		<p>The logo is text plus a small mark, so it stays sharp and follows the colour preset:</p>
+<pre><code>&lt;a class="brand" href="index.html"&gt;&lt;span class="brand-mark" aria-hidden="true"&gt;S&lt;/span&gt;Simply&lt;/a&gt;</code></pre>
+		<p>Change the letter and the name, or replace the whole link content with an image:</p>
+<pre><code>&lt;a class="brand" href="index.html"&gt;&lt;img src="assets/img/logo.svg" width="140" height="36" alt="Your Company"&gt;&lt;/a&gt;</code></pre>
+		<p>The logo appears in the header, the mobile menu and the footer of each page. Use your editor's "find in files" to replace it everywhere. The favicon is <code>assets/img/favicon.svg</code>.</p>
+
+		<h2 id="header-menu">Header, menu and footer</h2>
+		<h3>Header styles</h3>
+		<p>Each page has its header between the comments <code>&lt;!-- Header style N … --&gt;</code> and the start of <code>&lt;main&gt;</code>. To use another style on a page, open the matching demo page, copy its whole <code>&lt;header&gt;</code> block and paste it over the old one.</p>
+		<table>
+			<thead><tr><th>Style</th><th>Class</th><th>Demo page</th></tr></thead>
+			<tbody>
+				<tr><td>1 Transparent, turns solid on scroll</td><td><code>site-header--transparent</code></td><td><code>header-style-1.html</code></td></tr>
+				<tr><td>2 With a top bar (contact details and social links)</td><td><code>site-header--topbar</code></td><td><code>header-style-2.html</code></td></tr>
+				<tr><td>3 Floating rounded bar</td><td><code>site-header--floating</code></td><td><code>header-style-3.html</code></td></tr>
+				<tr><td>4 Dark</td><td><code>site-header--dark</code></td><td><code>header-style-4.html</code></td></tr>
+				<tr><td>5 Full-screen menu (hamburger on all screens)</td><td><code>site-header--dark site-header--burger</code></td><td><code>header-style-5.html</code></td></tr>
+				<tr><td>Shop header (offer bar, search, account, wishlist and cart)</td><td><code>site-header--shop</code></td><td>any shop page</td></tr>
+			</tbody>
+		</table>
+		<h3>Menu</h3>
+		<p>The menu is a Bootstrap nav list inside the header (<code>&lt;ul class="navbar-nav main-nav"&gt;</code>). Dropdowns are normal <code>li.dropdown</code> items; wide menus use <code>dropdown-mega</code>. The current page link gets the class <code>active</code> and <code>aria-current="page"</code>; change it on each page when you edit the menu. Because every page is a separate HTML file, update the menu in each page you keep (find and replace works well).</p>
+		<p>Below 992px the menu moves into a slide-in panel (Bootstrap offcanvas) opened by the hamburger button. Header 5 uses its own full-screen menu (<code>.fullmenu</code>) on all screen sizes.</p>
+		<h3>Footer styles</h3>
+		<table>
+			<thead><tr><th>Style</th><th>Class</th><th>Demo page</th></tr></thead>
+			<tbody>
+				<tr><td>1 Dark, four columns and a large outline word</td><td><code>footer-dark</code></td><td><code>footer-style-1.html</code></td></tr>
+				<tr><td>2 Light with newsletter</td><td><code>footer-light</code></td><td><code>footer-style-2.html</code></td></tr>
+				<tr><td>3 Minimal</td><td><code>footer-dark footer-minimal</code></td><td><code>footer-style-3.html</code></td></tr>
+				<tr><td>4 Big call to action</td><td><code>footer-dark footer-big</code></td><td><code>footer-style-4.html</code></td></tr>
+			</tbody>
+		</table>
+		<p>The year in the copyright line is filled in automatically by any element with <code>data-year</code>.</p>
+
+		<h2 id="images">Images and media</h2>
+		<p>All photos you see in the demo are included in <code>assets/img/</code>. They come from Unsplash under the CC0 public domain dedication; every file is listed with its photographer and licence record in <code>credits.txt</code>. You may use them in your project, but you will usually want your own photos for a real business.</p>
+		<div class="warn">Photos of people are sample content. CC0 covers the photographer's copyright, not the rights of the people shown. Don't use them in a way that suggests a person works for, or endorses, your business. Replace team and testimonial photos with real ones.</div>
+		<ul>
+			<li>Keep the <code>width</code> and <code>height</code> attributes when you replace an image and use a photo with the same proportions. This keeps the layout stable while the page loads.</li>
+			<li>Images are WebP. JPG and PNG work too; just change the file name in the <code>src</code>.</li>
+			<li>Images below the first screen have <code>loading="lazy"</code>. The main image at the top of a page has <code>fetchpriority="high"</code> and a preload in the <code>&lt;head&gt;</code>; update that preload when you change the image.</li>
+			<li>Typical sizes: blog and portfolio images 1280px wide, team photos 800px, products 900 × 900px, full-width backgrounds 1920px.</li>
+			<li>Team photos are shown in black and white and turn to colour on hover (<code>.team-card__img img</code> in section 38 of <code>style.css</code>). Delete that rule to show them in colour all the time.</li>
+			<li>The home 1 hero collage (<code>.hero-collage</code>) has three tiles: a tall photo, the latest project and a stat card. The round badge text is an SVG <code>&lt;textPath&gt;</code>; edit the words inside it.</li>
+		</ul>
+		<h3>Video hero (home 4)</h3>
+		<p><code>assets/video/hero.mp4</code> is a short silent loop with <code>hero-poster.webp</code> as its poster. Replace both files with your own (keep the video short and small, about 2–4 MB). The video does not autoplay for visitors who prefer reduced motion or use data saver, and the pause button lets anyone stop it.</p>
+		<h3>Video popup</h3>
+		<p>Play buttons open a modal with the local sample video. To show a YouTube or Vimeo video instead, put their embed <code>&lt;iframe&gt;</code> inside the modal body. Note that this loads content from that service (see <a href="#privacy">External connections</a>).</p>
+
+		<h2 id="animations">Animations</h2>
+		<p>Simply has two animation styles. Choose one with <code>data-animation</code> on the <code>&lt;html&gt;</code> tag.</p>
+		<table>
+			<thead><tr><th>Style</th><th>How to turn on</th><th>What you get</th></tr></thead>
+			<tbody>
+				<tr><td><strong>Simple</strong> (default)</td><td>leave <code>data-animation</code> out</td><td>Light CSS fade-ins as sections scroll into view, counters, progress bars, the process line. Fastest option, no extra files.</td></tr>
+				<tr><td><strong>GSAP</strong></td><td><code>data-animation="gsap"</code></td><td>Letter-by-letter titles, line reveals, scrambled labels, image wipes, parallax, a pinned process section, 3D cards, magnetic buttons, a custom cursor, a scroll progress bar and more (30 effect groups, listed at the top of <code>gsap-animations.js</code>).</td></tr>
+			</tbody>
+		</table>
+		<p>The GSAP files are downloaded only when the GSAP style is on. Visitors who prefer reduced motion, use data saver or have a very low-end device always get the Simple style. If the GSAP files fail to load, the page falls back to Simple and nothing stays hidden.</p>
+		<h3>Reveal classes</h3>
+		<p>Add <code>reveal</code> to any element to fade it in when it scrolls into view. Optional modifiers:</p>
+		<ul>
+			<li><code>reveal--left</code>, <code>reveal--right</code>: slide in from the side</li>
+			<li><code>reveal--zoom</code>: grow in slightly</li>
+			<li><code>delay-1</code> … <code>delay-8</code>: stagger elements next to each other</li>
+		</ul>
+<pre><code>&lt;div class="col-lg-4 reveal delay-2"&gt;…&lt;/div&gt;</code></pre>
+		<p>To turn animations off completely, remove the <code>reveal</code> classes or delete the reveal rules in section 24 of <code>style.css</code>.</p>
+
+		<h2 id="components">Components</h2>
+		<p>The <code>elements-*.html</code> pages show every component with its markup. The most used ones:</p>
+		<table>
+			<thead><tr><th>Component</th><th>Markup</th></tr></thead>
+			<tbody>
+				<tr><td>Section intro</td><td><code>&lt;span class="eyebrow"&gt;Label&lt;/span&gt;</code> + <code>&lt;h2 class="section-title"&gt;</code> + <code>&lt;p class="section-lead"&gt;</code>. Numbered version: <code>&lt;span class="section-num"&gt;&lt;b&gt;01&lt;/b&gt;Label&lt;/span&gt;</code></td></tr>
+				<tr><td>Buttons</td><td>Bootstrap buttons plus <code>btn-accent</code>, <code>btn-outline</code>, <code>btn-light-ghost</code>, <code>link-arrow</code>; sizes <code>btn-sm</code> and <code>btn-lg</code></td></tr>
+				<tr><td>Sections</td><td><code>section</code>, <code>section--surface</code> (tinted), <code>section--dark</code>, spacing <code>section--tight</code> / <code>section--loose</code></td></tr>
+				<tr><td>Sliders</td><td>A <code>.swiper</code> with <code>data-swiper="testimonials | cards | logos | hero | gallery"</code> inside a <code>data-slider</code> wrapper that holds its arrows and dots. Swiper files are loaded only on pages that use them.</td></tr>
+				<tr><td>Counters</td><td><code>&lt;span data-count="250"&gt;0&lt;/span&gt;</code> counts up when visible; decimals follow the value, so <code>data-count="4.9"</code> shows one decimal</td></tr>
+				<tr><td>Progress bars</td><td><code>&lt;div class="progress-bar" data-width="85%"&gt;</code> fills when visible</td></tr>
+				<tr><td>Countdown</td><td><code>data-countdown="2027-03-31T09:00:00"</code> (a date) or <code>data-countdown="+30d"</code> (days from the moment the page opens), with <code>data-days</code>, <code>data-hours</code>, <code>data-mins</code>, <code>data-secs</code> inside</td></tr>
+				<tr><td>Lightbox</td><td><code>&lt;a href="big.webp" data-lightbox="group"&gt;&lt;img …&gt;&lt;/a&gt;</code>: arrow keys move between images, Escape closes</td></tr>
+				<tr><td>Filter</td><td>Buttons in <code>data-filter-group="#grid"</code> with <code>data-filter="branding"</code>; grid items with <code>data-cat="branding web"</code></td></tr>
+				<tr><td>Rotating words</td><td><code>&lt;span data-rotator&gt;&lt;span class="is-active"&gt;one&lt;/span&gt;&lt;span&gt;two&lt;/span&gt;&lt;/span&gt;</code></td></tr>
+				<tr><td>Pricing toggle</td><td><code>.billing-toggle</code> switch; prices with <code>data-monthly</code> and <code>data-yearly</code></td></tr>
+				<tr><td>Tabs, accordions, modals, tooltips</td><td>Standard Bootstrap 5.3 markup</td></tr>
+				<tr><td>Icons</td><td>Bootstrap Icons font: <code>&lt;i class="bi bi-heart"&gt;&lt;/i&gt;</code>. Browse all icons at <a href="https://icons.getbootstrap.com/">icons.getbootstrap.com</a>.</td></tr>
+			</tbody>
+		</table>
+		<h3>Helper classes</h3>
+		<p>Simply uses classes instead of inline styles: <code>delay-0</code> … <code>delay-8</code> (reveal delay), <code>mw-340</code>, <code>mw-420</code>, <code>mw-520</code>, <code>mw-560</code> (max widths), <code>pw-*</code> (progress fills), <code>sw-charcoal</code>, <code>sw-olive</code> and so on (colour swatches), <code>text-accent</code>, <code>shadow-soft</code>. They are in section 36 of <code>style.css</code>.</p>
+		<h3>Service icons</h3>
+		<p>The service cards use small two-colour SVG icons (<code>.duo-icon</code>): the lines follow the text colour and one shape uses the accent colour. Each icon is a short inline <code>&lt;svg&gt;</code> in the HTML, so you can copy it, recolour it with CSS or replace it with any Bootstrap Icon (<code>&lt;i class="bi bi-…"&gt;&lt;/i&gt;</code>).</p>
+
+		<h2 id="shop">Shop pages</h2>
+		<p>The shop pages show a complete store layout: home, product grid and list with filters, simple and variable product, quick view, cart, empty cart, checkout, order received, wishlist, account and order tracking.</p>
+		<div class="warn">The shop is a front-end demo. "Add to cart", the mini cart, wishlist, quantity buttons and checkout work in the browser so the pages feel real, but nothing is saved and no payment is taken. To sell online, connect the pages to an e-commerce system (for example WooCommerce, Shopify or Snipcart), or use them as the design for one.</div>
+		<p>Shop markup hooks you will see: <code>data-add-to-cart</code>, <code>data-quick-view</code>, <code>data-wishlist</code>, <code>data-cart-row</code>, <code>data-qty</code>, <code>data-sticky-atc</code> (sticky add-to-cart bar on product pages). Product cards are documented on <code>shop.html</code>; colour swatches use the <code>sw-*</code> classes.</p>
+
+		<h2 id="forms">Forms</h2>
+		<div class="warn"><strong>The forms don't send email until you connect them.</strong> Forms with <code>data-demo-form</code> check the fields in the browser, show a short "sending" state and then a success message. Nothing is sent anywhere.</div>
+		<p>Ways to make them work:</p>
+		<ul>
+			<li><strong>Form service</strong> (no server code): create a form at a service such as Formspree, Getform or Basin. Set the form's <code>action</code> to the URL they give you and <code>method="post"</code>, then remove <code>data-demo-form</code> so the browser submits normally.</li>
+			<li><strong>Your own PHP script:</strong> point <code>action</code> to a script on your host that validates the fields and sends the email (most hosts support PHP <code>mail()</code> or SMTP).</li>
+			<li><strong>WordPress:</strong> when you convert the template, use a form plugin such as Contact Form 7 or WPForms and copy the Simply classes onto its fields.</li>
+		</ul>
+<pre><code>&lt;form action="https://formspree.io/f/your-id" method="post"&gt;
+	…fields with name="…" attributes…
+&lt;/form&gt;</code></pre>
+		<p>Every field already has a <code>name</code>, a label and the right <code>type</code> and <code>autocomplete</code> values. Login, register and account forms are layouts only; they need a real user system behind them.</p>
+
+		<h2 id="javascript">JavaScript</h2>
+		<table>
+			<thead><tr><th>File</th><th>Purpose</th></tr></thead>
+			<tbody>
+				<tr><td><code>vendor/jquery.min.js</code></td><td>jQuery 4.0.0</td></tr>
+				<tr><td><code>vendor/bootstrap.bundle.min.js</code></td><td>Bootstrap 5.3.8 (dropdowns, offcanvas, modals, tabs, collapse, tooltips)</td></tr>
+				<tr><td><code>vendor/swiper-bundle.min.js</code></td><td>Swiper 14.4.0. Not in the page markup: <code>main.js</code> downloads it only on pages with sliders, right away when a slider is near the first screen, otherwise when the visitor scrolls close to one.</td></tr>
+				<tr><td><code>js/main.js</code></td><td>Template behaviour, in 15 numbered sections: header on scroll, dark mode, search overlay, reveals and counters, filter, pricing toggle, sliders, lightbox, demo forms, full-screen menu, rotating words, background video, video modal, shop demo, mobile menu</td></tr>
+				<tr><td><code>js/gsap-animations.js</code></td><td>GSAP animation style; loaded by <code>main.js</code> only when <code>data-animation="gsap"</code> is set</td></tr>
+			</tbody>
+		</table>
+		<p>Behaviour is switched on with <code>data-</code> attributes in the HTML, so you rarely need to touch the JavaScript. The code avoids jQuery APIs removed in version 4, so it also runs with the jQuery 3.7 that WordPress ships.</p>
+		<p>Scripts are loaded at the end of each page in this order: jQuery, Bootstrap, <code>main.js</code> (which adds Swiper and GSAP when they are needed). Keep this order if you add your own scripts after them. To use Swiper in your own code, wait for the slider to be set up, or add <code>&lt;script src="assets/vendor/swiper-bundle.min.js" defer&gt;&lt;/script&gt;</code> before <code>main.js</code>; <code>main.js</code> then uses that copy.</p>
+
+		<h2 id="privacy">External connections and privacy</h2>
+		<p>Simply makes <strong>no external requests</strong>. There are no Google Fonts, CDNs, analytics, maps, embeds or tracking scripts. Fonts, icons, libraries, images and the video are all in the package.</p>
+		<ul>
+			<li><strong>Browser storage:</strong> the template stores the visitor's dark mode choice in <code>localStorage</code> (<code>simply-theme</code>). It is not sent anywhere. The other <code>simply-*</code> keys listed in <a href="#style-options">Style options</a> are only read.</li>
+			<li><strong>Map:</strong> the contact page map is a drawing made with CSS. To show a real map, embed one from Google Maps or OpenStreetMap; that service will then receive the visitor's IP address, so mention it in your privacy policy.</li>
+			<li><strong>Things you add later</strong> (form services, video embeds, analytics, chat widgets) may set cookies or collect data. Check their terms and update <code>privacy-policy.html</code>, which contains sample text only and is not legal advice.</li>
+		</ul>
+
+		<h2 id="seo">SEO</h2>
+		<p>Every page is ready for search engines and social sharing:</p>
+		<ul>
+			<li><strong>Title and description:</strong> each page has its own <code>&lt;title&gt;</code> and <code>&lt;meta name="description"&gt;</code>. Rewrite both for your business: about 50–60 characters for the title and 120–160 for the description.</li>
+			<li><strong>Headings:</strong> one <code>&lt;h1&gt;</code> per page and headings in order. Some listing pages have a visually hidden <code>&lt;h2 class="visually-hidden"&gt;</code> that names the section for search engines and screen readers.</li>
+			<li><strong>Social sharing:</strong> Open Graph and Twitter Card tags in each <code>&lt;head&gt;</code>, with <code>assets/img/og-image.jpg</code> (1200 × 630) as the share image. When the site is live, change <code>og:image</code> to a full URL (<code>https://your-domain.com/assets/img/og-image.jpg</code>) and add <code>&lt;meta property="og:url" content="https://your-domain.com/page.html"&gt;</code> and <code>&lt;link rel="canonical" href="https://your-domain.com/page.html"&gt;</code>; social networks need full addresses.</li>
+			<li><strong>Structured data (JSON-LD):</strong> <code>index.html</code> describes the business (name, address, phone, opening hours), <code>product.html</code> and <code>product-variable.html</code> describe products and prices, <code>blog-details.html</code> describes the article and <code>faq.html</code> lists its questions and answers. Search for <code>application/ld+json</code> in those files and replace the sample values with your own. Check the result with Google's Rich Results Test.</li>
+			<li><strong>Pages kept out of search:</strong> cart, checkout, account, login, thank you, 404, maintenance, search results and the demo pages (elements, header and footer styles) have <code>&lt;meta name="robots" content="noindex, follow"&gt;</code>. Remove that line from any of them you want in search results.</li>
+			<li><strong>robots.txt and sitemap.xml:</strong> both are in the <code>template</code> folder. Replace <code>https://www.example.com/</code> with your domain, remove pages you deleted from <code>sitemap.xml</code>, then submit the sitemap in Google Search Console.</li>
+			<li><strong>Language:</strong> pages use <code>lang="en-AU"</code> for the Australian demo content. Change it to your language and region (for example <code>en-US</code> or <code>en-GB</code>).</li>
+			<li><strong>Images:</strong> every content image has descriptive <code>alt</code> text; decorative images and images next to the same text in a link use an empty <code>alt=""</code>, which is correct.</li>
+		</ul>
+
+		<h2 id="performance">Performance</h2>
+		<ul>
+			<li>One stylesheet and a small set of scripts, all loaded with <code>defer</code>. Swiper (150 KB) and GSAP load only when a page needs them.</li>
+			<li>Fonts are variable WOFF2 files with <code>font-display: swap</code>; the two main fonts and the icon font are preloaded.</li>
+			<li>Images are WebP with fixed dimensions (no layout shift) and lazy loading below the first screen. The home 1 hero images use <code>srcset</code>, so phones download smaller files, and the main image is preloaded.</li>
+			<li>The home 1 hero text animates with CSS from the very first paint instead of waiting for JavaScript, so the page shows its main content straight away.</li>
+			<li>Scroll effects animate only <code>transform</code> and <code>opacity</code>, so scrolling stays smooth.</li>
+			<li><strong><code>.htaccess</code> (Apache hosts):</strong> turns on gzip/Brotli compression and long browser caching for CSS, JS, fonts and images. Compression makes the CSS and JavaScript about 75–80% smaller. If your host uses Nginx or another server, ask your host to enable compression and caching instead. On Windows, files starting with a dot can be hidden: enable "Show hidden files" so you upload it.</li>
+			<li>Compress your own photos before uploading (WebP, about 75–80% quality, no wider than they are shown).</li>
+		</ul>
+		<p>Lighthouse results for <code>index.html</code> served with compression (Chrome 156, November 2026): Performance 100 desktop and 94–95 mobile, Accessibility 100, Best Practices 100, SEO 100. Scores depend on your host, so test your live site with PageSpeed Insights.</p>
+
+		<h2 id="accessibility">Accessibility</h2>
+		<ul>
+			<li>Semantic HTML5 landmarks, one <code>&lt;h1&gt;</code> per page and a logical heading order</li>
+			<li>Menus, dropdowns, the mobile menu, modals, tabs, accordions and sliders work with the keyboard; visible focus outlines</li>
+			<li>Every form field has a label; validation messages are shown in text</li>
+			<li>Images have <code>alt</code> text (decorative ones use an empty <code>alt</code>); icon-only buttons have an <code>aria-label</code></li>
+			<li>Text colours meet WCAG AA contrast in light and dark mode</li>
+			<li>Animations, autoplaying sliders and the background video respect <code>prefers-reduced-motion</code></li>
+			<li>All pages pass html-validate with its recommended rule set</li>
+		</ul>
+		<p>When you add content, write meaningful <code>alt</code> text and keep the heading order.</p>
+
+		<h2 id="wordpress">WordPress conversion</h2>
+		<p>Simply is written so it converts to a WordPress theme without rewriting the design:</p>
+		<ul>
+			<li>Each page has HTML comments that mark the header, every section and the footer. They map to <code>header.php</code>, template parts and <code>footer.php</code>.</li>
+			<li>The scripts use jQuery and avoid APIs removed in jQuery 4, so <code>main.js</code> runs with WordPress's bundled jQuery. Enqueue it with <code>jquery</code> as a dependency.</li>
+			<li>Menus use Bootstrap nav markup. Use a Bootstrap 5 nav walker so <code>wp_nav_menu()</code> outputs the same classes, and map WordPress's <code>current-menu-item</code> to <code>active</code>.</li>
+			<li>Style options are attributes on <code>&lt;html&gt;</code>, which a theme can print from Customizer settings with <code>language_attributes</code> filters.</li>
+			<li>Forms map to a form plugin, the blog pages to <code>home.php</code>, <code>single.php</code> and <code>archive.php</code>, and the shop pages to WooCommerce templates.</li>
+		</ul>
+		<p>Theme conversion is a development task and is not part of item support (see <a href="#support">Support</a>).</p>
+
+		<h2 id="browsers">Browser support</h2>
+		<p>Simply was tested in the latest versions of:</p>
+		<ul>
+			<li>Google Chrome (Windows), desktop and mobile emulation from 320px to 2560px wide</li>
+			<li>Mozilla Firefox (Windows)</li>
+		</ul>
+		<p>It uses standard CSS and JavaScript that current Chromium-based browsers (such as Microsoft Edge) and Safari also support, but only the browsers above were tested for this release. Internet Explorer is not supported.</p>
+
+		<h2 id="credits">Credits</h2>
+		<table>
+			<thead><tr><th>Item</th><th>Licence</th></tr></thead>
+			<tbody>
+				<tr><td><a href="https://getbootstrap.com/">Bootstrap 5.3.8</a></td><td>MIT</td></tr>
+				<tr><td><a href="https://jquery.com/">jQuery 4.0.0</a></td><td>MIT</td></tr>
+				<tr><td><a href="https://swiperjs.com/">Swiper 14.4.0</a></td><td>MIT</td></tr>
+				<tr><td><a href="https://icons.getbootstrap.com/">Bootstrap Icons 1.13.2</a></td><td>MIT</td></tr>
+				<tr><td><a href="https://gsap.com/">GSAP 3.15.1</a> with ScrollTrigger, SplitText and ScrambleTextPlugin</td><td><a href="https://gsap.com/standard-license">GSAP Standard "No Charge" License</a> (free, including commercial use)</td></tr>
+				<tr><td>Inter, Plus Jakarta Sans, Space Grotesk, Fraunces</td><td>SIL Open Font License 1.1 (licence files in <code>assets/fonts/</code>)</td></tr>
+				<tr><td>Photos (68 files) and the frames of the hero video</td><td>CC0 1.0 via Unsplash and Wikimedia Commons; each file, photographer and licence record is listed in <code>credits.txt</code></td></tr>
+			</tbody>
+		</table>
+		<p>The logo, favicon, client logos (fictional brands) and other graphics were made for Simply. All names, companies, addresses, phone numbers, prices and reviews in the demo are fictional.</p>
+
+		<h2 id="support">Support</h2>
+		<p>Support for this item is provided through Wrapmarket under the <a href="https://wrapmarket.com/help/support-policy">Wrapmarket Support Policy</a>. Please contact us from the item's page on Wrapmarket and include the page name and a short description or screenshot of the problem.</p>
+		<p>Your rights to use the item are set out in the <a href="https://wrapmarket.com/help/licenses">Wrapmarket license terms</a>.</p>
+
+		<h2 id="changelog">Changelog</h2>
+		<h3>Version 1.0.2 (18 November 2026)</h3>
+		<ul>
+			<li>Fix: on phones and tablets the menu panel was only as tall as the header bar after the page was scrolled (and always in header style 3), so most menu links were cut off. The header blur now sits on a layer behind the bar, so the menu always fills the screen. The header looks the same.</li>
+		</ul>
+		<h3>Version 1.0.1 (16 November 2026)</h3>
+		<ul>
+			<li>Fix: in header styles 4 and 5 the active link in the mobile menu was white on the light panel.</li>
+			<li>Fix: every Bootstrap colour now follows the theme: outline, success, danger, warning and info buttons, table colour rows, list group active item, accordion arrow, and the light / dark shades used by alerts and badges. Nothing shows Bootstrap's default blue, green, red, yellow or cyan any more, in light and dark mode.</li>
+			<li>Improved: Bootstrap components now use the design's radii, shadows, line height and spacing too (cards, modals, popovers, toasts, dropdowns, list groups, accordions, alerts, tables, input groups, floating labels, navbar, pagination, badges, tooltips, close button, <code>btn-light</code> / <code>btn-dark</code>, <code>.lead</code>), and Bootstrap's greys and colour channels follow the theme in dark mode. <code>rounded-4</code> / <code>rounded-5</code> and <code>shadow</code> utilities use the theme values.</li>
+			<li>Fix: the open list of select fields opens below the field (it opened upwards when there was more room above) and long lists scroll.</li>
+			<li>Fix: moving the mouse just below the header no longer opens the Shop mega menu. The invisible hover area under the menu links stretched across the whole header.</li>
+			<li>Fix: mega menus open right below their link (the gap was 46px, so a menu could close before the mouse reached it). The hover area now belongs to the open menu and covers the gap, in every header style and while the header is scrolled.</li>
+			<li>Fix: on touch screens at desktop width (tablets in landscape) the menus open and close with a tap; hover-to-open only applies to a mouse, so a menu no longer stays stuck open. A menu opened with a click closes when the mouse moves to another menu.</li>
+			<li>Improved: in the mobile menu, an opened sub menu scrolls up to the top of the panel so its links are in view.</li>
+		</ul>
+		<h3>Version 1.0.0 (5 November 2026)</h3>
+		<ul>
+			<li>First release.</li>
+		</ul>
+	</main>
+</div>
+</body>
+</html>

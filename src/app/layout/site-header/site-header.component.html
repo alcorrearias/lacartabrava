@@ -1,0 +1,1074 @@
+@switch (variant()) {
+  @case ('dark') {
+<header class="site-header site-header--dark">
+	<nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+		<div class="container">
+			<a class="brand" routerLink="/"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+
+			<div class="offcanvas offcanvas-end" tabindex="-1" id="siteMenu" aria-labelledby="siteMenuLabel">
+				<div class="offcanvas-header">
+					<a class="brand" id="siteMenuLabel" routerLink="/"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+					<button type="button" class="icon-btn" data-bs-dismiss="offcanvas" aria-label="Close menu"><i class="bi bi-x-lg"></i></button>
+				</div>
+				<div class="offcanvas-body">
+					<ul class="navbar-nav main-nav">
+						<li class="nav-item dropdown">
+							<a class="nav-link dropdown-toggle" data-nav="home" href="javascript:void(0)" role="button" data-bs-toggle="dropdown" aria-expanded="false">Home</a>
+							<ul class="dropdown-menu">
+								<li><a class="dropdown-item" data-nav="home-1" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Creative Agency</a></li>
+								<li><a class="dropdown-item" data-nav="home-2" routerLink="/home-2" routerLinkActive="active">Business Consulting</a></li>
+								<li><a class="dropdown-item" data-nav="home-3" routerLink="/home-3" routerLinkActive="active">Creative Studio <span class="menu-badge">Dark</span></a></li>
+								<li><a class="dropdown-item" data-nav="home-4" routerLink="/home-4" routerLinkActive="active">Video Hero <span class="menu-badge">New</span></a></li>
+							</ul>
+						</li>
+						<li class="nav-item dropdown dropdown-mega dropdown-mega--wide">
+							<a class="nav-link dropdown-toggle" data-nav="pages" href="javascript:void(0)" role="button" data-bs-toggle="dropdown" aria-expanded="false">Pages</a>
+							<div class="dropdown-menu">
+								<div class="row g-2">
+									<div class="col-lg-3">
+										<p class="mega-title"><i class="bi bi-buildings"></i>Company</p>
+										<a class="dropdown-item" data-nav="about" routerLink="/about" routerLinkActive="active">About Us <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="about-2" routerLink="/about-2" routerLinkActive="active">About Us 2</a>
+										<a class="dropdown-item" data-nav="about-3" routerLink="/about-3" routerLinkActive="active">About Us 3 <span class="menu-badge">Dark</span></a>
+										<a class="dropdown-item" data-nav="team" routerLink="/team" routerLinkActive="active">Our Team</a>
+										<a class="dropdown-item" data-nav="team-2" routerLink="/team-2" routerLinkActive="active">Our Team 2</a>
+										<a class="dropdown-item" data-nav="team-details" routerLink="/team-details" routerLinkActive="active">Team Member</a>
+										<a class="dropdown-item" data-nav="careers" routerLink="/careers" routerLinkActive="active">Careers</a>
+										<a class="dropdown-item" data-nav="career-details" routerLink="/career-details" routerLinkActive="active">Career Details</a>
+										<a class="dropdown-item" data-nav="clients" routerLink="/clients" routerLinkActive="active">Clients</a>
+										<a class="dropdown-item" data-nav="testimonials" routerLink="/testimonials" routerLinkActive="active">Testimonials</a>
+									</div>
+									<div class="col-lg-3">
+										<p class="mega-title"><i class="bi bi-stars"></i>Services</p>
+										<a class="dropdown-item" data-nav="services" routerLink="/services" routerLinkActive="active">Services</a>
+										<a class="dropdown-item" data-nav="services-2" routerLink="/services-2" routerLinkActive="active">Services 2</a>
+										<a class="dropdown-item" data-nav="services-3" routerLink="/services-3" routerLinkActive="active">Services 3</a>
+										<a class="dropdown-item" data-nav="service-details" routerLink="/service-details" routerLinkActive="active">Service Details</a>
+										<a class="dropdown-item" data-nav="pricing" routerLink="/pricing" routerLinkActive="active">Pricing <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="pricing-2" routerLink="/pricing-2" routerLinkActive="active">Pricing 2</a>
+										<a class="dropdown-item" data-nav="faq" routerLink="/faq" routerLinkActive="active">FAQ</a>
+										<a class="dropdown-item" data-nav="faq-2" routerLink="/faq-2" routerLinkActive="active">FAQ 2</a>
+										<a class="dropdown-item" data-nav="gallery" routerLink="/gallery" routerLinkActive="active">Gallery Grid</a>
+										<a class="dropdown-item" data-nav="gallery-masonry" routerLink="/gallery-masonry" routerLinkActive="active">Gallery Masonry</a>
+										<a class="dropdown-item" data-nav="gallery-carousel" routerLink="/gallery-carousel" routerLinkActive="active">Gallery Carousel</a>
+									</div>
+									<div class="col-lg-3">
+										<p class="mega-title"><i class="bi bi-tools"></i>Utility</p>
+										<a class="dropdown-item" data-nav="contact" routerLink="/contact" routerLinkActive="active">Contact <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="contact-2" routerLink="/contact-2" routerLinkActive="active">Contact 2</a>
+										<a class="dropdown-item" data-nav="contact-3" routerLink="/contact-3" routerLinkActive="active">Contact 3</a>
+										<a class="dropdown-item" data-nav="login" routerLink="/login" routerLinkActive="active">Log In</a>
+										<a class="dropdown-item" data-nav="register" routerLink="/register" routerLinkActive="active">Register</a>
+										<a class="dropdown-item" data-nav="forgot-password" routerLink="/forgot-password" routerLinkActive="active">Forgot Password</a>
+										<a class="dropdown-item" data-nav="coming-soon" routerLink="/coming-soon" routerLinkActive="active">Coming Soon</a>
+										<a class="dropdown-item" data-nav="maintenance" routerLink="/maintenance" routerLinkActive="active">Maintenance</a>
+										<a class="dropdown-item" data-nav="404" routerLink="/404" routerLinkActive="active">404 Page</a>
+										<a class="dropdown-item" data-nav="404-2" routerLink="/404-2" routerLinkActive="active">404 Page 2</a>
+										<a class="dropdown-item" data-nav="search-results" routerLink="/search-results" routerLinkActive="active">Search Results</a>
+										<a class="dropdown-item" data-nav="thank-you" routerLink="/thank-you" routerLinkActive="active">Thank You</a>
+										<a class="dropdown-item" data-nav="terms" routerLink="/terms" routerLinkActive="active">Terms</a>
+										<a class="dropdown-item" data-nav="privacy-policy" routerLink="/privacy-policy" routerLinkActive="active">Privacy Policy</a>
+									</div>
+									<div class="col-lg-3">
+										<p class="mega-title"><i class="bi bi-grid-1x2"></i>Elements</p>
+										<a class="dropdown-item" data-nav="elements" routerLink="/elements" routerLinkActive="active">All Elements <span class="menu-badge">12</span></a>
+										<a class="dropdown-item" data-nav="elements-typography" routerLink="/elements-typography" routerLinkActive="active">Typography</a>
+										<a class="dropdown-item" data-nav="elements-buttons" routerLink="/elements-buttons" routerLinkActive="active">Buttons</a>
+										<a class="dropdown-item" data-nav="elements-forms" routerLink="/elements-forms" routerLinkActive="active">Forms</a>
+										<a class="dropdown-item" data-nav="elements-icon-boxes" routerLink="/elements-icon-boxes" routerLinkActive="active">Icon Boxes</a>
+										<a class="dropdown-item" data-nav="elements-tabs" routerLink="/elements-tabs" routerLinkActive="active">Tabs &amp; Accordions</a>
+										<a class="dropdown-item" data-nav="elements-counters" routerLink="/elements-counters" routerLinkActive="active">Counters</a>
+										<a class="dropdown-item" data-nav="elements-pricing" routerLink="/elements-pricing" routerLinkActive="active">Pricing Tables</a>
+										<a class="dropdown-item" data-nav="elements-testimonials" routerLink="/elements-testimonials" routerLinkActive="active">Testimonials</a>
+										<a class="dropdown-item" data-nav="elements-alerts" routerLink="/elements-alerts" routerLinkActive="active">Alerts &amp; Modals</a>
+										<a class="dropdown-item" data-nav="headers" routerLink="/headers" routerLinkActive="active">Header Styles <span class="menu-badge">5</span></a>
+										<a class="dropdown-item" data-nav="footers" routerLink="/footers" routerLinkActive="active">Footer Styles <span class="menu-badge">4</span></a>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li class="nav-item dropdown dropdown-mega">
+							<a class="nav-link dropdown-toggle" data-nav="portfolio" href="javascript:void(0)" role="button" data-bs-toggle="dropdown" aria-expanded="false">Portfolio</a>
+							<div class="dropdown-menu">
+								<div class="row g-2">
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-grid"></i>Portfolio Layouts</p>
+										<a class="dropdown-item" data-nav="portfolio-grid-2" routerLink="/portfolio-grid-2" routerLinkActive="active">Grid 2 Columns</a>
+										<a class="dropdown-item" data-nav="portfolio-grid-3" routerLink="/portfolio-grid-3" routerLinkActive="active">Grid 3 Columns <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="portfolio-grid-4" routerLink="/portfolio-grid-4" routerLinkActive="active">Grid 4 Columns</a>
+										<a class="dropdown-item" data-nav="portfolio-masonry" routerLink="/portfolio-masonry" routerLinkActive="active">Masonry <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="portfolio-wide" routerLink="/portfolio-wide" routerLinkActive="active">Wide, No Gap</a>
+										<a class="dropdown-item" data-nav="portfolio-list" routerLink="/portfolio-list" routerLinkActive="active">List / Showcase</a>
+									</div>
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-file-earmark-richtext"></i>Project Details</p>
+										<a class="dropdown-item" data-nav="portfolio-details" routerLink="/portfolio-details" routerLinkActive="active">Details Classic</a>
+										<a class="dropdown-item" data-nav="portfolio-details-2" routerLink="/portfolio-details-2" routerLinkActive="active">Details Gallery Slider</a>
+										<a class="dropdown-item" data-nav="portfolio-details-3" routerLink="/portfolio-details-3" routerLinkActive="active">Details Sticky Info</a>
+									</div>
+									<div class="col-lg-4">
+										<a class="mega-promo" routerLink="/portfolio-masonry">
+											<img src="/assets/img/portfolio/work-5.webp" width="300" height="400" alt="" loading="lazy">
+											<span>250+ projects for brands we love <i class="bi bi-arrow-up-right"></i></span>
+										</a>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li class="nav-item dropdown dropdown-mega">
+							<a class="nav-link dropdown-toggle" data-nav="blog" href="javascript:void(0)" role="button" data-bs-toggle="dropdown" aria-expanded="false">Blog</a>
+							<div class="dropdown-menu">
+								<div class="row g-2">
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-journal-text"></i>Blog Layouts</p>
+										<a class="dropdown-item" data-nav="blog-grid" routerLink="/blog-grid" routerLinkActive="active">Grid, No Sidebar <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="blog-grid-sidebar" routerLink="/blog-grid-sidebar" routerLinkActive="active">Grid, Right Sidebar</a>
+										<a class="dropdown-item" data-nav="blog-grid-left" routerLink="/blog-grid-left" routerLinkActive="active">Grid, Left Sidebar</a>
+										<a class="dropdown-item" data-nav="blog-list" routerLink="/blog-list" routerLinkActive="active">List</a>
+										<a class="dropdown-item" data-nav="blog-masonry" routerLink="/blog-masonry" routerLinkActive="active">Masonry</a>
+										<a class="dropdown-item" data-nav="blog-classic" routerLink="/blog-classic" routerLinkActive="active">Classic</a>
+									</div>
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-file-text"></i>Post Details</p>
+										<a class="dropdown-item" data-nav="blog-details" routerLink="/blog-details" routerLinkActive="active">Right Sidebar</a>
+										<a class="dropdown-item" data-nav="blog-details-left" routerLink="/blog-details-left" routerLinkActive="active">Left Sidebar</a>
+										<a class="dropdown-item" data-nav="blog-details-full" routerLink="/blog-details-full" routerLinkActive="active">Full Width</a>
+									</div>
+									<div class="col-lg-4">
+										<a class="mega-promo" routerLink="/blog-details">
+											<img src="/assets/img/blog/blog-2.webp" width="300" height="400" alt="" loading="lazy">
+											<span>How we make websites load in under one second <i class="bi bi-arrow-up-right"></i></span>
+										</a>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li class="nav-item dropdown dropdown-mega">
+							<a class="nav-link dropdown-toggle" data-nav="shop" href="javascript:void(0)" role="button" data-bs-toggle="dropdown" aria-expanded="false">Shop</a>
+							<div class="dropdown-menu">
+								<div class="row g-2">
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-bag"></i>Shop Layouts</p>
+										<a class="dropdown-item" routerLink="/shop-home" routerLinkActive="active">Store Home <span class="menu-badge">New</span></a>
+										<a class="dropdown-item" routerLink="/shop" routerLinkActive="active">Shop, Sidebar</a>
+										<a class="dropdown-item" routerLink="/shop-full" routerLinkActive="active">Shop, Full Width</a>
+										<a class="dropdown-item" routerLink="/shop-list" routerLinkActive="active">Shop, List View</a>
+										<a class="dropdown-item" routerLink="/product" routerLinkActive="active">Product Simple</a>
+										<a class="dropdown-item" routerLink="/product-variable" routerLinkActive="active">Product Variable</a>
+									</div>
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-cart3"></i>Shop Pages</p>
+										<a class="dropdown-item" routerLink="/cart" routerLinkActive="active">Cart</a>
+										<a class="dropdown-item" routerLink="/cart-empty" routerLinkActive="active">Empty Cart</a>
+										<a class="dropdown-item" routerLink="/checkout" routerLinkActive="active">Checkout</a>
+										<a class="dropdown-item" routerLink="/order-received" routerLinkActive="active">Order Received</a>
+										<a class="dropdown-item" routerLink="/my-account" routerLinkActive="active">My Account</a>
+										<a class="dropdown-item" routerLink="/account-login" routerLinkActive="active">Login &amp; Register</a>
+										<a class="dropdown-item" routerLink="/wishlist" routerLinkActive="active">Wishlist</a>
+										<a class="dropdown-item" routerLink="/track-order" routerLinkActive="active">Track Order</a>
+									</div>
+									<div class="col-lg-4">
+										<a class="mega-promo" routerLink="/shop-home">
+											<img src="/assets/img/shop/product-6.webp" width="300" height="300" alt="" loading="lazy">
+											<span>Simply Store: spring sale up to 30% off <i class="bi bi-arrow-up-right"></i></span>
+										</a>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li class="nav-item"><a class="nav-link" data-nav="contact" routerLink="/contact" routerLinkActive="active">Contact</a></li>
+					</ul>
+
+					<div class="mobile-extra">
+						<a class="btn btn-primary w-100 mb-4" routerLink="/contact">Start a Project <i class="bi bi-arrow-right"></i></a>
+						<a class="contact-line" href="mailto:hello&#64;simply.example"><i class="bi bi-envelope"></i>hello&#64;simply.example</a>
+						<a class="contact-line" href="tel:+61390000000"><i class="bi bi-telephone"></i>+61&nbsp;3&nbsp;9000&nbsp;0000</a>
+						<div class="social mt-3">
+							<a class="icon-btn" href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+							<a class="icon-btn" href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+							<a class="icon-btn" href="#" aria-label="Dribbble"><i class="bi bi-dribbble"></i></a>
+							<a class="icon-btn" href="#" aria-label="Behance"><i class="bi bi-behance"></i></a>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="header-actions">
+				<button type="button" class="icon-btn theme-toggle" aria-label="Toggle dark mode"><i class="bi bi-moon-stars"></i><i class="bi bi-sun"></i></button>
+				<button type="button" class="icon-btn" data-search-open aria-label="Search"><i class="bi bi-search"></i></button>
+				<a class="btn btn-accent d-none d-sm-inline-flex" routerLink="/contact">Let's Talk <i class="bi bi-arrow-right"></i></a>
+				<button class="menu-toggle d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#siteMenu" aria-controls="siteMenu" aria-label="Open menu"><span></span><span></span><span></span></button>
+			</div>
+
+		</div>
+	</nav>
+</header>
+  }
+  @case ('floating') {
+<header class="site-header site-header--floating">
+	<nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+		<div class="container">
+			<a class="brand" routerLink="/"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+
+			<div class="offcanvas offcanvas-end" tabindex="-1" id="siteMenu" aria-labelledby="siteMenuLabel">
+				<div class="offcanvas-header">
+					<a class="brand" id="siteMenuLabel" routerLink="/"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+					<button type="button" class="icon-btn" data-bs-dismiss="offcanvas" aria-label="Close menu"><i class="bi bi-x-lg"></i></button>
+				</div>
+				<div class="offcanvas-body">
+					<ul class="navbar-nav main-nav">
+						<li class="nav-item dropdown">
+							<a class="nav-link dropdown-toggle" data-nav="home" href="javascript:void(0)" role="button" data-bs-toggle="dropdown" aria-expanded="false">Home</a>
+							<ul class="dropdown-menu">
+								<li><a class="dropdown-item" data-nav="home-1" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Creative Agency</a></li>
+								<li><a class="dropdown-item" data-nav="home-2" routerLink="/home-2" routerLinkActive="active">Business Consulting</a></li>
+								<li><a class="dropdown-item" data-nav="home-3" routerLink="/home-3" routerLinkActive="active">Creative Studio <span class="menu-badge">Dark</span></a></li>
+								<li><a class="dropdown-item" data-nav="home-4" routerLink="/home-4" routerLinkActive="active">Video Hero <span class="menu-badge">New</span></a></li>
+							</ul>
+						</li>
+						<li class="nav-item dropdown dropdown-mega dropdown-mega--wide">
+							<a class="nav-link dropdown-toggle" data-nav="pages" href="javascript:void(0)" role="button" data-bs-toggle="dropdown" aria-expanded="false">Pages</a>
+							<div class="dropdown-menu">
+								<div class="row g-2">
+									<div class="col-lg-3">
+										<p class="mega-title"><i class="bi bi-buildings"></i>Company</p>
+										<a class="dropdown-item" data-nav="about" routerLink="/about" routerLinkActive="active">About Us <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="about-2" routerLink="/about-2" routerLinkActive="active">About Us 2</a>
+										<a class="dropdown-item" data-nav="about-3" routerLink="/about-3" routerLinkActive="active">About Us 3 <span class="menu-badge">Dark</span></a>
+										<a class="dropdown-item" data-nav="team" routerLink="/team" routerLinkActive="active">Our Team</a>
+										<a class="dropdown-item" data-nav="team-2" routerLink="/team-2" routerLinkActive="active">Our Team 2</a>
+										<a class="dropdown-item" data-nav="team-details" routerLink="/team-details" routerLinkActive="active">Team Member</a>
+										<a class="dropdown-item" data-nav="careers" routerLink="/careers" routerLinkActive="active">Careers</a>
+										<a class="dropdown-item" data-nav="career-details" routerLink="/career-details" routerLinkActive="active">Career Details</a>
+										<a class="dropdown-item" data-nav="clients" routerLink="/clients" routerLinkActive="active">Clients</a>
+										<a class="dropdown-item" data-nav="testimonials" routerLink="/testimonials" routerLinkActive="active">Testimonials</a>
+									</div>
+									<div class="col-lg-3">
+										<p class="mega-title"><i class="bi bi-stars"></i>Services</p>
+										<a class="dropdown-item" data-nav="services" routerLink="/services" routerLinkActive="active">Services</a>
+										<a class="dropdown-item" data-nav="services-2" routerLink="/services-2" routerLinkActive="active">Services 2</a>
+										<a class="dropdown-item" data-nav="services-3" routerLink="/services-3" routerLinkActive="active">Services 3</a>
+										<a class="dropdown-item" data-nav="service-details" routerLink="/service-details" routerLinkActive="active">Service Details</a>
+										<a class="dropdown-item" data-nav="pricing" routerLink="/pricing" routerLinkActive="active">Pricing <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="pricing-2" routerLink="/pricing-2" routerLinkActive="active">Pricing 2</a>
+										<a class="dropdown-item" data-nav="faq" routerLink="/faq" routerLinkActive="active">FAQ</a>
+										<a class="dropdown-item" data-nav="faq-2" routerLink="/faq-2" routerLinkActive="active">FAQ 2</a>
+										<a class="dropdown-item" data-nav="gallery" routerLink="/gallery" routerLinkActive="active">Gallery Grid</a>
+										<a class="dropdown-item" data-nav="gallery-masonry" routerLink="/gallery-masonry" routerLinkActive="active">Gallery Masonry</a>
+										<a class="dropdown-item" data-nav="gallery-carousel" routerLink="/gallery-carousel" routerLinkActive="active">Gallery Carousel</a>
+									</div>
+									<div class="col-lg-3">
+										<p class="mega-title"><i class="bi bi-tools"></i>Utility</p>
+										<a class="dropdown-item" data-nav="contact" routerLink="/contact" routerLinkActive="active">Contact <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="contact-2" routerLink="/contact-2" routerLinkActive="active">Contact 2</a>
+										<a class="dropdown-item" data-nav="contact-3" routerLink="/contact-3" routerLinkActive="active">Contact 3</a>
+										<a class="dropdown-item" data-nav="login" routerLink="/login" routerLinkActive="active">Log In</a>
+										<a class="dropdown-item" data-nav="register" routerLink="/register" routerLinkActive="active">Register</a>
+										<a class="dropdown-item" data-nav="forgot-password" routerLink="/forgot-password" routerLinkActive="active">Forgot Password</a>
+										<a class="dropdown-item" data-nav="coming-soon" routerLink="/coming-soon" routerLinkActive="active">Coming Soon</a>
+										<a class="dropdown-item" data-nav="maintenance" routerLink="/maintenance" routerLinkActive="active">Maintenance</a>
+										<a class="dropdown-item" data-nav="404" routerLink="/404" routerLinkActive="active">404 Page</a>
+										<a class="dropdown-item" data-nav="404-2" routerLink="/404-2" routerLinkActive="active">404 Page 2</a>
+										<a class="dropdown-item" data-nav="search-results" routerLink="/search-results" routerLinkActive="active">Search Results</a>
+										<a class="dropdown-item" data-nav="thank-you" routerLink="/thank-you" routerLinkActive="active">Thank You</a>
+										<a class="dropdown-item" data-nav="terms" routerLink="/terms" routerLinkActive="active">Terms</a>
+										<a class="dropdown-item" data-nav="privacy-policy" routerLink="/privacy-policy" routerLinkActive="active">Privacy Policy</a>
+									</div>
+									<div class="col-lg-3">
+										<p class="mega-title"><i class="bi bi-grid-1x2"></i>Elements</p>
+										<a class="dropdown-item" data-nav="elements" routerLink="/elements" routerLinkActive="active">All Elements <span class="menu-badge">12</span></a>
+										<a class="dropdown-item" data-nav="elements-typography" routerLink="/elements-typography" routerLinkActive="active">Typography</a>
+										<a class="dropdown-item" data-nav="elements-buttons" routerLink="/elements-buttons" routerLinkActive="active">Buttons</a>
+										<a class="dropdown-item" data-nav="elements-forms" routerLink="/elements-forms" routerLinkActive="active">Forms</a>
+										<a class="dropdown-item" data-nav="elements-icon-boxes" routerLink="/elements-icon-boxes" routerLinkActive="active">Icon Boxes</a>
+										<a class="dropdown-item" data-nav="elements-tabs" routerLink="/elements-tabs" routerLinkActive="active">Tabs &amp; Accordions</a>
+										<a class="dropdown-item" data-nav="elements-counters" routerLink="/elements-counters" routerLinkActive="active">Counters</a>
+										<a class="dropdown-item" data-nav="elements-pricing" routerLink="/elements-pricing" routerLinkActive="active">Pricing Tables</a>
+										<a class="dropdown-item" data-nav="elements-testimonials" routerLink="/elements-testimonials" routerLinkActive="active">Testimonials</a>
+										<a class="dropdown-item" data-nav="elements-alerts" routerLink="/elements-alerts" routerLinkActive="active">Alerts &amp; Modals</a>
+										<a class="dropdown-item" data-nav="headers" routerLink="/headers" routerLinkActive="active">Header Styles <span class="menu-badge">5</span></a>
+										<a class="dropdown-item" data-nav="footers" routerLink="/footers" routerLinkActive="active">Footer Styles <span class="menu-badge">4</span></a>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li class="nav-item dropdown dropdown-mega">
+							<a class="nav-link dropdown-toggle" data-nav="portfolio" href="javascript:void(0)" role="button" data-bs-toggle="dropdown" aria-expanded="false">Portfolio</a>
+							<div class="dropdown-menu">
+								<div class="row g-2">
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-grid"></i>Portfolio Layouts</p>
+										<a class="dropdown-item" data-nav="portfolio-grid-2" routerLink="/portfolio-grid-2" routerLinkActive="active">Grid 2 Columns</a>
+										<a class="dropdown-item" data-nav="portfolio-grid-3" routerLink="/portfolio-grid-3" routerLinkActive="active">Grid 3 Columns <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="portfolio-grid-4" routerLink="/portfolio-grid-4" routerLinkActive="active">Grid 4 Columns</a>
+										<a class="dropdown-item" data-nav="portfolio-masonry" routerLink="/portfolio-masonry" routerLinkActive="active">Masonry <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="portfolio-wide" routerLink="/portfolio-wide" routerLinkActive="active">Wide, No Gap</a>
+										<a class="dropdown-item" data-nav="portfolio-list" routerLink="/portfolio-list" routerLinkActive="active">List / Showcase</a>
+									</div>
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-file-earmark-richtext"></i>Project Details</p>
+										<a class="dropdown-item" data-nav="portfolio-details" routerLink="/portfolio-details" routerLinkActive="active">Details Classic</a>
+										<a class="dropdown-item" data-nav="portfolio-details-2" routerLink="/portfolio-details-2" routerLinkActive="active">Details Gallery Slider</a>
+										<a class="dropdown-item" data-nav="portfolio-details-3" routerLink="/portfolio-details-3" routerLinkActive="active">Details Sticky Info</a>
+									</div>
+									<div class="col-lg-4">
+										<a class="mega-promo" routerLink="/portfolio-masonry">
+											<img src="/assets/img/portfolio/work-5.webp" width="300" height="400" alt="" loading="lazy">
+											<span>250+ projects for brands we love <i class="bi bi-arrow-up-right"></i></span>
+										</a>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li class="nav-item dropdown dropdown-mega">
+							<a class="nav-link dropdown-toggle" data-nav="blog" href="javascript:void(0)" role="button" data-bs-toggle="dropdown" aria-expanded="false">Blog</a>
+							<div class="dropdown-menu">
+								<div class="row g-2">
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-journal-text"></i>Blog Layouts</p>
+										<a class="dropdown-item" data-nav="blog-grid" routerLink="/blog-grid" routerLinkActive="active">Grid, No Sidebar <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="blog-grid-sidebar" routerLink="/blog-grid-sidebar" routerLinkActive="active">Grid, Right Sidebar</a>
+										<a class="dropdown-item" data-nav="blog-grid-left" routerLink="/blog-grid-left" routerLinkActive="active">Grid, Left Sidebar</a>
+										<a class="dropdown-item" data-nav="blog-list" routerLink="/blog-list" routerLinkActive="active">List</a>
+										<a class="dropdown-item" data-nav="blog-masonry" routerLink="/blog-masonry" routerLinkActive="active">Masonry</a>
+										<a class="dropdown-item" data-nav="blog-classic" routerLink="/blog-classic" routerLinkActive="active">Classic</a>
+									</div>
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-file-text"></i>Post Details</p>
+										<a class="dropdown-item" data-nav="blog-details" routerLink="/blog-details" routerLinkActive="active">Right Sidebar</a>
+										<a class="dropdown-item" data-nav="blog-details-left" routerLink="/blog-details-left" routerLinkActive="active">Left Sidebar</a>
+										<a class="dropdown-item" data-nav="blog-details-full" routerLink="/blog-details-full" routerLinkActive="active">Full Width</a>
+									</div>
+									<div class="col-lg-4">
+										<a class="mega-promo" routerLink="/blog-details">
+											<img src="/assets/img/blog/blog-2.webp" width="300" height="400" alt="" loading="lazy">
+											<span>How we make websites load in under one second <i class="bi bi-arrow-up-right"></i></span>
+										</a>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li class="nav-item dropdown dropdown-mega">
+							<a class="nav-link dropdown-toggle" data-nav="shop" href="javascript:void(0)" role="button" data-bs-toggle="dropdown" aria-expanded="false">Shop</a>
+							<div class="dropdown-menu">
+								<div class="row g-2">
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-bag"></i>Shop Layouts</p>
+										<a class="dropdown-item" routerLink="/shop-home" routerLinkActive="active">Store Home <span class="menu-badge">New</span></a>
+										<a class="dropdown-item" routerLink="/shop" routerLinkActive="active">Shop, Sidebar</a>
+										<a class="dropdown-item" routerLink="/shop-full" routerLinkActive="active">Shop, Full Width</a>
+										<a class="dropdown-item" routerLink="/shop-list" routerLinkActive="active">Shop, List View</a>
+										<a class="dropdown-item" routerLink="/product" routerLinkActive="active">Product Simple</a>
+										<a class="dropdown-item" routerLink="/product-variable" routerLinkActive="active">Product Variable</a>
+									</div>
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-cart3"></i>Shop Pages</p>
+										<a class="dropdown-item" routerLink="/cart" routerLinkActive="active">Cart</a>
+										<a class="dropdown-item" routerLink="/cart-empty" routerLinkActive="active">Empty Cart</a>
+										<a class="dropdown-item" routerLink="/checkout" routerLinkActive="active">Checkout</a>
+										<a class="dropdown-item" routerLink="/order-received" routerLinkActive="active">Order Received</a>
+										<a class="dropdown-item" routerLink="/my-account" routerLinkActive="active">My Account</a>
+										<a class="dropdown-item" routerLink="/account-login" routerLinkActive="active">Login &amp; Register</a>
+										<a class="dropdown-item" routerLink="/wishlist" routerLinkActive="active">Wishlist</a>
+										<a class="dropdown-item" routerLink="/track-order" routerLinkActive="active">Track Order</a>
+									</div>
+									<div class="col-lg-4">
+										<a class="mega-promo" routerLink="/shop-home">
+											<img src="/assets/img/shop/product-6.webp" width="300" height="300" alt="" loading="lazy">
+											<span>Simply Store: spring sale up to 30% off <i class="bi bi-arrow-up-right"></i></span>
+										</a>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li class="nav-item"><a class="nav-link" data-nav="contact" routerLink="/contact" routerLinkActive="active">Contact</a></li>
+					</ul>
+
+					<div class="mobile-extra">
+						<a class="btn btn-primary w-100 mb-4" routerLink="/contact">Start a Project <i class="bi bi-arrow-right"></i></a>
+						<a class="contact-line" href="mailto:hello&#64;simply.example"><i class="bi bi-envelope"></i>hello&#64;simply.example</a>
+						<a class="contact-line" href="tel:+61390000000"><i class="bi bi-telephone"></i>+61&nbsp;3&nbsp;9000&nbsp;0000</a>
+						<div class="social mt-3">
+							<a class="icon-btn" href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+							<a class="icon-btn" href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+							<a class="icon-btn" href="#" aria-label="Dribbble"><i class="bi bi-dribbble"></i></a>
+							<a class="icon-btn" href="#" aria-label="Behance"><i class="bi bi-behance"></i></a>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="header-actions">
+				<button type="button" class="icon-btn theme-toggle" aria-label="Toggle dark mode"><i class="bi bi-moon-stars"></i><i class="bi bi-sun"></i></button>
+				<button type="button" class="icon-btn" data-search-open aria-label="Search"><i class="bi bi-search"></i></button>
+				<a class="btn btn-primary d-none d-sm-inline-flex" routerLink="/contact">Get Started <i class="bi bi-arrow-right"></i></a>
+				<button class="menu-toggle d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#siteMenu" aria-controls="siteMenu" aria-label="Open menu"><span></span><span></span><span></span></button>
+			</div>
+
+		</div>
+	</nav>
+</header>
+  }
+  @case ('topbar') {
+<header class="site-header site-header--topbar">
+	<div class="topbar">
+		<div class="container">
+			<div class="topbar-info">
+				<a href="mailto:hello&#64;simply.example"><i class="bi bi-envelope"></i>hello&#64;simply.example</a>
+				<span><i class="bi bi-telephone"></i>+61&nbsp;3&nbsp;9000&nbsp;0000</span>
+				<span><i class="bi bi-geo-alt"></i>120 Collins Street, Melbourne VIC</span>
+			</div>
+			<div class="topbar-social">
+				<a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+				<a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+				<a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+				<a href="#" aria-label="X"><i class="bi bi-twitter-x"></i></a>
+			</div>
+		</div>
+	</div>
+	<nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+		<div class="container">
+			<a class="brand" routerLink="/"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+
+			<div class="offcanvas offcanvas-end" tabindex="-1" id="siteMenu" aria-labelledby="siteMenuLabel">
+				<div class="offcanvas-header">
+					<a class="brand" id="siteMenuLabel" routerLink="/"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+					<button type="button" class="icon-btn" data-bs-dismiss="offcanvas" aria-label="Close menu"><i class="bi bi-x-lg"></i></button>
+				</div>
+				<div class="offcanvas-body">
+					<ul class="navbar-nav main-nav">
+						<li class="nav-item dropdown">
+							<a class="nav-link dropdown-toggle" data-nav="home" href="javascript:void(0)" role="button" data-bs-toggle="dropdown" aria-expanded="false">Home</a>
+							<ul class="dropdown-menu">
+								<li><a class="dropdown-item" data-nav="home-1" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Creative Agency</a></li>
+								<li><a class="dropdown-item" data-nav="home-2" routerLink="/home-2" routerLinkActive="active">Business Consulting</a></li>
+								<li><a class="dropdown-item" data-nav="home-3" routerLink="/home-3" routerLinkActive="active">Creative Studio <span class="menu-badge">Dark</span></a></li>
+								<li><a class="dropdown-item" data-nav="home-4" routerLink="/home-4" routerLinkActive="active">Video Hero <span class="menu-badge">New</span></a></li>
+							</ul>
+						</li>
+						<li class="nav-item dropdown dropdown-mega dropdown-mega--wide">
+							<a class="nav-link dropdown-toggle " data-nav="pages" href="javascript:void(0)" role="button" data-bs-toggle="dropdown" aria-expanded="false">Pages</a>
+							<div class="dropdown-menu">
+								<div class="row g-2">
+									<div class="col-lg-3">
+										<p class="mega-title"><i class="bi bi-buildings"></i>Company</p>
+										<a class="dropdown-item " data-nav="about" routerLink="/about" routerLinkActive="active">About Us <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item " data-nav="about-2" routerLink="/about-2" routerLinkActive="active">About Us 2</a>
+										<a class="dropdown-item" data-nav="about-3" routerLink="/about-3" routerLinkActive="active">About Us 3 <span class="menu-badge">Dark</span></a>
+										<a class="dropdown-item" data-nav="team" routerLink="/team" routerLinkActive="active">Our Team</a>
+										<a class="dropdown-item" data-nav="team-2" routerLink="/team-2" routerLinkActive="active">Our Team 2</a>
+										<a class="dropdown-item" data-nav="team-details" routerLink="/team-details" routerLinkActive="active">Team Member</a>
+										<a class="dropdown-item" data-nav="careers" routerLink="/careers" routerLinkActive="active">Careers</a>
+										<a class="dropdown-item" data-nav="career-details" routerLink="/career-details" routerLinkActive="active">Career Details</a>
+										<a class="dropdown-item" data-nav="clients" routerLink="/clients" routerLinkActive="active">Clients</a>
+										<a class="dropdown-item" data-nav="testimonials" routerLink="/testimonials" routerLinkActive="active">Testimonials</a>
+									</div>
+									<div class="col-lg-3">
+										<p class="mega-title"><i class="bi bi-stars"></i>Services</p>
+										<a class="dropdown-item" data-nav="services" routerLink="/services" routerLinkActive="active">Services</a>
+										<a class="dropdown-item" data-nav="services-2" routerLink="/services-2" routerLinkActive="active">Services 2</a>
+										<a class="dropdown-item" data-nav="services-3" routerLink="/services-3" routerLinkActive="active">Services 3</a>
+										<a class="dropdown-item" data-nav="service-details" routerLink="/service-details" routerLinkActive="active">Service Details</a>
+										<a class="dropdown-item" data-nav="pricing" routerLink="/pricing" routerLinkActive="active">Pricing <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="pricing-2" routerLink="/pricing-2" routerLinkActive="active">Pricing 2</a>
+										<a class="dropdown-item" data-nav="faq" routerLink="/faq" routerLinkActive="active">FAQ</a>
+										<a class="dropdown-item" data-nav="faq-2" routerLink="/faq-2" routerLinkActive="active">FAQ 2</a>
+										<a class="dropdown-item" data-nav="gallery" routerLink="/gallery" routerLinkActive="active">Gallery Grid</a>
+										<a class="dropdown-item" data-nav="gallery-masonry" routerLink="/gallery-masonry" routerLinkActive="active">Gallery Masonry</a>
+										<a class="dropdown-item" data-nav="gallery-carousel" routerLink="/gallery-carousel" routerLinkActive="active">Gallery Carousel</a>
+									</div>
+									<div class="col-lg-3">
+										<p class="mega-title"><i class="bi bi-tools"></i>Utility</p>
+										<a class="dropdown-item" data-nav="contact" routerLink="/contact" routerLinkActive="active">Contact <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="contact-2" routerLink="/contact-2" routerLinkActive="active">Contact 2</a>
+										<a class="dropdown-item" data-nav="contact-3" routerLink="/contact-3" routerLinkActive="active">Contact 3</a>
+										<a class="dropdown-item" data-nav="login" routerLink="/login" routerLinkActive="active">Log In</a>
+										<a class="dropdown-item" data-nav="register" routerLink="/register" routerLinkActive="active">Register</a>
+										<a class="dropdown-item" data-nav="forgot-password" routerLink="/forgot-password" routerLinkActive="active">Forgot Password</a>
+										<a class="dropdown-item" data-nav="coming-soon" routerLink="/coming-soon" routerLinkActive="active">Coming Soon</a>
+										<a class="dropdown-item" data-nav="maintenance" routerLink="/maintenance" routerLinkActive="active">Maintenance</a>
+										<a class="dropdown-item" data-nav="404" routerLink="/404" routerLinkActive="active">404 Page</a>
+										<a class="dropdown-item" data-nav="404-2" routerLink="/404-2" routerLinkActive="active">404 Page 2</a>
+										<a class="dropdown-item" data-nav="search-results" routerLink="/search-results" routerLinkActive="active">Search Results</a>
+										<a class="dropdown-item" data-nav="thank-you" routerLink="/thank-you" routerLinkActive="active">Thank You</a>
+										<a class="dropdown-item" data-nav="terms" routerLink="/terms" routerLinkActive="active">Terms</a>
+										<a class="dropdown-item" data-nav="privacy-policy" routerLink="/privacy-policy" routerLinkActive="active">Privacy Policy</a>
+									</div>
+									<div class="col-lg-3">
+										<p class="mega-title"><i class="bi bi-grid-1x2"></i>Elements</p>
+										<a class="dropdown-item" data-nav="elements" routerLink="/elements" routerLinkActive="active">All Elements <span class="menu-badge">12</span></a>
+										<a class="dropdown-item" data-nav="elements-typography" routerLink="/elements-typography" routerLinkActive="active">Typography</a>
+										<a class="dropdown-item" data-nav="elements-buttons" routerLink="/elements-buttons" routerLinkActive="active">Buttons</a>
+										<a class="dropdown-item" data-nav="elements-forms" routerLink="/elements-forms" routerLinkActive="active">Forms</a>
+										<a class="dropdown-item" data-nav="elements-icon-boxes" routerLink="/elements-icon-boxes" routerLinkActive="active">Icon Boxes</a>
+										<a class="dropdown-item" data-nav="elements-tabs" routerLink="/elements-tabs" routerLinkActive="active">Tabs &amp; Accordions</a>
+										<a class="dropdown-item" data-nav="elements-counters" routerLink="/elements-counters" routerLinkActive="active">Counters</a>
+										<a class="dropdown-item" data-nav="elements-pricing" routerLink="/elements-pricing" routerLinkActive="active">Pricing Tables</a>
+										<a class="dropdown-item" data-nav="elements-testimonials" routerLink="/elements-testimonials" routerLinkActive="active">Testimonials</a>
+										<a class="dropdown-item" data-nav="elements-alerts" routerLink="/elements-alerts" routerLinkActive="active">Alerts &amp; Modals</a>
+										<a class="dropdown-item" data-nav="headers" routerLink="/headers" routerLinkActive="active">Header Styles <span class="menu-badge">5</span></a>
+										<a class="dropdown-item" data-nav="footers" routerLink="/footers" routerLinkActive="active">Footer Styles <span class="menu-badge">4</span></a>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li class="nav-item dropdown dropdown-mega">
+							<a class="nav-link dropdown-toggle" data-nav="portfolio" href="javascript:void(0)" role="button" data-bs-toggle="dropdown" aria-expanded="false">Portfolio</a>
+							<div class="dropdown-menu">
+								<div class="row g-2">
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-grid"></i>Portfolio Layouts</p>
+										<a class="dropdown-item" data-nav="portfolio-grid-2" routerLink="/portfolio-grid-2" routerLinkActive="active">Grid 2 Columns</a>
+										<a class="dropdown-item" data-nav="portfolio-grid-3" routerLink="/portfolio-grid-3" routerLinkActive="active">Grid 3 Columns <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="portfolio-grid-4" routerLink="/portfolio-grid-4" routerLinkActive="active">Grid 4 Columns</a>
+										<a class="dropdown-item" data-nav="portfolio-masonry" routerLink="/portfolio-masonry" routerLinkActive="active">Masonry <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="portfolio-wide" routerLink="/portfolio-wide" routerLinkActive="active">Wide, No Gap</a>
+										<a class="dropdown-item" data-nav="portfolio-list" routerLink="/portfolio-list" routerLinkActive="active">List / Showcase</a>
+									</div>
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-file-earmark-richtext"></i>Project Details</p>
+										<a class="dropdown-item" data-nav="portfolio-details" routerLink="/portfolio-details" routerLinkActive="active">Details Classic</a>
+										<a class="dropdown-item" data-nav="portfolio-details-2" routerLink="/portfolio-details-2" routerLinkActive="active">Details Gallery Slider</a>
+										<a class="dropdown-item" data-nav="portfolio-details-3" routerLink="/portfolio-details-3" routerLinkActive="active">Details Sticky Info</a>
+									</div>
+									<div class="col-lg-4">
+										<a class="mega-promo" routerLink="/portfolio-masonry">
+											<img src="/assets/img/portfolio/work-5.webp" width="300" height="400" alt="" loading="lazy">
+											<span>250+ projects for brands we love <i class="bi bi-arrow-up-right"></i></span>
+										</a>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li class="nav-item dropdown dropdown-mega">
+							<a class="nav-link dropdown-toggle" data-nav="blog" href="javascript:void(0)" role="button" data-bs-toggle="dropdown" aria-expanded="false">Blog</a>
+							<div class="dropdown-menu">
+								<div class="row g-2">
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-journal-text"></i>Blog Layouts</p>
+										<a class="dropdown-item" data-nav="blog-grid" routerLink="/blog-grid" routerLinkActive="active">Grid, No Sidebar <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="blog-grid-sidebar" routerLink="/blog-grid-sidebar" routerLinkActive="active">Grid, Right Sidebar</a>
+										<a class="dropdown-item" data-nav="blog-grid-left" routerLink="/blog-grid-left" routerLinkActive="active">Grid, Left Sidebar</a>
+										<a class="dropdown-item" data-nav="blog-list" routerLink="/blog-list" routerLinkActive="active">List</a>
+										<a class="dropdown-item" data-nav="blog-masonry" routerLink="/blog-masonry" routerLinkActive="active">Masonry</a>
+										<a class="dropdown-item" data-nav="blog-classic" routerLink="/blog-classic" routerLinkActive="active">Classic</a>
+									</div>
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-file-text"></i>Post Details</p>
+										<a class="dropdown-item" data-nav="blog-details" routerLink="/blog-details" routerLinkActive="active">Right Sidebar</a>
+										<a class="dropdown-item" data-nav="blog-details-left" routerLink="/blog-details-left" routerLinkActive="active">Left Sidebar</a>
+										<a class="dropdown-item" data-nav="blog-details-full" routerLink="/blog-details-full" routerLinkActive="active">Full Width</a>
+									</div>
+									<div class="col-lg-4">
+										<a class="mega-promo" routerLink="/blog-details">
+											<img src="/assets/img/blog/blog-2.webp" width="300" height="400" alt="" loading="lazy">
+											<span>How we make websites load in under one second <i class="bi bi-arrow-up-right"></i></span>
+										</a>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li class="nav-item dropdown dropdown-mega">
+							<a class="nav-link dropdown-toggle" data-nav="shop" href="javascript:void(0)" role="button" data-bs-toggle="dropdown" aria-expanded="false">Shop</a>
+							<div class="dropdown-menu">
+								<div class="row g-2">
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-bag"></i>Shop Layouts</p>
+										<a class="dropdown-item" routerLink="/shop-home" routerLinkActive="active">Store Home <span class="menu-badge">New</span></a>
+										<a class="dropdown-item" routerLink="/shop" routerLinkActive="active">Shop, Sidebar</a>
+										<a class="dropdown-item" routerLink="/shop-full" routerLinkActive="active">Shop, Full Width</a>
+										<a class="dropdown-item" routerLink="/shop-list" routerLinkActive="active">Shop, List View</a>
+										<a class="dropdown-item" routerLink="/product" routerLinkActive="active">Product Simple</a>
+										<a class="dropdown-item" routerLink="/product-variable" routerLinkActive="active">Product Variable</a>
+									</div>
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-cart3"></i>Shop Pages</p>
+										<a class="dropdown-item" routerLink="/cart" routerLinkActive="active">Cart</a>
+										<a class="dropdown-item" routerLink="/cart-empty" routerLinkActive="active">Empty Cart</a>
+										<a class="dropdown-item" routerLink="/checkout" routerLinkActive="active">Checkout</a>
+										<a class="dropdown-item" routerLink="/order-received" routerLinkActive="active">Order Received</a>
+										<a class="dropdown-item" routerLink="/my-account" routerLinkActive="active">My Account</a>
+										<a class="dropdown-item" routerLink="/account-login" routerLinkActive="active">Login &amp; Register</a>
+										<a class="dropdown-item" routerLink="/wishlist" routerLinkActive="active">Wishlist</a>
+										<a class="dropdown-item" routerLink="/track-order" routerLinkActive="active">Track Order</a>
+									</div>
+									<div class="col-lg-4">
+										<a class="mega-promo" routerLink="/shop-home">
+											<img src="/assets/img/shop/product-6.webp" width="300" height="300" alt="" loading="lazy">
+											<span>Simply Store: spring sale up to 30% off <i class="bi bi-arrow-up-right"></i></span>
+										</a>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li class="nav-item"><a class="nav-link" data-nav="contact" routerLink="/contact" routerLinkActive="active">Contact</a></li>
+					</ul>
+
+					<div class="mobile-extra">
+						<a class="btn btn-primary w-100 mb-4" routerLink="/contact">Start a Project <i class="bi bi-arrow-right"></i></a>
+						<a class="contact-line" href="mailto:hello&#64;simply.example"><i class="bi bi-envelope"></i>hello&#64;simply.example</a>
+						<a class="contact-line" href="tel:+61390000000"><i class="bi bi-telephone"></i>+61&nbsp;3&nbsp;9000&nbsp;0000</a>
+						<div class="social mt-3">
+							<a class="icon-btn" href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+							<a class="icon-btn" href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+							<a class="icon-btn" href="#" aria-label="Dribbble"><i class="bi bi-dribbble"></i></a>
+							<a class="icon-btn" href="#" aria-label="Behance"><i class="bi bi-behance"></i></a>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="header-actions">
+				<button type="button" class="icon-btn theme-toggle" aria-label="Toggle dark mode"><i class="bi bi-moon-stars"></i><i class="bi bi-sun"></i></button>
+				<button type="button" class="icon-btn" data-search-open aria-label="Search"><i class="bi bi-search"></i></button>
+				<a class="btn btn-primary d-none d-sm-inline-flex" routerLink="/contact">Free Consultation <i class="bi bi-arrow-right"></i></a>
+				<button class="menu-toggle d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#siteMenu" aria-controls="siteMenu" aria-label="Open menu"><span></span><span></span><span></span></button>
+			</div>
+
+		</div>
+	</nav>
+</header>
+  }
+  @case ('transparent') {
+<header class="site-header site-header--transparent">
+	<nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+		<div class="container">
+			<a class="brand" routerLink="/"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+
+			<div class="offcanvas offcanvas-end" tabindex="-1" id="siteMenu" aria-labelledby="siteMenuLabel">
+				<div class="offcanvas-header">
+					<a class="brand" id="siteMenuLabel" routerLink="/"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+					<button type="button" class="icon-btn" data-bs-dismiss="offcanvas" aria-label="Close menu"><i class="bi bi-x-lg"></i></button>
+				</div>
+				<div class="offcanvas-body">
+					<ul class="navbar-nav main-nav">
+						<li class="nav-item dropdown">
+							<a class="nav-link dropdown-toggle" data-nav="home" href="javascript:void(0)" role="button" data-bs-toggle="dropdown" aria-expanded="false">Home</a>
+							<ul class="dropdown-menu">
+								<li><a class="dropdown-item" data-nav="home-1" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Creative Agency</a></li>
+								<li><a class="dropdown-item" data-nav="home-2" routerLink="/home-2" routerLinkActive="active">Business Consulting</a></li>
+								<li><a class="dropdown-item" data-nav="home-3" routerLink="/home-3" routerLinkActive="active">Creative Studio <span class="menu-badge">Dark</span></a></li>
+								<li><a class="dropdown-item" data-nav="home-4" routerLink="/home-4" routerLinkActive="active">Video Hero <span class="menu-badge">New</span></a></li>
+							</ul>
+						</li>
+						<li class="nav-item dropdown dropdown-mega dropdown-mega--wide">
+							<a class="nav-link dropdown-toggle " data-nav="pages" href="javascript:void(0)" role="button" data-bs-toggle="dropdown" aria-expanded="false">Pages</a>
+							<div class="dropdown-menu">
+								<div class="row g-2">
+									<div class="col-lg-3">
+										<p class="mega-title"><i class="bi bi-buildings"></i>Company</p>
+										<a class="dropdown-item " data-nav="about" routerLink="/about" routerLinkActive="active">About Us <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="about-2" routerLink="/about-2" routerLinkActive="active">About Us 2</a>
+										<a class="dropdown-item" data-nav="about-3" routerLink="/about-3" routerLinkActive="active">About Us 3 <span class="menu-badge">Dark</span></a>
+										<a class="dropdown-item" data-nav="team" routerLink="/team" routerLinkActive="active">Our Team</a>
+										<a class="dropdown-item" data-nav="team-2" routerLink="/team-2" routerLinkActive="active">Our Team 2</a>
+										<a class="dropdown-item" data-nav="team-details" routerLink="/team-details" routerLinkActive="active">Team Member</a>
+										<a class="dropdown-item" data-nav="careers" routerLink="/careers" routerLinkActive="active">Careers</a>
+										<a class="dropdown-item" data-nav="career-details" routerLink="/career-details" routerLinkActive="active">Career Details</a>
+										<a class="dropdown-item" data-nav="clients" routerLink="/clients" routerLinkActive="active">Clients</a>
+										<a class="dropdown-item" data-nav="testimonials" routerLink="/testimonials" routerLinkActive="active">Testimonials</a>
+									</div>
+									<div class="col-lg-3">
+										<p class="mega-title"><i class="bi bi-stars"></i>Services</p>
+										<a class="dropdown-item" data-nav="services" routerLink="/services" routerLinkActive="active">Services</a>
+										<a class="dropdown-item" data-nav="services-2" routerLink="/services-2" routerLinkActive="active">Services 2</a>
+										<a class="dropdown-item" data-nav="services-3" routerLink="/services-3" routerLinkActive="active">Services 3</a>
+										<a class="dropdown-item" data-nav="service-details" routerLink="/service-details" routerLinkActive="active">Service Details</a>
+										<a class="dropdown-item" data-nav="pricing" routerLink="/pricing" routerLinkActive="active">Pricing <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="pricing-2" routerLink="/pricing-2" routerLinkActive="active">Pricing 2</a>
+										<a class="dropdown-item" data-nav="faq" routerLink="/faq" routerLinkActive="active">FAQ</a>
+										<a class="dropdown-item" data-nav="faq-2" routerLink="/faq-2" routerLinkActive="active">FAQ 2</a>
+										<a class="dropdown-item" data-nav="gallery" routerLink="/gallery" routerLinkActive="active">Gallery Grid</a>
+										<a class="dropdown-item" data-nav="gallery-masonry" routerLink="/gallery-masonry" routerLinkActive="active">Gallery Masonry</a>
+										<a class="dropdown-item" data-nav="gallery-carousel" routerLink="/gallery-carousel" routerLinkActive="active">Gallery Carousel</a>
+									</div>
+									<div class="col-lg-3">
+										<p class="mega-title"><i class="bi bi-tools"></i>Utility</p>
+										<a class="dropdown-item" data-nav="contact" routerLink="/contact" routerLinkActive="active">Contact <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="contact-2" routerLink="/contact-2" routerLinkActive="active">Contact 2</a>
+										<a class="dropdown-item" data-nav="contact-3" routerLink="/contact-3" routerLinkActive="active">Contact 3</a>
+										<a class="dropdown-item" data-nav="login" routerLink="/login" routerLinkActive="active">Log In</a>
+										<a class="dropdown-item" data-nav="register" routerLink="/register" routerLinkActive="active">Register</a>
+										<a class="dropdown-item" data-nav="forgot-password" routerLink="/forgot-password" routerLinkActive="active">Forgot Password</a>
+										<a class="dropdown-item" data-nav="coming-soon" routerLink="/coming-soon" routerLinkActive="active">Coming Soon</a>
+										<a class="dropdown-item" data-nav="maintenance" routerLink="/maintenance" routerLinkActive="active">Maintenance</a>
+										<a class="dropdown-item" data-nav="404" routerLink="/404" routerLinkActive="active">404 Page</a>
+										<a class="dropdown-item" data-nav="404-2" routerLink="/404-2" routerLinkActive="active">404 Page 2</a>
+										<a class="dropdown-item" data-nav="search-results" routerLink="/search-results" routerLinkActive="active">Search Results</a>
+										<a class="dropdown-item" data-nav="thank-you" routerLink="/thank-you" routerLinkActive="active">Thank You</a>
+										<a class="dropdown-item" data-nav="terms" routerLink="/terms" routerLinkActive="active">Terms</a>
+										<a class="dropdown-item" data-nav="privacy-policy" routerLink="/privacy-policy" routerLinkActive="active">Privacy Policy</a>
+									</div>
+									<div class="col-lg-3">
+										<p class="mega-title"><i class="bi bi-grid-1x2"></i>Elements</p>
+										<a class="dropdown-item" data-nav="elements" routerLink="/elements" routerLinkActive="active">All Elements <span class="menu-badge">12</span></a>
+										<a class="dropdown-item" data-nav="elements-typography" routerLink="/elements-typography" routerLinkActive="active">Typography</a>
+										<a class="dropdown-item" data-nav="elements-buttons" routerLink="/elements-buttons" routerLinkActive="active">Buttons</a>
+										<a class="dropdown-item" data-nav="elements-forms" routerLink="/elements-forms" routerLinkActive="active">Forms</a>
+										<a class="dropdown-item" data-nav="elements-icon-boxes" routerLink="/elements-icon-boxes" routerLinkActive="active">Icon Boxes</a>
+										<a class="dropdown-item" data-nav="elements-tabs" routerLink="/elements-tabs" routerLinkActive="active">Tabs &amp; Accordions</a>
+										<a class="dropdown-item" data-nav="elements-counters" routerLink="/elements-counters" routerLinkActive="active">Counters</a>
+										<a class="dropdown-item" data-nav="elements-pricing" routerLink="/elements-pricing" routerLinkActive="active">Pricing Tables</a>
+										<a class="dropdown-item" data-nav="elements-testimonials" routerLink="/elements-testimonials" routerLinkActive="active">Testimonials</a>
+										<a class="dropdown-item" data-nav="elements-alerts" routerLink="/elements-alerts" routerLinkActive="active">Alerts &amp; Modals</a>
+										<a class="dropdown-item" data-nav="headers" routerLink="/headers" routerLinkActive="active">Header Styles <span class="menu-badge">5</span></a>
+										<a class="dropdown-item" data-nav="footers" routerLink="/footers" routerLinkActive="active">Footer Styles <span class="menu-badge">4</span></a>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li class="nav-item dropdown dropdown-mega">
+							<a class="nav-link dropdown-toggle" data-nav="portfolio" href="javascript:void(0)" role="button" data-bs-toggle="dropdown" aria-expanded="false">Portfolio</a>
+							<div class="dropdown-menu">
+								<div class="row g-2">
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-grid"></i>Portfolio Layouts</p>
+										<a class="dropdown-item" data-nav="portfolio-grid-2" routerLink="/portfolio-grid-2" routerLinkActive="active">Grid 2 Columns</a>
+										<a class="dropdown-item" data-nav="portfolio-grid-3" routerLink="/portfolio-grid-3" routerLinkActive="active">Grid 3 Columns <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="portfolio-grid-4" routerLink="/portfolio-grid-4" routerLinkActive="active">Grid 4 Columns</a>
+										<a class="dropdown-item" data-nav="portfolio-masonry" routerLink="/portfolio-masonry" routerLinkActive="active">Masonry <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="portfolio-wide" routerLink="/portfolio-wide" routerLinkActive="active">Wide, No Gap</a>
+										<a class="dropdown-item" data-nav="portfolio-list" routerLink="/portfolio-list" routerLinkActive="active">List / Showcase</a>
+									</div>
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-file-earmark-richtext"></i>Project Details</p>
+										<a class="dropdown-item" data-nav="portfolio-details" routerLink="/portfolio-details" routerLinkActive="active">Details Classic</a>
+										<a class="dropdown-item" data-nav="portfolio-details-2" routerLink="/portfolio-details-2" routerLinkActive="active">Details Gallery Slider</a>
+										<a class="dropdown-item" data-nav="portfolio-details-3" routerLink="/portfolio-details-3" routerLinkActive="active">Details Sticky Info</a>
+									</div>
+									<div class="col-lg-4">
+										<a class="mega-promo" routerLink="/portfolio-masonry">
+											<img src="/assets/img/portfolio/work-5.webp" width="300" height="400" alt="" loading="lazy">
+											<span>250+ projects for brands we love <i class="bi bi-arrow-up-right"></i></span>
+										</a>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li class="nav-item dropdown dropdown-mega">
+							<a class="nav-link dropdown-toggle" data-nav="blog" href="javascript:void(0)" role="button" data-bs-toggle="dropdown" aria-expanded="false">Blog</a>
+							<div class="dropdown-menu">
+								<div class="row g-2">
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-journal-text"></i>Blog Layouts</p>
+										<a class="dropdown-item" data-nav="blog-grid" routerLink="/blog-grid" routerLinkActive="active">Grid, No Sidebar <span class="menu-badge menu-badge--soft">Popular</span></a>
+										<a class="dropdown-item" data-nav="blog-grid-sidebar" routerLink="/blog-grid-sidebar" routerLinkActive="active">Grid, Right Sidebar</a>
+										<a class="dropdown-item" data-nav="blog-grid-left" routerLink="/blog-grid-left" routerLinkActive="active">Grid, Left Sidebar</a>
+										<a class="dropdown-item" data-nav="blog-list" routerLink="/blog-list" routerLinkActive="active">List</a>
+										<a class="dropdown-item" data-nav="blog-masonry" routerLink="/blog-masonry" routerLinkActive="active">Masonry</a>
+										<a class="dropdown-item" data-nav="blog-classic" routerLink="/blog-classic" routerLinkActive="active">Classic</a>
+									</div>
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-file-text"></i>Post Details</p>
+										<a class="dropdown-item" data-nav="blog-details" routerLink="/blog-details" routerLinkActive="active">Right Sidebar</a>
+										<a class="dropdown-item" data-nav="blog-details-left" routerLink="/blog-details-left" routerLinkActive="active">Left Sidebar</a>
+										<a class="dropdown-item" data-nav="blog-details-full" routerLink="/blog-details-full" routerLinkActive="active">Full Width</a>
+									</div>
+									<div class="col-lg-4">
+										<a class="mega-promo" routerLink="/blog-details">
+											<img src="/assets/img/blog/blog-2.webp" width="300" height="400" alt="" loading="lazy">
+											<span>How we make websites load in under one second <i class="bi bi-arrow-up-right"></i></span>
+										</a>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li class="nav-item dropdown dropdown-mega">
+							<a class="nav-link dropdown-toggle" data-nav="shop" href="javascript:void(0)" role="button" data-bs-toggle="dropdown" aria-expanded="false">Shop</a>
+							<div class="dropdown-menu">
+								<div class="row g-2">
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-bag"></i>Shop Layouts</p>
+										<a class="dropdown-item" routerLink="/shop-home" routerLinkActive="active">Store Home <span class="menu-badge">New</span></a>
+										<a class="dropdown-item" routerLink="/shop" routerLinkActive="active">Shop, Sidebar</a>
+										<a class="dropdown-item" routerLink="/shop-full" routerLinkActive="active">Shop, Full Width</a>
+										<a class="dropdown-item" routerLink="/shop-list" routerLinkActive="active">Shop, List View</a>
+										<a class="dropdown-item" routerLink="/product" routerLinkActive="active">Product Simple</a>
+										<a class="dropdown-item" routerLink="/product-variable" routerLinkActive="active">Product Variable</a>
+									</div>
+									<div class="col-lg-4">
+										<p class="mega-title"><i class="bi bi-cart3"></i>Shop Pages</p>
+										<a class="dropdown-item" routerLink="/cart" routerLinkActive="active">Cart</a>
+										<a class="dropdown-item" routerLink="/cart-empty" routerLinkActive="active">Empty Cart</a>
+										<a class="dropdown-item" routerLink="/checkout" routerLinkActive="active">Checkout</a>
+										<a class="dropdown-item" routerLink="/order-received" routerLinkActive="active">Order Received</a>
+										<a class="dropdown-item" routerLink="/my-account" routerLinkActive="active">My Account</a>
+										<a class="dropdown-item" routerLink="/account-login" routerLinkActive="active">Login &amp; Register</a>
+										<a class="dropdown-item" routerLink="/wishlist" routerLinkActive="active">Wishlist</a>
+										<a class="dropdown-item" routerLink="/track-order" routerLinkActive="active">Track Order</a>
+									</div>
+									<div class="col-lg-4">
+										<a class="mega-promo" routerLink="/shop-home">
+											<img src="/assets/img/shop/product-6.webp" width="300" height="300" alt="" loading="lazy">
+											<span>Simply Store: spring sale up to 30% off <i class="bi bi-arrow-up-right"></i></span>
+										</a>
+									</div>
+								</div>
+							</div>
+						</li>
+						<li class="nav-item"><a class="nav-link" data-nav="contact" routerLink="/contact" routerLinkActive="active">Contact</a></li>
+					</ul>
+
+					<div class="mobile-extra">
+						<a class="btn btn-primary w-100 mb-4" routerLink="/contact">Start a Project <i class="bi bi-arrow-right"></i></a>
+						<a class="contact-line" href="mailto:hello&#64;simply.example"><i class="bi bi-envelope"></i>hello&#64;simply.example</a>
+						<a class="contact-line" href="tel:+61390000000"><i class="bi bi-telephone"></i>+61&nbsp;3&nbsp;9000&nbsp;0000</a>
+						<div class="social mt-3">
+							<a class="icon-btn" href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+							<a class="icon-btn" href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+							<a class="icon-btn" href="#" aria-label="Dribbble"><i class="bi bi-dribbble"></i></a>
+							<a class="icon-btn" href="#" aria-label="Behance"><i class="bi bi-behance"></i></a>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="header-actions">
+				<button type="button" class="icon-btn theme-toggle" aria-label="Toggle dark mode"><i class="bi bi-moon-stars"></i><i class="bi bi-sun"></i></button>
+				<button type="button" class="icon-btn" data-search-open aria-label="Search"><i class="bi bi-search"></i></button>
+				<a class="btn btn-primary d-none d-sm-inline-flex" routerLink="/contact">Let's Talk <i class="bi bi-arrow-right"></i></a>
+				<button class="menu-toggle d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#siteMenu" aria-controls="siteMenu" aria-label="Open menu"><span></span><span></span><span></span></button>
+			</div>
+
+		</div>
+	</nav>
+</header>
+  }
+  @case ('shop') {
+<header class="site-header site-header--shop">
+	<div class="shop-topbar">
+		<div class="container">
+			<span><i class="bi bi-truck"></i> Free shipping on orders over $99 &middot; 30-day free returns</span>
+			<span class="shop-topbar__links"><a routerLink="/track-order">Track Order</a><a routerLink="/faq">Help</a><a routerLink="/">Back to Simply</a></span>
+		</div>
+	</div>
+	<div class="shop-mainbar">
+		<div class="container">
+			<button class="menu-toggle d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#shopMenu" aria-controls="shopMenu" aria-label="Open menu"><span></span><span></span><span></span></button>
+			<a class="brand" routerLink="/shop-home" aria-label="Simply Store home"><span class="brand-mark" aria-hidden="true">S</span>Simply<small class="brand-tag">Store</small></a>
+			<form class="shop-search d-none d-lg-flex" action="/shop" role="search">
+				<label class="visually-hidden" for="shopSearchCat">Category</label>
+				<select class="shop-search__cat" id="shopSearchCat"><option>All categories</option><option>Watches</option><option>Audio</option><option>Bags</option><option>Cameras</option><option>Home</option><option>Accessories</option></select>
+				<label class="visually-hidden" for="shopSearch">Search products</label>
+				<input id="shopSearch" type="search" placeholder="Search for products...">
+				<button type="submit" aria-label="Search"><i class="bi bi-search"></i></button>
+			</form>
+			<div class="shop-icons">
+				<button type="button" class="shop-icon d-lg-none" data-search-open aria-label="Search"><i class="bi bi-search"></i></button>
+				<button type="button" class="shop-icon theme-toggle d-none d-sm-inline-flex" aria-label="Toggle dark mode"><i class="bi bi-moon-stars"></i><i class="bi bi-sun"></i></button>
+				<a class="shop-icon d-none d-sm-inline-flex" routerLink="/my-account" aria-label="My account"><i class="bi bi-person"></i></a>
+				<a class="shop-icon" routerLink="/wishlist" aria-label="Wishlist, 3 items"><i class="bi bi-heart"></i><span class="shop-icon__count" data-wishlist-count>3</span></a>
+				<button type="button" class="shop-icon shop-icon--cart" data-bs-toggle="offcanvas" data-bs-target="#miniCart" aria-controls="miniCart" aria-label="Cart, 2 items"><i class="bi bi-bag"></i><span class="shop-icon__count" data-cart-count>2</span><span class="shop-icon__total d-none d-xl-inline">$298.00</span></button>
+			</div>
+		</div>
+	</div>
+	<nav class="shop-catbar d-none d-lg-block" aria-label="Shop categories">
+		<div class="container">
+			<ul class="shop-cats">
+				<li><a class="shop-cat" data-nav="shop-home" routerLink="/shop-home" routerLinkActive="active"><i class="bi bi-house"></i>Store Home</a></li>
+				<li><a class="shop-cat " data-nav="shop" routerLink="/shop" routerLinkActive="active">Shop All</a></li>
+				<li><a class="shop-cat" routerLink="/shop" routerLinkActive="active">Watches</a></li>
+				<li><a class="shop-cat" routerLink="/shop" routerLinkActive="active">Audio</a></li>
+				<li><a class="shop-cat" routerLink="/shop" routerLinkActive="active">Bags</a></li>
+				<li><a class="shop-cat" routerLink="/shop" routerLinkActive="active">Cameras</a></li>
+				<li><a class="shop-cat" routerLink="/shop-full" routerLinkActive="active">Home &amp; Living</a></li>
+				<li><a class="shop-cat" routerLink="/shop-list" routerLinkActive="active">Accessories</a></li>
+				<li><a class="shop-cat shop-cat--sale" routerLink="/shop-full" routerLinkActive="active"><i class="bi bi-lightning-charge"></i>Sale</a></li>
+			</ul>
+			<span class="shop-catbar__help"><i class="bi bi-headset"></i> Need help? <a href="tel:+61390000000">+61&nbsp;3&nbsp;9000&nbsp;0000</a></span>
+		</div>
+	</nav>
+</header>
+
+<!-- Mobile shop menu -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="shopMenu" aria-labelledby="shopMenuLabel">
+	<div class="offcanvas-header">
+		<a class="brand" id="shopMenuLabel" routerLink="/shop-home"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+		<button type="button" class="icon-btn" data-bs-dismiss="offcanvas" aria-label="Close menu"><i class="bi bi-x-lg"></i></button>
+	</div>
+	<div class="offcanvas-body">
+		<form class="widget-search mb-4" action="/shop" role="search">
+			<label class="visually-hidden" for="mShopSearch">Search products</label>
+			<input id="mShopSearch" type="search" placeholder="Search products...">
+			<button type="submit" aria-label="Search"><i class="bi bi-search"></i></button>
+		</form>
+		<ul class="mobile-cats">
+			<li><a routerLink="/shop-home">Store Home</a></li>
+			<li><a routerLink="/shop">Shop All</a></li>
+			<li><a routerLink="/shop">Watches</a></li>
+			<li><a routerLink="/shop">Audio</a></li>
+			<li><a routerLink="/shop">Bags</a></li>
+			<li><a routerLink="/shop">Cameras</a></li>
+			<li><a routerLink="/shop-full">Home &amp; Living</a></li>
+			<li><a routerLink="/shop-list">Accessories</a></li>
+			<li><a routerLink="/shop-full" class="text-primary">Sale</a></li>
+		</ul>
+		<div class="mobile-cats mobile-cats--small">
+			<a routerLink="/my-account"><i class="bi bi-person"></i>My Account</a>
+			<a routerLink="/wishlist"><i class="bi bi-heart"></i>Wishlist</a>
+			<a routerLink="/cart"><i class="bi bi-bag"></i>Cart</a>
+			<a routerLink="/track-order"><i class="bi bi-truck"></i>Track Order</a>
+			<a routerLink="/"><i class="bi bi-arrow-left"></i>Back to Simply</a>
+		</div>
+	</div>
+</div>
+
+<!-- Mini cart drawer -->
+<div class="offcanvas offcanvas-end mini-cart" tabindex="-1" id="miniCart" aria-labelledby="miniCartLabel">
+	<div class="offcanvas-header">
+		<h2 class="h4 mb-0" id="miniCartLabel">Your Cart <span class="text-muted fs-6">(2)</span></h2>
+		<button type="button" class="icon-btn" data-bs-dismiss="offcanvas" aria-label="Close cart"><i class="bi bi-x-lg"></i></button>
+	</div>
+	<div class="offcanvas-body">
+		<div class="free-ship">
+			<p class="mb-2">You're <strong>$0.00</strong> away from free shipping. <i class="bi bi-stars text-primary"></i></p>
+			<div class="progress" role="progressbar" aria-label="Free shipping progress" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"><div class="progress-bar w-100"></div></div>
+		</div>
+		<div class="mini-cart__empty" hidden><i class="bi bi-bag"></i><p class="h-font fw-semibold mb-1">Your cart is empty</p><p class="text-muted small">Add something you love.</p><a class="btn btn-primary btn-sm" routerLink="/shop">Start Shopping</a></div>
+		<ul class="mini-cart__list">
+			<li class="mini-item">
+				<img src="/assets/img/shop/product-3.webp" width="80" height="80" alt="" loading="lazy">
+				<div>
+					<a class="mini-item__name" routerLink="/product">Studio Monitor Headphones</a>
+					<small class="text-muted">Black</small>
+					<div class="mini-item__row"><span>1 &times; <strong>$149.00</strong></span><button type="button" class="link-remove" aria-label="Remove Studio Monitor Headphones"><i class="bi bi-trash3"></i></button></div>
+				</div>
+			</li>
+			<li class="mini-item">
+				<img src="/assets/img/shop/product-5.webp" width="80" height="80" alt="" loading="lazy">
+				<div>
+					<a class="mini-item__name" routerLink="/product-variable">Trail Canvas Backpack</a>
+					<small class="text-muted">Mustard / 24 L</small>
+					<div class="mini-item__row"><span>1 &times; <strong>$149.00</strong></span><button type="button" class="link-remove" aria-label="Remove Trail Canvas Backpack"><i class="bi bi-trash3"></i></button></div>
+				</div>
+			</li>
+		</ul>
+	</div>
+	<div class="mini-cart__foot">
+		<div class="d-flex justify-content-between mb-3"><span class="h-font fw-semibold">Subtotal</span><strong class="h-font fs-5">$298.00</strong></div>
+		<div class="d-grid gap-2">
+			<a class="btn btn-outline" routerLink="/cart">View Cart</a>
+			<a class="btn btn-primary" routerLink="/checkout">Checkout <i class="bi bi-arrow-right"></i></a>
+		</div>
+	</div>
+</div>
+
+<!-- Add-to-cart toast -->
+<div class="toast-container position-fixed bottom-0 start-0 p-3">
+	<div class="toast shop-toast" id="cartToast" role="status" aria-live="polite" aria-atomic="true">
+		<div class="toast-body"><i class="bi bi-check2-circle"></i><span data-toast-text>Added to your cart</span><a routerLink="/cart">View cart</a></div>
+	</div>
+</div>
+
+<!-- Quick view (filled from the product card by main.js) -->
+<div class="modal fade quick-view" id="quickView" tabindex="-1" aria-labelledby="quickViewTitle">
+	<div class="modal-dialog modal-dialog-centered modal-lg">
+		<div class="modal-content">
+			<button type="button" class="btn-close quick-view__close" data-bs-dismiss="modal" aria-label="Close"></button>
+			<div class="row g-0">
+				<div class="col-md-6"><div class="quick-view__media"><img src="/assets/img/shop/product-1.webp" width="900" height="900" alt="" data-qv-img></div></div>
+				<div class="col-md-6">
+					<div class="quick-view__body">
+						<span class="product-card__cat" data-qv-cat>Watches</span>
+						<h2 class="h3 mt-1 mb-2" id="quickViewTitle" data-qv-name>Product</h2>
+						<div class="product-rating mb-3"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span data-qv-rating></span><span class="stock-in"><i class="bi bi-check2-circle"></i> In stock</span></div>
+						<p class="product-price mb-3" data-qv-price>$0.00</p>
+						<p class="text-muted" data-qv-desc></p>
+						<form class="product-buy mt-4" data-cart-form>
+							<div class="qty" data-qty>
+								<button type="button" data-qty-minus aria-label="Decrease quantity"><i class="bi bi-dash"></i></button>
+								<label class="visually-hidden" for="qvQty">Quantity</label>
+								<input id="qvQty" type="number" value="1" min="1" max="10">
+								<button type="button" data-qty-plus aria-label="Increase quantity"><i class="bi bi-plus"></i></button>
+							</div>
+							<button class="btn btn-primary btn-lg flex-grow-1" type="submit" data-add-to-cart="Product" data-qv-add><i class="bi bi-bag-plus"></i> Add to Cart</button>
+						</form>
+						<a class="link-arrow mt-4" routerLink="/product" data-qv-link>View full details <i class="bi bi-arrow-up-right"></i></a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+  }
+  @case ('burger') {
+<header class="site-header site-header--dark site-header--burger">
+	<nav class="navbar" aria-label="Main navigation">
+		<div class="container">
+			<a class="brand" routerLink="/"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+
+			<div class="header-actions">
+				<button type="button" class="icon-btn theme-toggle" aria-label="Toggle dark mode"><i class="bi bi-moon-stars"></i><i class="bi bi-sun"></i></button>
+				<button type="button" class="icon-btn d-none d-sm-inline-grid" data-search-open aria-label="Search"><i class="bi bi-search"></i></button>
+				<a class="btn btn-accent d-none d-md-inline-flex" routerLink="/contact">Let's Talk <i class="bi bi-arrow-right"></i></a>
+				<button type="button" class="burger-btn" data-fullmenu-open aria-controls="fullMenu" aria-expanded="false"><span class="burger-btn__label">Menu</span><span class="burger-btn__icon" aria-hidden="true"><span></span><span></span></span></button>
+			</div>
+		</div>
+	</nav>
+</header>
+
+<div class="fullmenu" id="fullMenu" role="dialog" aria-modal="true" aria-label="Site menu" inert>
+	<div class="fullmenu__bar container">
+		<a class="brand" routerLink="/"><span class="brand-mark" aria-hidden="true">S</span>Simply</a>
+
+		<button type="button" class="burger-btn is-open" data-fullmenu-close><span class="burger-btn__label">Close</span><span class="burger-btn__icon" aria-hidden="true"><span></span><span></span></span></button>
+	</div>
+	<div class="fullmenu__body container">
+		<div class="row g-5 align-items-center h-100">
+			<div class="col-lg-7">
+				<nav aria-label="Full-screen menu">
+					<ul class="fullmenu__nav" id="fullMenuNav">
+						<li class="stagger-1">
+							<button type="button" class="fullmenu__link" data-nav="home" data-bs-toggle="collapse" data-bs-target="#fmHome" aria-expanded="false" aria-controls="fmHome"><span class="fullmenu__num">01</span>Home<i class="bi bi-plus-lg"></i></button>
+							<div class="collapse" id="fmHome" data-bs-parent="#fullMenuNav"><div class="fullmenu__sub">
+								<a routerLink="/">Creative Agency</a><a routerLink="/home-2">Business Consulting</a><a routerLink="/home-3">Creative Studio</a><a routerLink="/home-4">Video Hero</a>
+							</div></div>
+						</li>
+						<li class="stagger-2">
+							<button type="button" class="fullmenu__link" data-nav="pages" data-bs-toggle="collapse" data-bs-target="#fmPages" aria-expanded="false" aria-controls="fmPages"><span class="fullmenu__num">02</span>Pages<i class="bi bi-plus-lg"></i></button>
+							<div class="collapse" id="fmPages" data-bs-parent="#fullMenuNav"><div class="fullmenu__sub">
+								<a routerLink="/about">About</a><a routerLink="/about-2">About 2</a><a routerLink="/about-3">About 3</a><a routerLink="/services">Services</a><a routerLink="/services-2">Services 2</a><a routerLink="/services-3">Services 3</a><a routerLink="/team">Team</a><a routerLink="/team-2">Team 2</a><a routerLink="/pricing">Pricing</a><a routerLink="/pricing-2">Pricing 2</a><a routerLink="/faq">FAQ</a><a routerLink="/faq-2">FAQ 2</a><a routerLink="/careers">Careers</a><a routerLink="/gallery">Gallery</a><a routerLink="/testimonials">Testimonials</a><a routerLink="/clients">Clients</a><a routerLink="/contact-2">Contact 2</a><a routerLink="/contact-3">Contact 3</a><a routerLink="/login">Log In</a><a routerLink="/coming-soon">Coming Soon</a><a routerLink="/404">404</a><a routerLink="/elements">Elements</a><a routerLink="/headers">Headers</a><a routerLink="/footers">Footers</a>
+							</div></div>
+						</li>
+						<li class="stagger-3">
+							<button type="button" class="fullmenu__link" data-nav="portfolio" data-bs-toggle="collapse" data-bs-target="#fmWork" aria-expanded="false" aria-controls="fmWork"><span class="fullmenu__num">03</span>Portfolio<i class="bi bi-plus-lg"></i></button>
+							<div class="collapse" id="fmWork" data-bs-parent="#fullMenuNav"><div class="fullmenu__sub">
+								<a routerLink="/portfolio-grid-2">Grid 2 Columns</a><a routerLink="/portfolio-grid-3">Grid 3 Columns</a><a routerLink="/portfolio-grid-4">Grid 4 Columns</a><a routerLink="/portfolio-masonry">Masonry</a><a routerLink="/portfolio-wide">Wide</a><a routerLink="/portfolio-list">List</a><a routerLink="/portfolio-details">Details Classic</a><a routerLink="/portfolio-details-2">Details Gallery</a><a routerLink="/portfolio-details-3">Details Sticky</a>
+							</div></div>
+						</li>
+						<li class="stagger-4">
+							<button type="button" class="fullmenu__link" data-nav="blog" data-bs-toggle="collapse" data-bs-target="#fmBlog" aria-expanded="false" aria-controls="fmBlog"><span class="fullmenu__num">04</span>Blog<i class="bi bi-plus-lg"></i></button>
+							<div class="collapse" id="fmBlog" data-bs-parent="#fullMenuNav"><div class="fullmenu__sub">
+								<a routerLink="/blog-grid">Grid</a><a routerLink="/blog-grid-sidebar">Right Sidebar</a><a routerLink="/blog-grid-left">Left Sidebar</a><a routerLink="/blog-list">List</a><a routerLink="/blog-masonry">Masonry</a><a routerLink="/blog-classic">Classic</a><a routerLink="/blog-details">Post Details</a><a routerLink="/blog-details-full">Post Full Width</a>
+							</div></div>
+						</li>
+						<li class="stagger-5">
+							<button type="button" class="fullmenu__link" data-nav="shop" data-bs-toggle="collapse" data-bs-target="#fmShop" aria-expanded="false" aria-controls="fmShop"><span class="fullmenu__num">05</span>Shop<i class="bi bi-plus-lg"></i></button>
+							<div class="collapse" id="fmShop" data-bs-parent="#fullMenuNav"><div class="fullmenu__sub">
+								<a routerLink="/shop-home">Store Home</a><a routerLink="/shop">Shop</a><a routerLink="/shop-full">Shop Full Width</a><a routerLink="/shop-list">List View</a><a routerLink="/product">Product</a><a routerLink="/product-variable">Product Variable</a><a routerLink="/cart">Cart</a><a routerLink="/cart-empty">Empty Cart</a><a routerLink="/checkout">Checkout</a><a routerLink="/my-account">My Account</a><a routerLink="/wishlist">Wishlist</a>
+							</div></div>
+						</li>
+						<li class="stagger-6"><a class="fullmenu__link" data-nav="contact" routerLink="/contact"><span class="fullmenu__num">06</span>Contact<i class="bi bi-arrow-up-right"></i></a></li>
+					</ul>
+				</nav>
+			</div>
+			<div class="col-lg-4 offset-lg-1 fullmenu__side">
+				<div class="fullmenu__card">
+					<span class="eyebrow">Get in touch</span>
+					<a class="fullmenu__mail" href="mailto:hello&#64;simply.example">hello&#64;simply.example</a>
+					<p class="mb-1"><a href="tel:+61390000000">+61&nbsp;3&nbsp;9000&nbsp;0000</a></p>
+					<p>120 Collins Street, Melbourne VIC 3000</p>
+					<div class="social mt-4">
+						<a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+						<a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+						<a href="#" aria-label="Dribbble"><i class="bi bi-dribbble"></i></a>
+						<a href="#" aria-label="Behance"><i class="bi bi-behance"></i></a>
+					</div>
+				</div>
+				<a class="btn btn-accent btn-lg w-100 mt-4" routerLink="/contact">Start a Project <i class="bi bi-arrow-right"></i></a>
+			</div>
+		</div>
+	</div>
+</div>
+  }
+}

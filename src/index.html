@@ -1,16 +1,34 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><title>Simply - Angular 22</title><base href="/">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/assets/vendor/bootstrap.min.css">
-<link rel="stylesheet" href="/assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
-<link rel="stylesheet" href="/assets/vendor/swiper-bundle.min.css">
-</head><body><app-root></app-root>
-<script src="/assets/vendor/jquery.min.js"></script>
-<script src="/assets/vendor/bootstrap.bundle.min.js"></script>
-<script src="/assets/vendor/swiper-bundle.min.js"></script>
-<script src="/assets/vendor/gsap/gsap.min.js"></script>
-<script src="/assets/vendor/gsap/ScrollTrigger.min.js"></script>
-<script src="/assets/js/gsap-animations.js"></script><script src="/assets/js/main.js"></script>
-</body></html>
+<html lang="en-AU" data-bs-theme="light" data-color="indigo">
+<head>
+  <meta charset="utf-8">
+  <title>Creative Agency | Simply</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Simply template powered by Angular 22 and Supabase.">
+  <meta name="theme-color" content="#5b4bff">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <script>
+    /* Apply saved style preferences before first paint to prevent theme flash. */
+    (function () {
+      var d = document.documentElement;
+      try {
+        [
+          ['theme', 'data-bs-theme'],
+          ['color', 'data-color'],
+          ['layout', 'data-layout'],
+          ['font', 'data-font'],
+          ['animation', 'data-animation']
+        ].forEach(function (pair) {
+          var v = localStorage.getItem('simply-' + pair[0]);
+          if (v) d.setAttribute(pair[1], v);
+        });
+      } catch (e) {}
+      d.classList.add('js');
+    })();
+  </script>
+</head>
+<body>
+  <app-root></app-root>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<main id="main">
+<section class="page-hero ">
+	<span class="blob blob--1" aria-hidden="true"></span>
+	<span class="blob blob--2" aria-hidden="true"></span>
+	<span class="deco-ring" aria-hidden="true"></span>
+	<div class="container">
+		<span class="eyebrow reveal">Elements</span>
+		<h1 class="reveal delay-1">Pricing Tables</h1>
+		<p class="reveal delay-2">Monthly and yearly plans, project packages and comparison tables.</p>
+		<nav aria-label="Breadcrumb" class="reveal delay-3">
+			<ol class="breadcrumb">
+				<li class="breadcrumb-item"><a routerLink="/">Home</a></li>
+				<li class="breadcrumb-item"><a routerLink="/elements">Elements</a></li>
+				<li class="breadcrumb-item active" aria-current="page">Pricing</li>
+			</ol>
+		</nav>
+	</div>
+</section>
+
+<section class="section">
+	<div class="container">
+		<nav class="el-nav reveal" aria-label="Elements">
+			<a class="el-nav__link active" data-nav="elements" aria-current="page" routerLink="/elements"><i class="bi bi-grid"></i>All</a>
+			<a class="el-nav__link" data-nav="elements-typography" routerLink="/elements-typography">Typography</a>
+			<a class="el-nav__link" data-nav="elements-buttons" routerLink="/elements-buttons">Buttons</a>
+			<a class="el-nav__link" data-nav="elements-forms" routerLink="/elements-forms">Forms</a>
+			<a class="el-nav__link" data-nav="elements-icon-boxes" routerLink="/elements-icon-boxes">Icon Boxes</a>
+			<a class="el-nav__link" data-nav="elements-tabs" routerLink="/elements-tabs">Tabs &amp; Accordions</a>
+			<a class="el-nav__link" data-nav="elements-counters" routerLink="/elements-counters">Counters</a>
+			<a class="el-nav__link active" data-nav="elements-pricing" aria-current="page" routerLink="/elements-pricing">Pricing</a>
+			<a class="el-nav__link" data-nav="elements-testimonials" routerLink="/elements-testimonials">Testimonials</a>
+			<a class="el-nav__link" data-nav="elements-team" routerLink="/elements-team">Team</a>
+			<a class="el-nav__link" data-nav="elements-alerts" routerLink="/elements-alerts">Alerts &amp; Modals</a>
+			<a class="el-nav__link" data-nav="elements-cta" routerLink="/elements-cta">Call to Action</a>
+		</nav>
+
+		<div class="section-head text-center">
+			<span class="eyebrow reveal">Pricing plans</span>
+			<h2 class="section-title reveal delay-1">Simple pricing for every stage</h2>
+			<div class="billing-toggle mt-3 reveal delay-2">
+				<span data-billing="monthly" class="is-on">Monthly</span>
+				<button type="button" class="switch" role="switch" aria-checked="false" aria-label="Bill yearly"></button>
+				<span data-billing="yearly">Yearly <span class="save-badge">Save 20%</span></span>
+			</div>
+		</div>
+
+		<div class="row g-4 align-items-stretch pt-3">
+			<div class="col-lg-4 reveal">
+				<div class="price-card">
+					<div class="price-card__name">Starter</div>
+					<p class="price-card__desc">For freelancers and new businesses getting started.</p>
+					<div class="price"><span class="price__cur">$</span><span class="price__amount" data-monthly="29" data-yearly="23">29</span><span class="price__per" data-monthly="/month" data-yearly="/month, billed yearly">/month</span></div>
+					<ul class="feature-list">
+						<li><i class="bi bi-check-lg"></i>1 landing page design</li>
+						<li><i class="bi bi-check-lg"></i>Basic brand kit</li>
+						<li><i class="bi bi-check-lg"></i>2 revision rounds</li>
+						<li class="is-off"><i class="bi bi-x-lg"></i>SEO setup</li>
+						<li class="is-off"><i class="bi bi-x-lg"></i>Priority support</li>
+					</ul>
+					<a class="btn btn-outline" routerLink="/contact">Get Started</a>
+				</div>
+			</div>
+			<div class="col-lg-4 reveal delay-1">
+				<div class="price-card price-card--popular">
+					<span class="popular-badge">Most Popular</span>
+					<div class="price-card__name">Professional</div>
+					<p class="price-card__desc">For growing teams that need more power and speed.</p>
+					<div class="price"><span class="price__cur">$</span><span class="price__amount" data-monthly="79" data-yearly="63">79</span><span class="price__per" data-monthly="/month" data-yearly="/month, billed yearly">/month</span></div>
+					<ul class="feature-list">
+						<li><i class="bi bi-check-lg"></i>Up to 8 page website</li>
+						<li><i class="bi bi-check-lg"></i>Full brand identity</li>
+						<li><i class="bi bi-check-lg"></i>Unlimited revisions</li>
+						<li><i class="bi bi-check-lg"></i>SEO setup</li>
+						<li><i class="bi bi-check-lg"></i>Priority support</li>
+					</ul>
+					<a class="btn btn-accent" routerLink="/contact">Get Started <i class="bi bi-arrow-right"></i></a>
+				</div>
+			</div>
+			<div class="col-lg-4 reveal delay-2">
+				<div class="price-card">
+					<div class="price-card__name">Enterprise</div>
+					<p class="price-card__desc">For larger companies with custom requirements.</p>
+					<div class="price"><span class="price__cur">$</span><span class="price__amount" data-monthly="199" data-yearly="159">199</span><span class="price__per" data-monthly="/month" data-yearly="/month, billed yearly">/month</span></div>
+					<ul class="feature-list">
+						<li><i class="bi bi-check-lg"></i>Unlimited pages</li>
+						<li><i class="bi bi-check-lg"></i>Dedicated design team</li>
+						<li><i class="bi bi-check-lg"></i>Custom integrations</li>
+						<li><i class="bi bi-check-lg"></i>Advanced analytics</li>
+						<li><i class="bi bi-check-lg"></i>24/7 phone support</li>
+					</ul>
+					<a class="btn btn-outline" routerLink="/contact">Contact Sales</a>
+				</div>
+			</div>
+		</div>
+
+		<div class="el-head reveal"><h2>Packages</h2><p>.package and .package--featured</p></div>
+
+		<div class="row g-4">
+			<div class="col-lg-6 reveal"><div class="package"><div class="package__head"><span class="icon-box"><i class="bi bi-palette2"></i></span><div><h3 class="h4 m-0">Brand Starter</h3><p>Logo and brand kit</p></div></div><p class="package__price">$2,400 <small>one-off</small></p><ul class="feature-list"><li><i class="bi bi-check-lg"></i>3 logo concepts</li><li><i class="bi bi-check-lg"></i>Colour and type palette</li></ul><a class="btn btn-outline w-100" routerLink="/contact">Choose</a></div></div>
+			<div class="col-lg-6 reveal delay-1"><div class="package package--featured"><span class="popular-badge">Best Value</span><div class="package__head"><span class="icon-box"><i class="bi bi-window-stack"></i></span><div><h3 class="h4 m-0">Website Launch</h3><p>Brand + website</p></div></div><p class="package__price">$7,900 <small>one-off</small></p><ul class="feature-list"><li><i class="bi bi-check-lg"></i>6 page website</li><li><i class="bi bi-check-lg"></i>SEO setup</li></ul><a class="btn btn-accent w-100" routerLink="/contact">Choose</a></div></div>
+		</div>
+	</div>
+</section>
+
+</main>

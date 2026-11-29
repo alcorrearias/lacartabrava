@@ -1,0 +1,156 @@
+<main id="main">
+<section class="page-hero ">
+	<span class="blob blob--1" aria-hidden="true"></span>
+	<span class="blob blob--2" aria-hidden="true"></span>
+	<span class="deco-ring" aria-hidden="true"></span>
+	<div class="container">
+		<span class="eyebrow reveal">Pricing</span>
+		<h1 class="reveal delay-1">Pay for projects, not hours</h1>
+		<p class="reveal delay-2">Fixed prices for popular projects, or a monthly plan for ongoing help. All prices in USD.</p>
+		<nav aria-label="Breadcrumb" class="reveal delay-3">
+			<ol class="breadcrumb">
+				<li class="breadcrumb-item"><a routerLink="/">Home</a></li>
+				<li class="breadcrumb-item"><a routerLink="/pricing">Pricing</a></li>
+				<li class="breadcrumb-item active" aria-current="page">Pricing 2</li>
+			</ol>
+		</nav>
+	</div>
+</section>
+
+<!-- Project packages -->
+<section class="section">
+	<div class="container">
+		<div class="row g-4">
+			<div class="col-lg-4 reveal"><div class="package">
+				<div class="package__head"><span class="icon-box"><i class="bi bi-palette2"></i></span><div><h2>Brand Starter</h2><p>Logo and basic brand kit</p></div></div>
+				<p class="package__price">$2,400 <small>one-off</small></p>
+				<ul class="feature-list"><li><i class="bi bi-check-lg"></i>3 logo concepts</li><li><i class="bi bi-check-lg"></i>Colour and type palette</li><li><i class="bi bi-check-lg"></i>Business card design</li><li><i class="bi bi-check-lg"></i>2 weeks delivery</li></ul>
+				<a class="btn btn-outline w-100" routerLink="/contact">Choose Package</a>
+			</div></div>
+			<div class="col-lg-4 reveal delay-1"><div class="package package--featured">
+				<span class="popular-badge">Best Value</span>
+				<div class="package__head"><span class="icon-box"><i class="bi bi-window-stack"></i></span><div><h2>Website Launch</h2><p>Brand + 6 page website</p></div></div>
+				<p class="package__price">$7,900 <small>one-off</small></p>
+				<ul class="feature-list"><li><i class="bi bi-check-lg"></i>Everything in Brand Starter</li><li><i class="bi bi-check-lg"></i>Custom 6 page website</li><li><i class="bi bi-check-lg"></i>SEO and analytics setup</li><li><i class="bi bi-check-lg"></i>30 days free support</li></ul>
+				<a class="btn btn-accent w-100" routerLink="/contact">Choose Package <i class="bi bi-arrow-right"></i></a>
+			</div></div>
+			<div class="col-lg-4 reveal delay-2"><div class="package">
+				<div class="package__head"><span class="icon-box"><i class="bi bi-rocket-takeoff"></i></span><div><h2>Growth Partner</h2><p>Ongoing design and marketing</p></div></div>
+				<p class="package__price">$3,200 <small>per month</small></p>
+				<ul class="feature-list"><li><i class="bi bi-check-lg"></i>40 hours of design and dev</li><li><i class="bi bi-check-lg"></i>Monthly campaign</li><li><i class="bi bi-check-lg"></i>Reporting and strategy call</li><li><i class="bi bi-check-lg"></i>Cancel any time</li></ul>
+				<a class="btn btn-outline w-100" routerLink="/contact">Choose Package</a>
+			</div></div>
+		</div>
+	</div>
+</section>
+
+<!-- Calculator -->
+<section class="section section--surface">
+	<div class="container">
+		<div class="row g-5 align-items-center">
+			<div class="col-lg-5">
+				<span class="eyebrow reveal">Estimate your project</span>
+				<h2 class="section-title reveal delay-1">Build your own plan</h2>
+				<p class="reveal delay-2">Pick what you need and see a rough estimate straight away. We'll confirm a fixed price after a short call.</p>
+			</div>
+			<div class="col-lg-7">
+				<div class="card-s h-auto reveal" data-estimate>
+					<fieldset>
+						<legend class="form-label mb-3">What do you need?</legend>
+						<div class="choice-pills mb-4">
+							<input type="checkbox" class="btn-check" id="es-brand" data-cost="2400" checked><label class="choice-pill" for="es-brand">Branding $2,400</label>
+							<input type="checkbox" class="btn-check" id="es-web" data-cost="5500" checked><label class="choice-pill" for="es-web">Website $5,500</label>
+							<input type="checkbox" class="btn-check" id="es-shop" data-cost="3000"><label class="choice-pill" for="es-shop">Online store $3,000</label>
+							<input type="checkbox" class="btn-check" id="es-seo" data-cost="1200"><label class="choice-pill" for="es-seo">SEO $1,200</label>
+							<input type="checkbox" class="btn-check" id="es-photo" data-cost="1800"><label class="choice-pill" for="es-photo">Photography $1,800</label>
+						</div>
+					</fieldset>
+					<div class="estimate-total"><span>Estimated total</span><strong data-estimate-total>$7,900</strong></div>
+					<a class="btn btn-primary btn-lg w-100 mt-3" routerLink="/contact">Get an Exact Quote <i class="bi bi-arrow-right"></i></a>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="section">
+	<div class="container">
+		<div class="section-head text-center">
+			<span class="eyebrow reveal">Pricing plans</span>
+			<h2 class="section-title reveal delay-1">Simple pricing for every stage</h2>
+			<div class="billing-toggle mt-3 reveal delay-2">
+				<span data-billing="monthly" class="is-on">Monthly</span>
+				<button type="button" class="switch" role="switch" aria-checked="false" aria-label="Bill yearly"></button>
+				<span data-billing="yearly">Yearly <span class="save-badge">Save 20%</span></span>
+			</div>
+		</div>
+
+		<div class="row g-4 align-items-stretch pt-3">
+			<div class="col-lg-4 reveal">
+				<div class="price-card">
+					<div class="price-card__name">Starter</div>
+					<p class="price-card__desc">For freelancers and new businesses getting started.</p>
+					<div class="price"><span class="price__cur">$</span><span class="price__amount" data-monthly="29" data-yearly="23">29</span><span class="price__per" data-monthly="/month" data-yearly="/month, billed yearly">/month</span></div>
+					<ul class="feature-list">
+						<li><i class="bi bi-check-lg"></i>1 landing page design</li>
+						<li><i class="bi bi-check-lg"></i>Basic brand kit</li>
+						<li><i class="bi bi-check-lg"></i>2 revision rounds</li>
+						<li class="is-off"><i class="bi bi-x-lg"></i>SEO setup</li>
+						<li class="is-off"><i class="bi bi-x-lg"></i>Priority support</li>
+					</ul>
+					<a class="btn btn-outline" routerLink="/contact">Get Started</a>
+				</div>
+			</div>
+			<div class="col-lg-4 reveal delay-1">
+				<div class="price-card price-card--popular">
+					<span class="popular-badge">Most Popular</span>
+					<div class="price-card__name">Professional</div>
+					<p class="price-card__desc">For growing teams that need more power and speed.</p>
+					<div class="price"><span class="price__cur">$</span><span class="price__amount" data-monthly="79" data-yearly="63">79</span><span class="price__per" data-monthly="/month" data-yearly="/month, billed yearly">/month</span></div>
+					<ul class="feature-list">
+						<li><i class="bi bi-check-lg"></i>Up to 8 page website</li>
+						<li><i class="bi bi-check-lg"></i>Full brand identity</li>
+						<li><i class="bi bi-check-lg"></i>Unlimited revisions</li>
+						<li><i class="bi bi-check-lg"></i>SEO setup</li>
+						<li><i class="bi bi-check-lg"></i>Priority support</li>
+					</ul>
+					<a class="btn btn-accent" routerLink="/contact">Get Started <i class="bi bi-arrow-right"></i></a>
+				</div>
+			</div>
+			<div class="col-lg-4 reveal delay-2">
+				<div class="price-card">
+					<div class="price-card__name">Enterprise</div>
+					<p class="price-card__desc">For larger companies with custom requirements.</p>
+					<div class="price"><span class="price__cur">$</span><span class="price__amount" data-monthly="199" data-yearly="159">199</span><span class="price__per" data-monthly="/month" data-yearly="/month, billed yearly">/month</span></div>
+					<ul class="feature-list">
+						<li><i class="bi bi-check-lg"></i>Unlimited pages</li>
+						<li><i class="bi bi-check-lg"></i>Dedicated design team</li>
+						<li><i class="bi bi-check-lg"></i>Custom integrations</li>
+						<li><i class="bi bi-check-lg"></i>Advanced analytics</li>
+						<li><i class="bi bi-check-lg"></i>24/7 phone support</li>
+					</ul>
+					<a class="btn btn-outline" routerLink="/contact">Contact Sales</a>
+				</div>
+			</div>
+		</div>
+
+	</div>
+</section>
+
+<section class="section-sm">
+	<div class="container">
+		<div class="cta-band reveal">
+			<div class="row align-items-center g-4">
+				<div class="col-lg-8">
+					<h2>Ready to grow your business?</h2>
+					<p class="mb-0">Book a free 30-minute call and get a clear plan for your next step.</p>
+				</div>
+				<div class="col-lg-4 text-lg-end">
+					<a class="btn btn-white btn-lg" routerLink="/contact">Book a Free Call <i class="bi bi-arrow-right"></i></a>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+</main>
